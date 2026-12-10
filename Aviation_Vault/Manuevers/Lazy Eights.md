@@ -1,0 +1,138 @@
+Why?
+- The lazy eight develops proper coordination of the controls through a wide range of airspeeds and attitudes. It is a great trainer because of the constantly varying forces and attitudes required. It also helps develop subconscious feel, planning, orientation, coordination, and sense of speed.
+
+What?
+- A maneuver consisting of two 180° turns in opposite directions, while making a climb and descent in a symmetrical pattern during each of the turns.
+- It is the only standard flight training maneuver during which at no time do the forces on the controls remain constant.
+
+How?
+- Relating the Maneuver
+	- The maneuver can be compared to a half pipe and a transfer of energy
+	- A transfer of energy as we climb the half pipe and then descend on the other side
+	- The energy is used to get to the top; then we ride the ‘pipe’ back down
+	- Crop-dusting maneuver
+- Performing the Lazy Eight
+	- Before Starting
+		- Select an altitude – No lower than 1,500’ AGL
+		- Pre-maneuver checklist; Clear the area
+		- Straight-and-level flight, at or below VA (reference any other applicable performance/airspeed limitations)
+		- Choose visual reference points at 45°, 90°, & 135° in the direction of turn (should be easily identifiable and toward/on the horizon)
+	- Starting the Lazy Eight
+		- Begin a gradual climbing turn toward the 45° reference point
+		- Intent is to reach maximum pitch/15° bank at the 45° point
+		- Pitch must be increased faster than bank
+		- As pitch is increased, speed decreases and the rate of turn increases
+		- Since bank is also being increased, the rate of turn is further increasing
+		- Decreasing airspeed means increased torque requiring right rudder
+		- 45° Point: Pitch is at the maximum and bank is at 15°
+	- 45° to 90°
+		- Bank should continue to increase at the same rate to reach 30° at the 90° point
+		- Opposite aileron may be required to maintain the bank angle (maintain coordination)
+		- Pitch will decrease from maximum to pass through level flight at the 90° point
+		- Decrease at the same rate as the increase in the initial climbing turn
+		- As the aircraft continues to slow, additional right rudder pressure is necessary
+		- Right rudder pressure will be highest at the slowest point (90° point of the turn)
+	- 90° Point
+		- Bank should be at the maximum angle (approximately 30°)
+		- Airspeed should be at its minimum (5 to 10 knots above the stall speed)
+		- Pitch should be passing through level flight
+	- 90° to 135°
+		- Airplane should be flown into a descending turn
+		- Nose should describe the same-size loop below the horizon as it did above
+		- Bank is consistently decreased to reach 15° of bank at the 135° turn point
+		- Pitch is decreased to reach the maximum pitch down at 135° of turn
+		- Guide the nose down; don’t dive
+		- Max pitch down is less than max pitch
+		- Gravity, thrust, and forward component of lift work together to descend the aircraft
+		- As airspeed increases, right rudder pressure will need to be relaxed
+		- 135° Point: Pitch is at the minimum, and bank is at 15°
+	- 135° to 180°
+		- Continue to decrease bank to level the wings at the 180° point
+		- Increase pitch to bring the nose back to the horizon
+		- Bank and pitch should reach straight-and-level flight at the 180° point
+		- Note the amount of turn remaining and adjust the rate ofrollout/pitchh
+		- As airspeed continues to increase, reduce rudder and aileron pressure
+		- Altitude should be where the maneuver was started
+	- 180° Point
+		- Upon returning to the starting altitude and the 180° point, a climbing turn should be started immediately in the opposite direction using the same visual references.
+		- The second turn should mimic the first as closely as possible
+- Dividing Attention
+	- Crosscheck focus is primarily on outside references with glances inside for airspeed, altitude, etc.
+	- Overconcentration inside or outside will result in the other being neglected and a poor maneuver.
+	- Allows the pilot to divide attention between aircraft control and orientation
+	- Orientation is not just bank/pitch attitude, but also where you are & what or who is around you. u
+	- In the case of an unsafe situation or orientation, stop the maneuver and fix the problem. Safety first
+- Energy Management
+	- Unsymmetrical Eights
+		- A lazy eight should consist of two symmetrical 180-degree turns, in opposite directions
+		- A failure to manage energy leads to unsymmetrical turns. Differences between the turns can include:
+			- Differing pitch attitudes and/or bank angles
+			- Differing rates of pitch and/or bank
+			- Uncoordinated flight
+	- Altitude Changes
+		- If excess power is used, the aircraft will have gained altitude at the end of the maneuver.
+		- If insufficient power is used, the aircraft will have lost altitude
+- Overbanking Tendency
+	- As the turn radius gets smaller, a difference develops between the speeds of the inside & outside wings.
+	- The outside wing travels a longer path in the same amount of time as the inside wing, and thus generates more lift.t
+	- Difference in lift can increase bank
+		- Shallow Bank: Lift differential is overcome by lateral stability
+		- Medium Bank: Lift differential matches lateral stability
+		- High Bank: Lift differential outweighs lateral stability
+			- Aircraft continues to bank even with neutral flight controls
+			- Aileron pressure is required in the direction opposite the turn to maintain bank angle
+	- Overbanking Tendency & the Lazy Eight
+		- In a nose-high turn at a slow airspeed, as at the top of the lazy eight, bank will continue to increase.e
+		- Use opposite aileron to maintain desired bank angle and prevent overbanking
+		- Most noticeable at 90°
+- Rudder Control (Uncoordinated Flight)
+	- As airspeed decreases, right rudder is gradually applied to counter left turning tendencies.
+	- Pressure is the greatest at the point of lowest airspeed
+	- More right rudder is needed in the right turn – compensates for adverse yaw + left turn tendencies
+	- In the left turn, the adverse yaw counteracts some of the left turning tendencies
+	- Climbing Right Turn: Controls are slightly crossed due to overbanking tendency/left turning tendencies (remain coordinated; this is fine)
+- Summary
+	- The maneuver requires constantly changing control pressures
+	- It is not possible to perform it mechanically
+	- Divide attention between visual references, reference points, pitch, bank, airspeed, & coordination.
+	- Talk through the maneuver – know what you’re going to do at each 45° point
+	- Use smooth, controlled inputs to obtain constant rate pitch and bank changes - Don’t be aggressive
+
+### Common Errors
+- Not clearing the area.
+- Maneuver is not symmetrical across each 180°
+- Inadequate or improper selection or use of 45°, 90°, 135° references
+- Ineffective planning
+- Gain or loss of altitude at each 180° point
+- Poor control at the top of each climb segment resulting in the pitch rapidly falling through the horizon
+- Airspeed or bank angle standards not met
+- Control roughness
+- Poor flight control coordination
+- Stalling at any point during the maneuver
+- Execution of a steep turn instead of a climbing maneuver
+- Not scanning for other traffic during the maneuver
+- Not flying by reference to the flight instruments rather than visual references
+
+### Hazards
+- Accelerated Stalls
+	- The aircraft stalls at a higher indicated airspeed when excessive maneuvering loads are imposed on it
+	- Pitching and rolling actions tend to be more sudden
+	- Recovery: Promptly release back pressure, increase power, return to straight and level coordinated flight
+	- Use smooth, controlled inputs. Avoid aggressive/large control inputs, especially close to the ground
+- Dividing Attention
+	- Crosscheck focus is primarily on outside references with glances inside for airspeed, altitude, etc.
+	- Constantly changing control forces requires effective attention management
+	- Divide attention between aircraft control and orientation (attitude, airspace, terrain, traffic)
+	- In the case of an unsafe situation or orientation, stop the maneuver and fix the problem. Safety first!
+- Distractions, Situational Awareness & Disorientation, Task Prioritization
+	- Distractions: Remove from view or ask passengers to stop; focus on aircraft performance and clearing for traffic (Aviate, Navigate, Communicate)
+	- Situational Awareness & Disorientation: Divide attention between inside and outside references; stay ahead of the airplane; if disoriented, stop the maneuver and recover to a safe attitude, airspeed, and altitude
+	- Task Management: Divide attention between flying the aircraft, visual scanning, and communicating
+- Low Altitude Maneuvering & Low Altitude Stall/Spin
+	- Terminate/perform the maneuver no lower than 1,500’ AGL; quick, panicked inputs near the ground can result in a stall/spin
+	- Prevention: Maintain coordination, avoid abrupt/excessive back pressure, and recover immediately at the first sign of a stall (PARE: Power idle, Ailerons neutral, Rudder full opposite, Elevator brisk forward pressure)
+- Collision Hazards
+	- Scanning: Short, regularly spaced eye movements (not exceeding 10°, at least 1 second per area)
+	- Clearing Procedures: Perform clearing turns above/below/in front/behind before the maneuver and scan continuously during the lazy eight
+	- Operation Lights On: Turn on landing lights below 10,000 ft day or night
+	- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113), Terrain (MEFs), Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119), and Obstacles/Wire Strikes (antenna towers, guy wires, and unlit overhead wires)

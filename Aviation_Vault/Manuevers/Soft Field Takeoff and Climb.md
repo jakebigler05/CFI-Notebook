@@ -1,0 +1,194 @@
+Why?
+- Normal takeoff procedures are hazardous, if not impossible, to use on soft-field runways. Certain procedures must be used to ensure safety and acceleration. This maneuver will also greatly improve your takeoffs, landings, and overall aircraft control.
+
+What?
+- A takeoff from a "soft" field. Attempting to take off from a soft, often uneven surface which could produce enough drag to prevent the airplane from reaching normal takeoff speed.
+
+How?
+- Overview
+	- Differences from a Normal Takeoff:
+		- Hazards
+			- Reduced acceleration (sand, grass, snow, dirt, mud, etc.)
+			- Gear and flap damage (uneven terrain, debris; flap damage is more applicable to low-wing aircraft)
+			- Cartwheeling or flipping (nosewheel hits a hole during takeoff)
+		- To minimize hazards, the goal is to get airborne ASAP and accelerate while in ground effect.t
+	- Ground Effect
+		- Associated with the reduction of induced drag
+		- When close to the ground, the vertical component of the airflow around the wing is restricted by the ground.d
+			- Decreases induced drag
+		- Effects on Flight
+			- The amount of thrust required to produce lift is reduced – the plane can lift off at lower-than-normal speed.d
+			- When climbing out of ground effect, the thrust required to sustain flight increases significantly.
+			- If you climb before reaching normal takeoff speed, the plane can sink back to the surface.
+	- Basics
+		- Maintain back pressure during the taxi and takeoff roll
+			- Keep as much weight as possible off the nose to prevent it from getting stuck or digging in
+		- Keep the aircraft moving – stopping may get the airplane stuck or require significant power to move
+		- Do a wheelie down the runwayEstablish/maintainn a nose-high pitch as early as possible; adjust back pressure to maintain
+			- Transfer the weight as rapidly as possible from the wheels to the wings
+		- Accelerate in ground effect until reaching climb speed
+			- The airplane will become airborne before normal rotation speed, and well before climb speed
+			- Do not attempt to climb out of ground effect before reaching a safe climb speed (VX or VY)
+		- Aircraft Performance
+			- Atmospheric Pressure
+				- How it affects Performance – As the air becomes less dense, it reduces:
+					- Power, since the engine takes in less air
+					- Thrust, since the propeller is less efficient in thin air (less air is being moved for every rotation)
+					- Lift, because the thin air exerts less force on the airfoils
+			- Runway Characteristics
+				- Surface: More friction associated with softer surfaces – increases takeoff roll
+				- Gradient: Upsloping runway increases takeoff roll – reference the Chart Supplement for gradient
+				- Condition: Dry, wet, snow, ice, etc. affect braking effectiveness
+				- Available Distance: Runway length available for takeoff
+	- Best Angle versus Best Rate of Climb
+		- Best Rate of Climb (VY)
+			- Airspeed producing the most altitude gain in the least time (max feet per minute)
+			- Airspeed where the most excess power is available over that required for level flight
+			- Used in normal takeoff and climb procedures
+		- Best Angle of Climb (VX)
+			- Airspeed that will produce the most altitude gain in a given distance
+			- Airspeed where the most excess thrust is available over that required for level flight
+			- VX will result in a steeper climb path, but will take longer to reach altitude than a climb at VY
+			- Therefore, VX is used in clearing obstacles after takeoff
+	- Configuration: Reference the POH and Before Takeoff checklist
+
+### Soft-Field Takeoff & Climb
+- Taxiing
+	- Keep the elevator fully aft for the entire taxi
+		- Keeps weight off the nose wheel, keeping it from getting stuck or bogged down
+	- More power is necessary due to the increased ground friction/drag
+	- Keep turns shallow and don’t stop (prevents the plane from getting stuck or bogged down)
+	- Airport Procedures
+		- Make normal traffic calls to alert other aircraft of your position and intentions.
+		- Use other aircraft’s radio calls to build a mental picture of the traffic in the area.
+		- Before taxiing onto the runway,y visually clear the area (approach area and runway)
+- Takeoff Roll
+	- Continue to maintain back elevator pressure and movement
+		- Apply crosswind corrections in addition to the back pressure
+		- Aileron into the wind, rudder for centerline – reduce aileron as speed increases
+	- While aligning with the takeoff path, takeoff power is established smoothly and rapidly
+		- Don’t stop the plane. Add right rudder to counter left turning tendencies
+		- Anticipate a slow acceleration due to the additional drag
+		- Check "Gauges green," "Airspeed alive"
+	- Back elevator pressure is initially held full aft
+	- As the airplane accelerates and the nose lifts off the ground, relax the back elevator pressure.
+		- Full back pressure can result in a tail strike
+	- The airplane will leave the ground below the normal rotation speed
+- Lift-Off
+	- Once off the ground, gently lower the nose and accelerate to VX or VY in ground effect.t
+		- Remain within ½ wingspan of the ground (ground effect is most effective here)
+		- Increase forward pressure as airspeed (and lift) increases to stay in ground effect.
+		- In some airplanes, to stay in ground effect, the nose will have to point down toward the runway.y
+		- Initially it can be very uncomfortable
+		- Accelerate to VY for a normal climb, VX if an obstacle must be cleared
+		- An early climb out of ground effect can result in settling on the runway, inability to climb, or stall
+- Initial Climb
+	- Climb out as normal after the airplane has accelerated to VX or VY
+		- Retract the gear and flaps as normal. Soft-field runways are often short-field runways (VX may be necessary more often than not)
+		- If avoiding an obstacle, the climb-out is performed at VX until the obstacle is cleared.
+		- After clearing the obstacle, pitch is set for VY and power is set to the normal climb setting.
+		- Retract gear and flaps as appropriate for obstacle clearance and performance.e
+		- If departing from a wet airstrip, gear should not be retracted immediately, allowing it to air dry.
+		- If cold, cycle multiple times to avoid freezing
+		- If departing from a wet strip with an obstacle, retract the gear when a positive rate of climb is established to achieve the required performance.e
+		- If necessary to prevent freezing, lower and/or cycle the gear once clear of the obstacle.
+		- Follow the manufacturer’s guidelines
+	- Climb Checklist
+		- Accomplish the climb checklist at a safe altitude, with the airplane under control.
+
+### Common Errors
+- Failure to review AFM/POH and performance charts before takeoff
+- Failure to adequately clear the area
+- Insufficient back-elevator pressure during initial takeoff roll resulting in inadequate AOA
+- Failure to cross-check engine instruments for indications of proper operation after applying power
+- Poor directional control
+- Climbing too high after lift-off and not leveling off low enough to maintain ground effect attitude
+- Abrupt and/or excessive elevator control while attempting to level off and accelerate after liftoff
+- Allowing the airplane to "mush" or settle, resulting in an inadvertent touchdown after lift-off
+- Attempting to climb out of the ground effect area before attaining sufficient climb speed
+- Failure to anticipate an increase in pitch attitude as the airplane climbs out of ground effect
+
+### Hazards and Emergencies
+- Rejected Takeoff
+	- Circumstances such as engine malfunctions, inadequate acceleration, runway incursion, ATC conflict, or another emergency can result in a takeoff having to be rejected on the runway.
+		- Ensure sufficient runway to accelerate to VR and stop on the runway. Before takeoff, identify a point at which the plane should be airborne.
+		- If not airborne, take immediate action.
+	- Rejected Takeoff Procedures
+		- Follow procedures specified in the POH.
+		- Generally, power idle, and apply maximum braking while maintaining directional control
+		- Maintain back pressure during the reject
+		- Avoid the nose digging in and cartwheeling or flipping
+		- Max braking may be dangerous and unnecessary
+	- If required to shut down the engine due to a fire, or any other reason
+		- Mixture to idle cutoff and magnetos off
+- Engine Failure
+	- Time is of the essence
+		- Unless prepared, there is a strong chance the pilot makes a poor decision or no decision.
+		- "We don’t rise to the level of our expectations; we fall to the level of our training"
+		- Practice, Plan, then Brief the plan
+	- Procedures
+		- Step one, maintain aircraft control
+		- During the takeoff roll
+			- Reject the takeoff and stop straight ahead
+		- Immediately following takeoff
+			- If there is sufficient runway available straight ahead, land on the remaining runway
+			- Ensure you know how much runway you need (descent + landing distance)
+		- During the takeoff climb
+			- Aircraft will have full power, a high pitch attitude, and right rudder
+			- When the engine fails, lower the nose (best glide) and release right rudder
+			- Once in control, establish a glide toward a landing area & start emergency procedures
+			- Time and altitude permitting, notify ATC, accomplish applicable checklists, attempt a restart
+- Wind Shear
+	- Handling Wind Shear
+		- If possible, avoid it
+		- Never conduct traffic pattern operations near an active thunderstorm
+		- LLWAS (Low Level Wind Shear Alerting System) can warn of wind shear
+		- PIREPS
+		- Approach into Wind Shear
+		- Follow the POH procedures. If none, general techniques include:
+			- Higher power and faster approach speed (add ½ the gust factor to approach speed)
+			- Stay as high as feasible until necessary to descend
+			- Go around at the first sign of an unexpected pitch or airspeed change
+			- Important to get FULL power and get the plane climbing
+			- If the aircraft is descending toward the ground, ensure max power; increase pitch attitude as far as possible without stalling the airplane.
+			- Intent is to keep flying as long as possible in hope of exiting the shear
+		- Aviation Weather Handbook (FAA-H-8083-28) Ch. 22 pgs. 7-18 for more details
+- Wake Turbulence [(AC 90-23)](https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/1023467)
+- Distractions
+		- They’re dangerous – Remove them from view or, if a person, explain the situation & ask them to stop.
+		- Sterile flight deck during taxi, takeoff, and climb as well as descent and landing.g
+		- Fly first! Aviate, Navigate, Communicate
+	- Situational Awareness (SA) & Disorientation
+		- Extremely important, especially in the traffic pattern
+		- Maintain SA
+			- Know where you are, what’s coming next, and stay ahead of the airplane
+			- Be aware of other traffic. Build a 3D picture based on what you see and what you hear on the radio
+			- If SA or orientation is lost, admit it, and fix it
+		- Disorientation: Get the aircraft to a safe attitude, airspeed, and altitude
+	- Task Prioritization
+		- Divide attention between the aircraft, scanning, and communicating (ATC or CTAF)
+		- No one responsibility should take your full attention for more than a short period.
+		- Understand what tasks need to be accomplished and when (use SOPs & checklists)
+		- Recognize when you are getting behind and find a way to catch up
+		- If tasks are piling up, "Attack the closest alligator" – Deal with the most pressing problem
+		- Safety is the number one priority – Aviate, Navigate, Communicate
+- Low Altitude Maneuvering
+	- A small problem at high altitude can quickly become a big problem at a low altitude.
+		- Quick, panicked maneuvers, especially when slow, can result in a stall or loss of control close to the ground.d
+	- Low Altitude Stall/Spin
+		- Spin
+			- A spin is a result of a stall + yaw
+			- Recovery (PARE)
+				- Power – Idle
+				- Ailerons – Neutral
+				- Rudder – Full rudder opposite the spin direction
+				- Elevator – Brisk, positive forward pressure (nose down)
+				- Once the spin has stopped, neutralize the rudder and raise the nose – be careful not to stall
+			- Different aircraft respond differently to spins and spin recovery; follow Collision Hazards
+	- Collision Avoidance
+		- Scanning
+		- Clearing Procedures
+		- Operation Lights On (voluntary FAA safety program)
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+	- Terrain
+		- Be aware of terrain that could cause a hazard during the climb or descent into the airfield.

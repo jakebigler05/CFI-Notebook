@@ -1,0 +1,190 @@
+Why?
+- A normal landing on a soft field would likely result in an accident. By learning to safely set a plane down on different surfaces, the pilot has many more available fields at their disposal. And, in the case of an emergency landing in a field, this maneuver is very important in making a safe landing.
+
+What?
+- Landing on fields that are rough or have soft surfaces, such as snow, sand, mud, or tall grass.
+
+How?
+- Objective
+	- Touch down as smoothly as possible at the slowest possible landing speed
+	- Control the airplane so the wings support the weight of the plane as long as practical, minimizing drag and the stresses imposed on the gear by the landing surface
+- Runway Selection
+	- Limitations
+		- Chapter 2 of the POH – Review applicable limitations
+		- Can include: Max weights, CG limitations, Crosswind/Tailwind restrictions, Runway length/width limitations, flap & gear extension speeds, stall speeds, and more
+	- Wind
+	- Aircraft Performance
+		- Atmospheric Pressure
+			- How it affects Performance
+				- As the air becomes less dense, it reduces:
+					- Power, since the engine takes in less air
+					- Thrust, since the propeller is less efficient in thin air (less air is being moved for every rotation)
+					- Lift, because the thin air exerts less force on the airfoils
+			- Density Altitude & Landing
+				- Affects climb capability in the case of a go-around
+				- Higher density altitude = higher true airspeed, which increases the landing roll
+		- Runway Characteristics
+			- Surface: More friction associated with softer surfaces – decreases landing roll
+			- Gradient: Downsloping runway increases landing roll – reference the Chart Supplement for gradient
+			- Condition: Dry, wet, snow, ice, etc. affect braking effectiveness
+			- Available Distance: Runway length available for landing
+		- Performance Charts
+			- Charts take into account all of the above information, and more (weight, configuration, etc.)
+			- Reference landing & climb performance charts (generally, landing distance/performance & climb performance or balked landing climb charts)
+			- Verify required distance and climb abilities are compatible with the runway/environment.
+		- Pilot Capability
+		- Runway Selection
+			- Combination of all the above factors
+			- Generally, boils down to Limitations + Performance + Personal Minimums
+
+### Soft-Field Approach & Landing
+- Approach
+	- Procedures
+		- Perform the before-landing checklist and configure on downwind
+		- As in a normal approach, continue to use the appropriate checklists throughout the approach
+		- Select a touchdown and aim point
+			- Due to the extended flare/float, aim further in front of the landing point than normal.
+		- Plan the turn to base and final based on wind and other applicable factors
+		- Configure as directed by the POH – generally with landing flaps
+			- Flaps will aid in touching down at minimum speed and are recommended whenever practical
+			- In low-wing airplanes, the flaps may suffer damage from mud, stones, slush, etc.
+	- Maintain a Stabilized Approach
+		- Energy Management
+		- Establish the final approach speed (if it’s a soft and short field, use the short field approach speed)
+		- Establish a glidepath to your aim point, and trim to maintain the approach speed.d
+- Landing
+	- Big Picture Concepts – the major differences between a soft-field and a normal landing:
+		- The airplane is held 1 to 2’ above the ground, in ground effect as long as possible
+		- The airplane should be flown onto the ground with the weight fully supported by the wings
+		- A small amount of power is used during touchdown to cushion the landing
+		- After main wheel touchdown, hold sufficient back pressure to keep the nose off the surface
+	- Touchdown
+		- Continue to maintain one hand on the throttle lever
+			- At any time, the pilot should be able to apply full power and perform a safe takeoff
+		- Just before touchdown, slightly increase power to cushion landing
+			- Gentle transfer of weight from the wings to the wheels
+			- The addition of power will vary based on aircraft and the terrain
+				- Ex. Tall thick grass (more drag, so more power) versus packed dirt (less drag, less power)
+		- Touchdown should be made at the lowest possible airspeed in a nose-high pitch attitude
+			- Increase back pressure as the airplane slows to touchdown as gently as possible with power
+			- A firm touchdown is not desired and could be hazardous
+		- After main wheel touchdown, hold back pressure to keep the nose wheel off the surface (wheelie)
+			- Increase back pressure as the plane slows; use power as necessary to assist
+			- Prevents the nosewheel from digging into the soft surface and getting stuck / cartwheeling
+		- Maintain directional control with the rudder, while maintaining crosswind correction with ailerons
+		- Braking should be avoided to prevent the nose gear from striking the landing surface/digging in
+	- Landing in a Crosswind
+		- Touch down in a sideslip, with the upwind wheel first, and the airplane aligned with the centerline.
+		- Be cautious with one wheel touching down at a time on a soft field; go around if control is in doubt.
+	- After Landing Roll/Taxi
+		- Continue to maintain full aft elevator pressure, as well as wind correction.
+		- Maintain directional control with the rudders
+		- Braking is normally accomplished through surface friction with the ground
+		- Often, power will need to be added to keep moving
+			- Maintain enough speed to prevent becoming bogged down
+		- Retract flaps after the plane is under control and the landing roll is complete
+			- Retracting the flaps puts more weight onto the wheels
+			- Concentrate on landing and keeping the weight off the wheels
+		- Perform the After-Landing Checklist once parked
+
+### Common Errors
+- Excessive descent rate on final approach
+- Excessive airspeed on final approach
+- Unstable approach
+- Round out too high above the runway surface
+- Poor power management during roundout and touchdown
+- Hard touchdown
+- Inadequate control of the airplane weight transfer from wings to wheels after touchdown
+- Allowing the nose wheel to "fall" to the runway after touchdown rather than controlling its descent
+
+### Hazards and Emergencies
+- Rejected Landing & Go-Around
+	- When to Go Around
+		- When it’s hazardous to continue or if you’re ever in doubt about the safety of the approach
+	- Cardinal Principles: Power, Attitude, Configuration
+	- Not inherently dangerous, but becomes dangerous when delayed or flown improperly
+		- Delaying often stems from two sources:
+			- Landing expectancy: Belief that conditions are not as threatening as they are, and the approach will end safely
+			- Pride: Mistaken belief that a go-around is an admission of failure
+	- Decision making
+		- In an emergency, you may have to choose between going around and continuing to land.
+			- Go Around Considerations
+				- Some situations can be handled better airborne than on the ground
+				- Ex: landing gear. Go around and attempt to solve the problem airborne
+			- Continuing to Land Considerations
+				- Some situations can be better handled by landing instead of going around
+				- Ex: emergencies that can affect the airplane’s ability to fly, or fire
+- Wind Shear
+	- What is it?
+		- A sudden, drastic change in wind speed and/or direction over a very small area
+		- While wind shear can occur at any altitude, low-level wind shear is especially hazardous.
+	- Why is it dangerous?
+		- Violent updrafts and downdrafts (up to 6,000 fpm) / abrupt changes to horizontal movement
+		- Rapid changes in performance (tailwind shears to headwind, or headwind to tailwind)
+		- Microbursts
+			- Most severe type of wind shear
+			- Characteristics
+				- 1-2 miles across
+				- Lifespan of 5-15 mins.
+				- Strong downdrafts
+				- Strong turbulence
+				- Headwind gains/losses of 30-90 knots
+		- Aviation Weather Handbook (FAA-H-8083-28) Ch. 22 pgs. 7-18 for more details
+- Wake Turbulence
+	- What is it?
+		- The difference between the high and low pressure below/above the wing causes the air to move outward, upward, and around the wingtips, leading to counter-rotating vortices.
+		- All aircraft generate wake turbulence during flight
+		- The larger the aircraft, the stronger the vortices
+		- Vortices are strongest when the pressure differential is greatest (heavy, clean, slow)
+	- Why is it Dangerous?
+		- Rolling moments can exceed control authority and/or damage the aircraft
+		- Wake turbulence can be encountered in any phase of flight (usually strongest at departure)
+- Distractions, Task Prioritization, SA
+	- Distractions
+		- They’re dangerous – Remove them from view or, if a person, explain the situation and ask them to stop.
+		- Sterile flight deck during taxi, takeoff, and climb as well as descent and landing.
+		- Fly first! Aviate, Navigate, Communicate
+	- Situational awareness (SA) & Disorientation
+		- Extremely important, especially in the traffic pattern
+		- Maintain SA
+			- Know where you are, what’s coming next, and stay ahead of the airplane
+			- Be aware of other traffic. Build a 3D picture based on what you see and what you hear on the radio
+			- If SA or orientation is lost, admit it, and fix it
+		- Disorientation: Get the aircraft to a safe attitude, airspeed, and altitude
+	- Task Prioritization
+		- Divide attention between the aircraft, scanning, and communicating (ATC or CTAF)
+		- No one responsibility should take your full attention for more than a short period.
+		- Understand what tasks need to be accomplished and when (use SOPs & checklists)
+		- Recognize when you are getting behind and find a way to catch up
+		- If tasks are piling up, "Attack the closest alligator" – Deal with the most pressing problem
+		- Safety is the number one priority – Aviate, Navigate, Communicate
+- Low Altitude Maneuvering
+	- A small problem at high altitude can quickly become a big problem at a low altitude.
+		- Quick, panicked maneuvers, especially when slow, can result in a stall or loss of control close to the ground.
+	- Low Altitude Stall/Spin
+		- A low-altitude stall or spin can leave little to no recovery time
+		- ALWAYS maintain coordination and airspeed at low altitudes
+		- If you get any indication of a stall at low level, recover, and climb to a safe altitude
+		- Spin
+			- Recovery (PARE)
+				- Power – Idle
+				- Ailerons – Neutral
+				- Rudder – Full rudder opposite the spin direction
+				- Elevator – Brisk, positive forward pressure (nose down)
+				- Once the spin stops, neutralize the rudder & raise the nose, being careful not to stall again
+			- Different aircraft respond differently to spins and spin recoveries; follow the POH procedures
+- Collision Hazards
+	- Collision Avoidance
+		- Scanning
+		- Clearing Procedures
+		- Operation Lights On (voluntary FAA safety program)
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+	- Terrain
+		- Be aware of terrain that could cause a hazard during the climb or descent into the airfield.d
+	- Obstacles & Wire Strikes
+		- Many structures can significantly affect safety below 500’ AGL and particularly below 200’ AGL
+		- Obstacles can be found in the NOTAMs and the Terminal Procedures (IFR document)
+	- Airport Surface
+		- Be alert for vehicles, persons, wildlife, or anything that could cause a hazard.d
+		- Reject or delay takeoff, as required. Go around if landing
+		- Scan vigilantly during taxi for aircraft and obstacles – If unsure of clearance, stop until you’re sure

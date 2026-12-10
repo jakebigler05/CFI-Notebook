@@ -1,0 +1,144 @@
+Why?
+- It is impossible to emphasize too strongly the necessity for forming correct habits in flying straight-and-level. All other flight maneuvers are in essence derived from this fundamental flight maneuver.
+- It is not uncommon to find a pilot whose basic flying ability consistently falls just short of expected standards, only to discover that the cause is the inability to fly straight and level properly.
+
+What?
+- Flight in which constant heading and altitude are maintained.
+- It is accomplished by making immediate and measured corrections for deviations in direction and altitude from unintentional slight turns, descents, and climbs.
+
+How?
+- Flight Controls
+	- Axis of Rotation
+		- Pitch - Lateral Axis, Roll - Longitudinal Axis, Yaw - Vertical Axis
+	- Pitch: Controlled by the Elevators
+		- Back pressure deflects the trailing edge of the elevator surface up
+			- Decreases camber,r creating a downward force. Tail down, nose up. Pitch occurs about CG
+		- Forward pressure deflects the trailing edge of the elevator surface down
+			- Increases camber, creating more lift. Tail moves up, nose moves down
+	- Roll: Controlled by the Ailerons
+		- Controls to the right
+			- Right aileron deflects up, decreasing lift and lowering the right wing
+			- Left aileron deflects down, increasing lift and raising the left wing
+		- Controls to the left do the opposite
+	- Yaw: Controlled by the Rudder
+		- When the rudder is deflected in one direction, a horizontal force is produced in the opposite direction.
+		- Left rudder pressure deflects the rudder to the left; the tail moves right, yawing the nose left.
+		- Right rudder pressure deflects the rudder to the right; the tail moves left, yawing the nose right.
+- Control Pressures & Trim
+	- Control Pressures
+		- It is important to maintain a light grip on the flight controls (only grip with the fingertips)
+		- Control pressures should be light and just enough to produce the desired result.
+	- Overcoming Tension / Over-controlling
+		- Signs of over-controlling
+			- Jolty, large flight control movements
+			- White knuckles (look for the death grip)
+			- Overall nervousness
+		- Prevention
+			- Point out over-controlling, help the learner stay calm, and demonstrate the pressures desired.
+			- Technique: put a pencil on top of the middle & ring fingers, and under the index & pointer fingers
+				- Results in fewer fingers on the controls
+				- If overcontrolling, the pressure on the middle and ring fingers reminds them to relax.
+	- Trim Technique
+		- Most planes are designed to streamline the flight controls with the rest of the plane in straight-and-level flight at cruise speed and standard weight and loading
+		- Outside of this condition, one or more control surfaces must be held out of their streamlined position
+		- Trim tabs offset the constant flight control pressure inputs needed from the pilot
+	- Trimming the Airplane
+		- Establish, Trim, Crosscheck, Adjust, and repeat
+		- Set pitch and power, and let the airspeed stabilize
+		- Trim to relieve control pressures (rudder, elevator, then aileron)
+		- Changes in pitch and power require the plane to be trimmed again
+		- On longer flights, retrim as CG changes with decreasing fuel
+		- Don’t fly the airplane with trim
+- Integrated Flight Instruction
+	- Using outside references + flight instruments for flight
+	- The Basic Elements
+		- 90% outside, 10% inside
+		- Use outside references to fly and validate attitude on the flight instruments.
+		- If the instruments indicate a correction is necessary, apply it in reference to the natural horizon.
+		- Verify the new attitude and performance on the flight instruments
+- Straight and Level Flight
+	- Overview
+		- Straight and level flight is a matter of consciously fixing the relationship of a reference point on the airplane in relation to the natural horizon.n
+		- The objective is to detect small deviations from level flight as soon as they occur, necessitating only small corrections.s
+	- Level Flight
+		- Outside
+			- Select a reference (ex., glareshield) and keep it in a fixed position relative to the horizon.
+		- Inside
+			- Check the outside reference against the Attitude Indicator, Altimeter, VSI, and Airspeed.d
+		- Corrections - Elevators are the control
+			- Adjust pitch in relation to the horizon, and verify with instruments
+	- Straight Flight
+		- Outside
+			- Wingtips: Level and equidistant from the horizon
+			- Select two or more reference points directly ahead - Form an imaginary line between them and keep the plane along the line.
+		- Inside
+			- Verify outside references against the Heading Indicator, Attitude Indicator, Turn Coordinator, Magnetic Compass.
+		- Corrections (Control Procedure - Ailerons)
+			- Adjust bank to put both wings at an equal distance from the horizon/realign the reference points.
+	- Power
+		- If power is constant, airspeed is constant
+		- Outside: Power/speed changes require pitch changes
+		- Inside
+			- Cross-check changes in airspeed with the RPM & manifold pressure gauges
+			- Increased power will result in a climb if no changes are made to the pitch attitude
+			- Decreased power will result in a descent if no pitch changes are made to the pitch attitude
+		- Corrections (Control Procedure)
+			- As power changes, pitch must be adjusted
+			- Increased Power: As airspeed increases, progressively decrease pitch to maintain altitude
+			- Decreased Power: As airspeed decreases, progressively increase pitch to maintain altitude
+			- Once stable and level, maintain the new visual reference in relation to the horizon.
+
+### Common Errors
+- Attempting to use improper pitch and bank references
+- Forgetting the location of preselected reference points on subsequent flights
+- Attempting to establish or correct attitude using flight instruments rather than the natural horizon
+- "Chasing" the flight instruments rather than adhering to the principles of attitude flying
+- Mechanically pushing or pulling on the controls rather than exerting accurate and smooth pressure
+- Not scanning outside the aircraft for other traffic and weather and terrain influences
+- A tight palm grip on the flight controls resulting in a desensitized feeling of the hand and fingers
+- Overcontrolling the airplane
+- Habitually flying with one wing low or maintaining directional control using only the rudder control.
+- Failure to make timely and measured control inputs after a deviation from straight-and-level
+- Inadequate attention to sensory inputs in developing feel for the airplane to establish attitude
+
+### Hazards
+- Distractions, Task Prioritization, SA
+	- Distractions
+		- They’re dangerous - Remove them from view or, if a person, explain the situation & ask them to stop.
+		- Maintain a sterile flight deck during taxi, takeoff, and climb as well as descent and landing.
+		- Fly first! Aviate, Navigate, Communicate
+	- Situational awareness (SA) & Disorientation
+		- Extremely important; lost SA has led to unsafe situations, mishaps, and incursions.
+		- Maintain SA
+			- Starts with preflight planning
+			- Know what’s coming next and stay ahead of the airplane
+			- Divide attention between inside and outside references
+			- If SA is lost, admit it and fix the problem
+		- Disorientation can be caused by, or lead to, an upset
+			- Push: Apply forward pressure to unload the plane
+			- Roll: Roll aggressively to the nearest horizon
+			- Thrust: Adjust as required
+			- Stabilize: Return to a safe flight condition
+		- Lack of Visual References
+			- Can be very disorienting: Trust the instruments, use automation, ask for help, return to VMC.
+			- For more details, see II.B. Visual Scanning & Collision Avoidance & II.M. Night Operations.
+	- Task Management
+		- Divide attention between the aircraft, scanning, and communicating (ATC or CTAF)
+		- Understand what tasks need to be accomplished and when
+		- Recognize when you are getting behind and find a way to catch up
+		- Proper task management can help prevent distractions, loss of SA, and disorientation
+		- Safety is the number one priority – Aviate, Navigate, Communicate
+- Collision Hazards
+	- Collision Avoidance
+		- Scanning
+		- Clearing Procedures
+		- Operation Lights On – Voluntary FAA safety program
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+	- Terrain
+		- Be extra vigilant at night, when terrain may be impossible to see until it is too late.e
+	- Obstacles & Wire Strike
+		- Antenna Towers can reach over 1,000-2,000’ AGL
+			- Most are supported by guy wires which can extend 1,500’ horizontally from the structure.e
+		- Overhead Wires (may not be lit)
+			- Overhead transmission wires and lines span departures and landmarks pilots often follow.
+			- Lakes, highways, railroad tracks, etc.

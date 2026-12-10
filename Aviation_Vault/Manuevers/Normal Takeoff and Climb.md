@@ -1,0 +1,308 @@
+Why?
+- It is essential for every flight you ever take! A smooth, skillful, and safe takeoff is a key element of pilot proficiency. Maneuvering near the ground can be hazardous, and therefore it’s important to be skilled in takeoff procedures
+How?
+- Normal Takeoff:
+	- Airplane is headed into the wind, or the wind is very light
+	- Surface is firm & of sufficient length to gradually accelerate to normal lift-off/climb speed
+	- No obstructions on the takeoff path
+- Runway Selection
+- Limitations
+	- Chapter 2 of the POH – Review applicable limitations
+	- Can include Max weights, CG limitations, Crosswind & Tailwind restrictions, Runway length/width limitations, and more
+- Wind: Reasons to take off into the wind
+	- Even when motionless, a headwind will provide some airspeed due to wind moving over the wings
+	- Decreased wheel speed needed to achieve flying speed
+	- Shorter ground roll, less runway
+	- Reduces wear/stress on the gear
+	- Increased climb performance
+		- Tailwind increases required ground roll (RM: Effects of Tailwind)
+		- POH: Reference any max takeoff tailwind limitation
+		- Crosswind: Reference any crosswind limitations (POH)
+			- Ensure proficiency & within personal minimums
+Aircraft Performance
+- Atmospheric Pressure
+	- Since air is a gas, it can be compressed or expanded, affecting density
+	- Air density affects performance - As density increases, performance increases & vice versa
+* What Changes Air Density (DA)? Barometric Pressure, Temperature, Altitude, and Humidity
+	- Density varies directly with pressure - As pressure increases, density increases & vice versa
+	- Density varies inversely with temperature - As temp increases, density decreases & vice versa
+	- Density varies inversely with altitude - As altitude increases, density decreases & vice versa
+	- Density varies inversely with humidity – As humidity increases, density decreases & vice versa
+- How it affects Performance
+	- As the air becomes less dense, it reduces:
+	- Power, since the engine takes in less air
+	- Thrust, since the propeller is less efficient in thin air (less air is moved for every rotation)
+	- Lift, because the thin air exerts less force on the airfoils
+Runway Characteristics
+- Surface: More friction associated with softer surfaces – increases takeoff roll
+- Gradient: Upsloping runway increases takeoff roll – reference Chart Supplement for gradient
+- Condition: Dry, wet, snow, ice, etc. affect braking effectiveness
+- Available Distance: Runway length available for takeoff
+- Performance Charts
+	- Take into account all of the above information, and more (weight, configuration, etc.)
+	- Reference takeoff & climb performance charts (generally, takeoff distance & takeoff climb)
+	- Verify required distance and climb abilities are compatible with the runway/environment.
+- Pilot Capability
+	- Set and strictly adhere to personal minimums (runway length/width, winds, weather, etc.)
+	- Ensure proficiency and safety
+- Configuration
+	- Reference the POH and Before Takeoff checklist
+- Best Angle versus Best Rate of Climb
+	- Best Rate of Climb (VY)
+		- The airspeed producing the most altitude gain in the least time (max feet per minute)
+		- Airspeed where the most excess power is available over that required for level flight
+		- Used in normal takeoff and climb procedures
+	- Best Angle of Climb (VX)
+		- The airspeed that will produce the most altitude gain in a given distance
+		- Airspeed where the most excess thrust is available over that required for level flight
+		- VX will result in a steeper climb path, but will take longer to reach altitude than a climb at VY
+		- Therefore, VX is used in clearing obstacles after takeoff
+![[Pasted image 20261209105944.png]]
+- Normal Climb (Cruise Climb)
+	- Performed at an airspeed recommended by the airplane manufacturer
+- Usually faster than the best rate of climb, and provides better cooling, control, and visibility
+- Normal Takeoff
+	- Takeoff Roll
+	- Taxi onto the Runway
+		- Complete the before-takeoff checklist before taxiing onto the runway
+		- Controlled Airport
+			- Never taxi onto a runway without a specific clearance
+			- Clear the area before crossing the hold short lines
+		- Uncontrolled Airport
+			- Announce intentions on the CTAF to alert other aircraft of your position and intentions.
+			- Use other radio calls to build a mental picture of the traffic in the area and how it may affect you.
+			- Check the runway & final approach are clear.
+			- Entering any runway, verify the runway assigned matches the runway you are on
+		- Aligning the aircraft
+			- Align with the intended takeoff direction; straighten the nosewheel
+			- Centerline sight picture
+			- Note ground points aligned with the runway to help maintain runway centerline in the climb
+* Release the brakes and advance power
+	- After releasing brakes, smoothly and continuously advance to takeoff power
+	- Ensure both feet are on the rudder pedals and not pressing on the brakes
+	- Expect left yaw when power is added – maintain centerline with right rudder
+- Gaining Speed
+	- Check the engine instruments for proper operation, and verify airspeed indicator operation
+	- Announce “gauges green,” “airspeed alive”
+	- If improper indications, abort the takeoff and stop straight ahead
+	- Use rudder to keep the nose of the airplane tracking down the centerline of the runway
+	- Visual picture - Centerline between outer leg and control stick
+	- Don’t use the brakes to steer
+	- As speed increases, flight controls become more effective
+	- Progressively smaller rudder pressures are necessary to maintain direction
+- Lift-Off
+- Rotation (VR)
+	- As the aircraft reaches VR, gently pull back on the controls to establish a climb at VY.
+	- Pitch varies with weight and density altitude
+	- Wings are kept level with ailerons
+	- Use rudder pressure to stay straight & coordinated
+- Visually
+	- Maintain centerline, pitch, bank with outside references & glances to instruments
+	- 90% outside, 10% inside
+- Initial Climb
+	- Pitch for VY (VY + takeoff power = max altitude in min time)
+		- Provides the most altitude in the case of an emergency
+		- Adjust pitch and bank with reference to the natural horizon; verify with instruments
+		- Make slight adjustments in relation to the natural horizon
+		- Glance at the instruments to verify the new attitude is correct; repeat
+	- Maintain extended centerline to avoid drifting into obstructions / other aircraft
+	- Identify two points in line and ahead of the runway to use as a tracking reference
+	- Scan vigilantly
+- Climb Checklist
+	- Perform the climb checklist when at a safe altitude and under control (500’ AGL, or as required)
+	- The checklist can be delayed to continue flying the aircraft – always fly first.
+- Common Errors
+	- Failure to review AFM/POH and performance charts before takeoff
+	- Failure to adequately clear the area before taxiing into position on the active runway
+	- Abrupt use of the throttle
+	- Failure to check engine instruments for signs of malfunction after applying takeoff power
+	- Failure to anticipate left-turning tendency & overcorrecting for left-turning tendency
+	- Relying solely on the airspeed indicator rather than developing an understanding of visual references and tracking clues of airplane airspeed and controllability during acceleration and lift-off
+	- Failure to attain proper lift-off attitude
+	- Over-control of elevators during initial climb-out and lack of elevator trimming
+	- Limiting scan to areas directly ahead of the airplane, causing a wing to drop immediately after lift-off
+	- Failure to attain/maintain best rate-of-climb airspeed (VY) or desired climb airspeed
+	- Failure to employ principles of attitude flying during climb-out, resulting in “chasing” the airspeed
+Crosswind Takeoff and Climb
+- Basics
+	- Basic steps are the same as a normal takeoff
+	- Differences ensure the centerline is maintained and a smooth takeoff with wind pushing across the runway
+- Aileron is applied into the wind, and rudder is used to maintain the centerline (sideslip)
+	- Aileron keeps the wings level during the takeoff roll
+	- Rudder keeps the nose tracking down the centerline
+	- Right rudder is used to counter left-turning tendencies, but:
+	- If there is a crosswind from the left, additional right rudder will be required
+	- If there is a crosswind from the right, less right rudder will be required
+	- Once established in the climb, transition from the sideslip to a crab
+	- Improper corrections can result in skipping, sideways movement, and side stress on the landing gear
+- Takeoff Roll
+- Taxi onto the Runway
+	- Complete the before takeoff checklist before taxiing onto the runway
+	- Clear the runway & approach
+	- Verify correct runway
+	- Align with the runway and straighten the nosewheel
+- Hold Full aileron into the wind as the roll is started
+	- Downward force on the upwind wing prevents it from rising
+- Release the brakes
+	- Same as a normal takeoff, but with full aileron into the wind
+	- Smoothly and continuously advance the throttle to takeoff power
+	- Apply rudder to counter left-turning tendencies & weathervane
+- Gaining Speed
+	- As forward speed increases, ailerons become more effective, and the crosswind becomes more of a relative headwind.
+- ![[Pasted image 20261209111827.png]]
+	* Aileron pressure into the wind should gradually be reduced 
+	* Adjust rudder to continue straight down the centerline
+- Lift-Off
+	- In a significant crosswind, stay on the ground slightly longer for a smooth/definite takeoff.
+	- Apply back pressure to establish the pitch attitude for VY
+	- Maintain crosswind corrections during liftoff to prevent drifting/skipping
+	- Downwind wing and main wheel may rise first
+	- This is preferred to side-skipping
+- ![[Pasted image 20261209111952.png]]
+	- When the plane leaves the ground, maintain drift correction
+	- Visual: Maintain centerline, pitch/bank (slip) with outside references
+	- Instruments: Verify pitch attitude to maintain VY
+- Initial Climb
+	- Maintain a sideslip until the climb is established, then crab into the wind.
+	- Sideslip creates excess drag and reduces performance
+	- Turn the nose into the wind to offset the wind with the wings level
+	- Turn coordinator should be centered for coordinated flight
+		- Use an outside scan to maintain pitch and bank
+		- Use two points ahead of and in line with the runway to maintain extended runway centerline
+		- 90% outside, 10% inside
+		- Continue the same as a normal climb
+- Climb Checklist
+	- Climb to 500’ AGL, and perform the ‘Climb Check’
+	- Checklist can be delayed to fly the plane; if things are busy, fly first
+- Common Errors
+	- Using less than full aileron pressure into the wind initially on the takeoff roll
+	- Mechanical use of aileron control rather than judging the lateral position of the airplane on the runway with visual cues and applying sufficient aileron to keep the airplane centered laterally
+	- Side-skipping due to improper aileron application
+	- Inadequate rudder control to keep the airplane parallel to the centerline and pointed straight ahead in alignment with visual references
+	- Excessive aileron input in the latter stage of the roll resulting in a steep bank into the wind at lift-off
+	- Inadequate drift correction after lift-off
+- Hazards and Emergencies
+	- Rejected Takeoff
+		- Circumstances such as engine malfunctions, inadequate acceleration, runway incursions, ATC conflict, or another emergency can result in a takeoff having to be rejected on the runway.
+		- Ensure sufficient runway to accelerate to VR and stop on the runway
+		- Before takeoff, identify a point at which the plane should be airborne
+		- If not airborne, take immediate action
+	- Rejected Takeoff Procedures
+		- Follow procedures specified in the POH
+		- Generally, power idle, and apply maximum braking while maintaining directional control
+		- If required to shut down the engine due to a fire or any other reason
+		- Mixture to idle cutoff and magnetos off
+	- Engine Failure
+		- Time is of the essence
+		- Unless prepared, there is a strong chance the pilot makes a poor decision or no decision.
+		- Practice, Plan, then brief the plan
+	- Procedures
+		- Step one: Maintain aircraft control
+		- During the takeoff roll
+		- Reject the takeoff and stop straight ahead
+		- Immediately following takeoff
+			- If there is sufficient runway available straight ahead, land on the remaining runway
+			- Ensure you know how much runway you need (descent + landing distance)
+		- During the takeoff climb
+			- Aircraft will have full power, a high pitch attitude, and right rudder
+			- When the engine fails, lower the nose (best glide) and release right rudder
+			- Once in control, establish a glide toward a landing area & start emergency procedures
+			- Time and altitude permitting, notify ATC, accomplish applicable checklists, attempt a restart
+### Wind Shear
+ * A sudden, drastic change in wind speed and/or direction over a very small area
+* While wind shear can occur at any altitude, low-level wind shear is especially hazardous.
+- Why is it dangerous?
+	- Violent updrafts and downdrafts (up to 6,000 fpm) / abrupt changes to horizontal movement
+	- Rapid changes in performance (tailwind shears to headwind, or headwind to tailwind)
+- ![[Pasted image 20261209112720.png]]
+	- Microbursts
+		- Most severe type of wind shear
+		- Characteristics
+			- 1-2 miles across
+			- Lifespan of 5-15 mins.
+			- Strong downdrafts
+			- Strong turbulence
+			- Headwind gains/losses of 30-90 knots
+* Indications
+	- You might see Intense rain shaft at the surface, but virga at cloud base; ring of blowing dust
+- Follow the POH procedures. If none, general techniques include:
+	- Higher power and faster approach speed (add ½ the gust factor to approach speed)
+	- Stay as high as feasible until necessary to descend
+	- Go around at the first sign of an unexpected pitch or airspeed change
+	- It is important to get FULL power and get the plane climbing
+	- If the aircraft is descending toward the ground, ensure max power; increase pitch attitude as far as possible without stalling the airplane.
+	- Intent is to keep flying as long as possible in hope of exiting the shear
+	- [Aviation Weather Handbook (FAA-H-8083-28)](https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/faa-h-8083-28b-aviation-weather-handbook) Ch. 22 pgs. 7-18 for more details
+
+- **Wake Turbulence** [(AC 90-23)](https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/1023467) 
+- **What is it?**
+	- The difference between the high and low pressure below/above the wing causes the air to move outward, upward, and around the wingtips, leading to counter-rotating vortices.
+	- All aircraft generate wake turbulence during flight
+	- The larger the aircraft, the stronger the vortices
+	- Vortices are strongest when the pressure differential is greatest (heavy, clean, slow)
+- **Why is it Dangerous?**
+	- Rolling moments can exceed control authority and/or damage the aircraft
+	- Wake turbulence can be encountered in any phase of flight (usually strongest at departure)
+- **Vortex Behavior**
+	- Vortices are generated when an aircraft leaves the ground until it touches down.
+	- ![[Images/CFI - Wake Turbulence During Takeoff and Landing.png]]
+	- Remain about a wingspan apart and drift with wind at altitudes > a wingspan above the ground.d
+	- Sink at a rate of several hundred FPM, slowing descent and diminishing in strength over time.
+	- When close to the ground (100-200’), they tend to move laterally at 2-3 knots.
+	- A crosswind decreases lateral movement of the upwind vortex and increases vortex downwind.
+- **Low Altitude Maneuvering**
+	- A small problem at high altitude can quickly become a big problem at a low altitude.
+	- Quick, panicked maneuvers, especially if slow, can result in a stall/loss of control near the ground.
+- **Low Altitude Stall/Spin**
+		- A low-altitude stall or spin can leave little to no recovery time
+	- ALWAYS maintain coordination and airspeed at low altitudes
+	- If you get any indication of a stall at low level, recover, and climb to a safe altitude
+	- Spin
+		- A spin is a result of a stall + yaw
+		- Prevention
+			- Recover at the first sign of a stall
+			- Maintain coordination
+			- Do not use abrupt, excessive pressure inputs (especially back elevator pressure)
+- Recovery (PARE)
+	- **P**ower - Idle
+	- **A**ilerons - Neutral
+	- **R**udder - Full rudder opposite the spin direction
+	- **E**levator - Brisk, positive forward pressure (nose down)
+		- Once the spin has stopped, neutralize the rudder and raise the nose - be careful not to stall
+		- Different aircraft respond differently to spins and spin recoveries; follow the POH procedures
+- **Collision Hazard**
+	- **Collision Avoidance**
+		- Scanning
+		- Short, regularly spaced eye movements bringing successive areas into the central visual field
+		- Movements shouldn’t exceed 10o; each area should be observed for at least one second.
+		- Clearing Procedures
+			- Before Takeoff: Scan the runway and final approach for other traffic
+			- Climbing: Execute gentle banks to scan above/below the wings as well as other blind spots
+			- Pattern: Scan for other traffic; enter traffic pattern at pattern altitude
+			- Uncontrolled Fields: Be conservative with spacing during takeoff and in the pattern
+		- Clearly communicate intentions & location
+		- Operation Lights On (voluntary FAA safety program )
+		- Turn on landing lights during takeoff and when operating below 10,000’, day or night
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+- **Terrain**
+	- Be aware of terrain that could cause a hazard during the climb or descent into the airfield.
+	- Study charts and use maximum elevation figures (MEFs) and other data
+	- Be extra vigilant at night, when terrain may be impossible to see until it is too late
+	- Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119)
+	- Anywhere: Altitude allowing an emergency landing without undue hazard to persons or property
+	- Congested Areas: 1,000’ above the highest obstacle within 2,000’
+	- Other than Congested Areas: 500’ above the surface, except when over open water/sparsely populated areas, then no closer than 500’ to any person, vessel, vehicle, or structure
+	- Obstacles & Wire Strikes
+	- Many structures can significantly affect safety below 500’ AGL and particularly below 200’ AGL
+		- Obstacles can be found in the NOTAMs and the Terminal Procedures (IFR document)
+		- < 200’ AGL are unmarked/lighted power lines, antenna towers, etc.
+		- Antenna towers can reach over 1,000-2,000’ AGL and their guy wires can extend 1,500’ horizontally.
+	- Scan vigilantly during taxi for aircraft and obstacles - If unsure of clearance, stop until you’re sure.
+- **Runway Incursion**
+	- Be aware of the airplane’s position and be aware of other aircraft and vehicle operations at the airport.
+	- Read back all runway crossing and/or hold short instructions
+	- Review airport layouts & know airport signage
+	- Review NOTAMs
+	- Study & use proper phraseology
+	- Check for traffic before crossing any runway hold line or entering any taxiway.y
+	- Turn on lights and the rotating beacon or strobes when taxiing.

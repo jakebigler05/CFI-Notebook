@@ -1,0 +1,222 @@
+Why?
+- It instills judgment and procedures necessary for accurately flying the plane without power to a safe landing.
+
+What?
+- An approach and landing made by gliding with the engine idling through a 180° pattern begun abeam a specified touchdown point on the runway to a touchdown at or within 200’ beyond that point.
+
+How?
+- Basics
+	- Executed by gliding at idle power from a given point on the downwind leg to a preselected landing spot. The glide path is constantly assessed to land on the selected spot.
+	- Key positions (points where one can judge whether the glide will safely reach the desired point)
+		- Downwind Key Position: Abeam intended point of landing, where power is reduced to idle
+		- Base Key Position: On base, 45° from landing point
+	- Configuring
+		- Normal landing configuration, but flaps are used as necessary to control the glide path of the approach.h
+		- Trim for best glide airspeed
+	- Flying the Power-Off Descent
+		- Pitch is used to maintain the best glide airspeed
+		- Speeds higher than best glide result in a steeper descent angle; lower speeds result in rapid settling
+		- Attempt to fly a normal pattern but keep in mind that:
+			- Various factors will change the pattern size (wind, altitude, approach speed, etc.)
+			- Not a mechanical maneuver - altitudes, pattern size, when to configure, etc. will need to be adjusted
+		- Tools at the pilot’s disposal:
+			- Drag – Flaps, forward slips, drag devices (if available)
+				- Forward Slips: Fuel Flow, Tail Stalls, and Airspeed Control
+					- Fuel Flow: Uncoordinated flight may pull fuel away from the fuel lines/engine
+					- Tail Stalls: At high AOAs the horizontal stab may be blocked from the relative wind
+					- Airspeed: Potential for airspeed indications due to pitot/static port position & relative wind
+					- For more details, see VII.M. Slip to a Landing – Forward Slip Operations
+			- Airspeed – Faster or slower than best glide increases the rate of descent
+			- Pattern Size – Turning base early/late, dogleg to final, S-turns
+		- A stable approach is a predictable approach
+		- Correct for deviations from the glide path without power
+			- Configuration (configure early, or delay configuration as necessary), drag (slip), airspeed, etc.
+			- Trim for best glide speed to avoid large swings in pitch & airspeed
+		- Do what’s necessary if the approach cannot be completed safely
+			- In the case of training, add power, go around, and try again
+			- In a real-life scenario, decide on and execute the best course of action based on the situation
+			- Don’t attempt to increase the rate of turn with rudder; this could lead to a crossed-control stall
+- Runway & Touchdown Point
+	- Limitations
+		- Chapter 2 of the POH – Review applicable limitations
+		- Can include Max weights, CG limitations, Crosswind/Tailwind restrictions, Runway length/width limitations, flap & gear extension speeds, stall speeds, and more
+	- Wind
+		- Preferred to land with a headwind – reduces landing distance
+		- Tailwinds increase ground speed and ground roll
+		- Ensure any crosswind is within limits (personal & POH)
+	- Atmospheric Conditions (density altitude)
+		- Affects climb capability in the case of a go-around
+		- Higher density altitude = higher true airspeed, which increases the landing roll
+	- Runway Characteristics
+		- Surface: More friction associated with softer surfaces decreases landing roll
+		- Gradient: Downsloping runway increases landing roll
+		- Condition: Dry, wet, snow, ice, etc. affect brake effectiveness
+		- Available Distance: Compare to the required landing distance
+	- Performance Charts
+		- Take into account all of the above information, and more (weight, configuration, etc.)
+		- Verify required landing distance based on the specific conditions (atmospheric, airplane, etc.)
+	- Pilot Capability: Strictly adhere to personal minimums – Ensure proficiency and safety
+	- Runway Selection
+		- Combination of all the above factors
+		- Generally, boils down to Limitations + Performance + Personal Minimums
+	- Touchdown & Aiming Point
+		- Select an easily recognizable touchdown point (Ex., a specific mark, the 500’ or 1,000’ markers, etc.)
+		- Must touch down at or within 200’ beyond the point (Ensure ample space before/after the point)
+		- Choose an Aiming Point – Considerations:
+			- Standard flare/float distance (varies with aircraft – i.e., a DA20 will glide a lot further than an Archer)
+			- Wind – Headwind decreases float; aim closer to the touchdown point (opposite for tailwind)
+			- Airspeed – If approaching faster than normal, aim earlier (longer float)
+- Power-Off 180 Maneuver
+	- Downwind Leg - 1,000’ AGL
+		- Complete the before-landing checklist as normal (midpoint)
+		- Abeam the selected touchdown point (downwind key); reduce the throttle to idle (Key Position)
+		- Maintain altitude until reaching best glide speed; pitch for best glide speed, trim to maintain
+		- Be aware of and anticipate how wind will affect the pattern
+	- Turn to the Base Leg
+		- Base is positioned as needed based on altitude and wind
+		- If the headwind on final is strong or the plane is low, base will need to be started early
+		- If the wind is calm or the plane is high, downwind may need to be extended
+		- Turn to base should be a uniform turn with a medium or slightly steeper bank
+		- Bank and amount of turn will depend on glide angle and the wind speed
+	- Base Leg
+		- Crab to maintain the base leg (amount of crab can indicate wind on final)
+		- Base Key Position – 45° to the landing point
+			- Use this position to further evaluate the descent and adjust
+			- Ex: if very low, turn directly to the runway
+			- Flaps are often used at this position (approach flaps - landing flaps only with landing assured)
+			- Remember, once flaps are lowered, they should not be raised
+		- Tailwind on the base leg
+			- Tailwind on base (crosswind on final) tends to result in being higher than desired, and vice versa.
+			- High groundspeed = less time to descend and vice versa
+		- Aim Point
+			- Watch the position of the aim point in relation to the window/windscreen
+			- Steady position = maintaining glide path
+			- Moving up = moving below glidepath – Moving down = moving above glidepath
+			- Moving up: maintain glide, delay configuring
+			- Moving down: consider drag, S-turns, etc.
+	- Turning to Final
+		- Intent is to roll out aligned with the runway centerline (adjust for wind)
+		- Keep coordinated; do not use rudder to increase rate of turn to align with the runway
+	- Final Approach
+		- Verify the landing checklist is complete
+		- Configuration
+			- Unless low, lower the approach flaps if not accomplished on the base leg
+			- Lower the landing flaps only when landing is assured
+		- Maintain a Stabilized Approach
+			- Energy Management
+				- Reference Appendix A. Energy Management as needed for more detailed energy management concepts
+			- Be proactive in maintaining the aim point
+			- Adjustments will vary based on the approach – gauge the situation
+			- If high (aim point moving down), use flaps, s-turns, slips, airspeed changes, etc.
+			- If low (aim point moving up), go directly to the runway; delay configuration.
+			- Consistent, slight adjustments help to maintain a stable approach and lead to on-target landings.
+			- Large, abrupt changes lead to inconsistent descents, airspeeds, and unstable approaches.s
+		- Crosswind
+			- Crab into the wind until ready to establish a sideslip for landing
+	- Roundout & Touchdown
+		- Although accuracy is important, a safe/properly executed approach and landing are vital.
+		- Commercial ACS requires touchdown at proper pitch attitude, on or within 200’ beyond the specified point with no side drift and the longitudinal axis aligned/over the centerline.
+		- Make a safe, normal, power-off landing.g
+		- Don’t force the plane down or stretch the glide as it may result in a hard landing or stall.
+		- Use a sideslip during landing to correct for crosswinds
+		- Flap Technique: If low, flaps can be delayed and used when approaching the runway for added float
+	- Directional Control
+		- Maintain directional control with rudder and increase crosswind corrections while slowing.
+		- Use minimum braking, and don’t apply the brakes until firmly on the ground / under control.l
+		- Use equal pressure on both brakes to prevent swerving or loss of control.l
+
+### Common Errors
+- Failure to establish approach and landing configuration at the proper time or in the proper sequence
+- Failure to identify the key points in the pattern
+- Failure to establish and maintain a stabilized approach
+- Failure to consider the effect of wind and landing surface
+- Improper use of power, wing flaps, or trim
+- Improper procedure during roundout and touchdown
+- Failure to hold back elevator pressure after touchdown
+- Poor directional control after touchdown
+- Improper use of brakes
+
+### Hazards & Emergencies
+- Wind Shear
+	- What is it?
+		- A sudden, drastic change in wind speed and/or direction over a very small area
+		- While wind shear can occur at any altitude, low-level wind shear is especially hazardous.
+	- Why is it dangerous?
+		- Violent updrafts and downdrafts (up to 6,000 fpm) / abrupt changes to horizontal movement
+		- Rapid changes in performance (tailwind shears to headwind, or headwind to tailwind)
+		- Microbursts
+	- Handling Wind Shear
+		- If possible, avoid it
+		- Aviation Weather Handbook (FAA-H-8083-28) Ch. 22 pgs. 7-18 for more details
+- Wake Turbulence
+	- What is it?
+		- The difference between the high and low pressure below/above the wing causes the air to move outward, upward, and around the wingtips, leading to counter-rotating vortices.
+	- Why is it Dangerous?
+		- Rolling moments can exceed control authority and/or damage the aircraft
+		- Wake turbulence can be encountered in any phase of flight (usually strongest at
+	- Avoidance Procedures – Landing after a large aircraft:
+		- On the same Runway
+			- Stay at/above their approach path & land beyond their touchdown point (Figure A)
+		- On a Parallel Runway (< 2,500’ away)
+			- Consider drift & stay at/above their flight path; note touchdown point (Figure B)
+		- On a Crossing Runway
+			- Cross above their flight path (Figure C)
+		- Departing on the same Runway
+			- Land before their rotation point
+		- Departing a Crossing Runway: Note their rotation point; if that point is past the intersection, land before the intersection
+			- If they rotate before the intersection, avoid flight below their flight path.
+			- Abandon the approach unless a landing is ensured well before reaching the intersection.
+		- Executing a Low Approach, Missed Approach, or Touch-and-Go
+			- Wait at least 2 minutes before landing
+- Distractions, Task Prioritization, SA
+	- Distractions
+		- They’re dangerous – Remove them from view or, if a person, explain the situation and ask them to stop.
+		- Sterile flight deck during taxi, takeoff, and climb as well as descent and landing.g
+		- Fly first! Aviate, Navigate, Communicate
+	- Situational awareness (SA) & Disorientation
+		- Extremely important, especially in the pattern
+		- Maintain SA
+			- Know where you are, what’s coming next, and stay ahead of the airplane
+			- Be aware of other traffic. Build a 3d picture based on what you see and hear on the radio
+			- If SA or orientation is lost, admit it, and fix it
+		- Disorientation: Get the aircraft to a safe attitude, airspeed, and altitude
+	- Task Prioritization
+		- Divide attention between the aircraft, scanning, and communicating (ATC or CTAF)
+		- No one responsibility should take your full attention for more than a short period.
+		- Understand what tasks need to be accomplished and when (use SOPs & checklists)
+		- Recognize when you are getting behind and find a way to catch up
+		- If tasks are piling up, "Attack the largest alligator" – Deal with the most pressing problem
+		- Safety is the number one priority – Aviate, Navigate, Communicate
+- Low Altitude Maneuvering
+	- A small problem at high altitude can quickly become a big problem at a low altitude.
+		- Quick, panicked maneuvers, especially if slow, can result in a stall/loss of control near the ground.
+	- Low Altitude Stall/Spin
+		- Spin
+			- Recovery (PARE)
+				- Power – Idle
+				- Ailerons – Neutral
+				- Rudder – Full rudder opposite the spin direction
+				- Elevator – Brisk, positive forward pressure (nose down)
+				- Once the spin stops, neutralize the rudder & raise the nose, being careful not to stall again
+			- Different aircraft respond differently to spins and spin recoveries; follow the POH procedures
+	- CFIT (Controlled Flight into Terrain) – AC 61-134: General Aviation CFIT Awareness
+- Collision Hazards
+	- Collision Avoidance
+		- Scanning
+		- Clearing Procedures
+		- Operation Lights On (voluntary FAA safety program)
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+	- Terrain
+		- Be aware of terrain that could cause a hazard during the climb or descent into the airfield.
+- Obstacles & Wire Strikes
+	- Many structures can significantly affect safety below 500’ AGL and particularly below 200’ AGL
+	- Obstacles can be found in the NOTAMs and the Terminal Procedures (IFR document)
+	- < 200’ AGL are unmarked/lighted power lines, antenna towers, etc.
+	- Antenna Towers: Numerous antennas extend over 1,000’-2,000’ AGL
+		- Most are supported by guy wires which can extend 1,500’ horizontally
+	- Overhead Wires: Wires and lines span runway departures and landmarks pilots frequently follow
+		- Lakes, highways, railroad tracks, etc. (may not be lit)
+- Airport Surface
+	- Be alert for vehicles, persons, wildlife, or anything that could cause a hazard.
+	- Reject or delay takeoff, as required. Go around if landing
+	- Scan vigilantly during taxi for aircraft and obstacles – If unsure of clearance, stop until you’re sure

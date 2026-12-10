@@ -1,0 +1,145 @@
+Why?
+- This maneuver greatly develops the pilot’s coordination, orientation, planning, and accuracy of control during maximum performance flight.
+- In real-life scenarios, it provides the pilot with the ability to make a maximum performance climbing turn which can be useful in confined areas.
+
+What?
+- A maximum performance climbing turn beginning from approximately straight and level flight and ending at the completion of a precise 180° turn in a wings-level, nose-high attitude at the minimum controllable airspeed.
+- The plane should gain the most altitude possible for a given degree of bank and power setting without stalling.
+
+How?
+- Aerodynamics Recap
+	- Maneuvering Speed (VA)
+		- Maximum speed at which the aircraft will stall before exceeding airframe limitations
+		- Above VA, full control deflection can lead to stresses greater than the plane is designed to handle
+		- Weight Changes
+			- VA increases with weight - This means the aircraft can maneuver at higher speeds when heavy
+			- The higher the weight, the higher the AOA needed to maintain level flight
+			- Wing is closer to the critical AOA, meaning it takes less back pressure (or G load) before a stall
+			- Less ability to put excess Gs on the airframe
+		- Perform all maneuvers, chandelles included, at or below VA
+	- Bank Angle, Load Factor and Stall Speed
+		- Basics
+			- Load factor is the result of two forces: Centrifugal force & Weight
+			- Assuming level flight, as bank angle increases, the load factor and stall speed also increase
+			- The opposite also applies – decreasing bank angle decreases load factor and stall speed
+		- Load Factors
+			- As bank increases beyond 45°, the loads on the aircraft increase rapidly
+			- 60° bank = load factor of 2 Gs
+			- 70° bank = approximately 3 Gs
+		- Stall Speed
+			- Stall speed increases in proportion to the square root of the load factor
+			- Ex. In a 3G turn, a plane that normally stalls at 50 KIAS will stall at about 85 knots
+		- Chandelles & Accelerated Stalls
+			- The airplane will stall at a higher indicated airspeed when excessive maneuvering loads are imposed.
+			- Smoothly and positively apply the control pressures to execute the chandelle.
+			- Abrupt, aggressive control inputs could lead to an accelerated stall
+	- Overbanking Tendency
+		- As the turn radius gets smaller, a difference develops between the speed of the inside & outside wings.g
+		- The outside wing travels a longer path in the same amount of time as the inside wing, and thus generates more lift.
+		- Difference in lift can increase bank
+			- Shallow Bank: Lift differential is overcome by lateral stability
+			- Medium Bank: Lift differential matches lateral stability
+			- High Bank: Lift differential outweighs lateral stability
+				- Aircraft continues to bank even with neutral flight controls
+				- Aileron pressure is required in the direction opposite the turn to maintain bank angle
+		- Overbanking Tendency & the Chandelle
+			- Opposite aileron is necessary in the slow, nose-high turn near the top of the Chandelle to prevent overbanking
+	- Turn Rate & Radius
+		- Turn Rate: Degrees per second the aircraft is turning
+			- Affected by both the bank angle and airspeed
+			- As bank angle increases, so does the rate of turn
+			- As airspeed increases, the rate of turn decreases
+		- Turn Radius: Size of circle an aircraft would fly during a turn
+			- Also affected by both the bank angle and airspeed – but opposite to turn rate
+			- As bank angle increases, the radius of turn decreases
+			- As airspeed increases, the radius of turn increases
+		- Confined Area Operations
+			- Minimizing radius and maximizing turn rate provide the most confined area for a turn (higher bank and slower airspeed)
+- Maximum Performance & Energy Management
+	- The plane should gain the most altitude possible for a degree of bank and power setting without stalling – However, since numerous variables affect the amount of altitude gained, altitude gained is not a criterion for the quality of the chandelle.
+	- Energy Management
+		- If pitch is increased too little or too slowly, climb performance is limited.
+		- If pitch is increased too high, or too quickly, the aircraft will stall before completion.
+		- Energy must be balanced to maximize performance
+- Performing the Chandelle
+	- Before Starting
+		- Select an altitude – no lower than 1,500’ AGL
+		- Pre-maneuver checklist; clear the area
+		- Straight-and-level at VA, with flaps/gear UP
+		- Note/bug the heading (rollout will be on the reciprocal heading)
+		- Choose a visual reference point 90° off the wing in the direction of the turn
+	- First 90° – Constant Bank, Changing Pitch
+		- Smoothly Enter a Coordinated 30° Turn
+			- Maintain 30° of bank until 90° point
+			- Adjust for variations/overbanking tendency (as speed decreases, overbanking increases)
+		- Apply Max Power & Initiate a Climbing Turn
+			- Maintain bank angle and coordination as power is increased
+			- No other power adjustments are made during the maneuver
+			- Smoothly apply back pressure to reach the highest pitch attitude as 90° of the turn is completed
+			- Intent is to be halfway between entry speed and min controllable airspeed at the 90° point
+			- Divide attention between visual references, the 90° reference point, and instruments
+			- If the pitch is increased too quickly, the aircraft will stall before reaching 180°
+			- If the pitch is increased too slowly, the aircraft will not come close to the stall speed
+		- Coordination
+			- As speed decreases, the  torque effect becomes more pronounced & controls become less effective
+			- Right rudder should be gradually increased to control yaw and keep coordinated
+			- In a left turn, less right rudder will be necessary than in a right turn
+		- 90° Point
+			- Airspeed should be about midway between entry speed & minimum controllable speed
+			- Bank is at 30°; pitch is at the highest pitch attitude
+	- 2nd 90° – Constant Pitch, Changing Bank
+		- Roll out of the Bank at a Constant Rate
+			- Roll out approximately 10° of bank for every 30° of heading change
+		- Keep Pitch Attitude Constant
+			- As airspeed decreases, increased back pressure is required to maintain pitch
+			- Left turning tendencies become more prevalent; right rudder is necessary to remain coordinated
+		- 180° Point
+			- Airspeed should just be reaching minimum controllable airspeed
+			- Bank has been reduced to wings level
+			- Pitch is at the highest pitch attitude
+		- Rollout
+			- Time the rollout so that wings are level at the 180° point
+			- Pitch attitude should be held momentarily while at the minimum controllable airspeed
+			- Left Chandelle Rollout: Requires considerable right rudder
+			- Right Chandelle Rollout: Less right rudder correction is needed
+			- Right rudder should be gradually released; use left rudder if necessary
+			- In either case, once the wings are level, torque/p-factor are acting alone again
+		- Finishing the maneuver
+			- Gradually reduce pitch to level flight, and accelerate while maintaining altitude.
+			- Increase right rudder as pitch decreases to counter gyroscopic precession of the propeller.
+			- Adjust pitch, power, and trim for cruise flight.t
+
+### Common Errors
+- Not clearing the area. a
+- Initial bank is too shallow, resulting in a stall
+- Initial bank is too steep,p failing to gain maximum performance
+- Allowing the bank angle to increase after initial establishment
+- Not starting the recovery at the 90° point in the turn
+- Allowing the pitch attitude to increase as the bank is rolled out during the second 90° of the turn
+- Leveling the wings before the 180° point is reached
+- Pitch attitude is low on recovery, resulting in airspeed well above stall speed
+- Application of flight control pressures is not smooth
+- Poor flight control coordination
+- Stalling at any point during the maneuver
+- Execution of a steep turn instead of a climbing maneuver
+- Not scanning for other traffic during the maneuver
+- Flying by reference to the instruments rather than visual references
+
+### Hazards
+- Dividing Attention
+	- Crosscheck focus is primarily on outside references with glances inside for airspeed, altitude, etc.
+	- Overconcentration inside or outside will result in the other being neglected and a poor maneuver.r
+	- Orientation is not just aircraft attitude, but also where you are and what or who is around yyou u
+	- In the case of an unsafe situation/orientation, stop the maneuver and fix the problem – Safety first!
+- Distractions, Situational Awareness & Disorientation, Task Prioritization
+	- Distractions: Remove from view or ask passengers to stop; focus on aircraft performance and clearing for traffic (Aviate, Navigate, Communicate)
+	- Situational Awareness & Disorientation: Divide attention between inside and outside references; stay ahead of the airplane; if disoriented, stop the maneuver and recover to a safe attitude, airspeed, and altitude
+	- Task Management: Divide attention between flying the aircraft, visual scanning, and communicating
+- Low Altitude Maneuvering & Low Altitude Stall/Spin
+	- Terminate/perform the maneuver no lower than 1,500’ AGL; quick, panicked inputs when slow and nose-high can result in an accelerated stall/spin
+	- Prevention: Maintain coordination, avoid abrupt/excessive back pressure, and recover immediately at the first sign of a stall (PARE: Power idle, Ailerons neutral, Rudder full opposite, Elevator brisk forward pressure)
+- Collision Hazards
+	- Scanning: Short, regularly spaced eye movements (not exceeding 10°, at least 1 second per area)
+	- Clearing Procedures: Perform clearing turns above/below/in front/behind before the maneuver and scan continuously during the chandelle
+	- Operation Lights On: Turn on landing lights below 10,000’ day or night
+	- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113), Terrain (MEFs), Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119), and Obstacles/Wire Strikes (antenna towers, guy wires, and unlit overhead wires)

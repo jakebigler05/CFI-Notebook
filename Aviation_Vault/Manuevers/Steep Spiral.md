@@ -1,0 +1,104 @@
+Why?
+- The steep spiral improves techniques for airspeed control, wind drift control, planning, orientation, and division of attention.
+- It also has a practical application in providing a procedure to lose altitude while in preparation for a forced emergency landing.
+
+What?
+- A steep spiral is a constant gliding turn, during which a constant radius around a point on the ground is maintained - similar to turns around a point.
+
+How?
+- Steep Spirals & Emergency Landings
+	- Trains the pilot to efficiently manage an engine failure and set themself up for a successful, controlled landing
+	- In the case of an engine failure, proceed directly to an emergency landing airport/area
+	- Arriving with too much altitude, the pilot can apply the steep spiral to:
+		- Lose altitude while remaining directly over the landing zone
+		- Control and plan the descent to enter downwind at the most suitable altitude based on conditions
+		- Perform a controlled power-off 180 landing
+- Rules
+	- Maintain an equal-radius turn around a point – Approximately ¼ mile is a good reference.
+	- The radius should be such that the steepest bank will not exceed 60°
+	- The smaller the radius, the higher the required bank
+	- Turn Radius
+		- Affected by bank angle and airspeed
+		- As airspeed increases, radius increases
+		- As bank angle increases, radius decreases
+		- To maintain a constant radius, bank ties directly to groundspeed
+		- Higher groundspeed = higher bank & vice versa
+	- Enter on the downwind
+		- Highest groundspeed establishes steepest bank at the start
+	- Continue through three 360° spirals
+		- Should not continue below 1,500’ AGL unless performing an emergency landing in conjunction
+		- Triple the approximate altitude lost per turn and add 1,500’ to plan a minimum entry altitude
+	- Clear the engine when headed into the wind (minimizes variation in groundspeed and radius)
+	- Stay within all published aircraft limitations
+- Performing a Steep Spiral
+	- Before Starting
+		- Establish the required altitude
+		- Select a ground reference point
+			- Small reference point (house, silo, etc.)
+			- Should be in a sparsely populated area that permits an emergency landing
+		- Pre-maneuver checklist & clear the area
+		- Enter on the downwind, ¼ mile off the point
+	- Entering the Spiral
+		- Close the throttle, establish the recommended airspeed, trim the aircraft
+		- When passing next to the point, the aircraft will block the pilot’s view of the point
+			- Technique: Once the point disappears, wait a few seconds, and start the turn when past the reference point, establishing the ¼ radius (an early turn puts you over the point)
+		- Establish the initial bank angle and establish the proper sight picture with the reference point
+			- 45° bank is a good starting point
+			- Discuss the sight picture for your aircraft
+	- During the Spiral
+		- Divide attention between the ground reference point/sight picture, other references, & the instruments.
+		- Monitor altitude lost during each turn to establish the final 360 and plan a pattern entry.y
+		- Wind Correction (Effects of wind)
+			- Adjust bank based on changing winds during the descent to maintain a uniform radius.s
+			- The higher the groundspeed, the steeper the bank required, and vice versa
+			- Higher speeds = bigger radius; therefore, bank must be increased with a tailwind
+			- As the airplane transitions into a headwind, bank must be decreased
+			- Wind direction and speed may change during the descent
+			- Adjust to maintain the ¼ mile radius sight picture
+		- Airspeed Correction
+			- Inconsistent airspeeds vary the turn radius, and therefore the bank required
+			- Adjust pitch to maintain speed – Use small, smooth, proactive changes
+		- Uncoordinated Flight
+			- Uncoordinated flight results in additional drag and airspeed changes
+			- Failure to hold a constant airspeed varies turn radius and the required bank angle
+			- Do not use rudder to increase/decrease the rate of turn to adjust the ground track
+		- Monitor Altitude Lost
+			- In the case of an emergency landing, the pilot will have to decide when to transition to the pattern.n
+			- Monitor the altitude lost in each 360 to know when to stop the spiral and begin the landing.
+			- Preferably, arrive downwind abeam the landing point at pattern altitude & continue a Power-Off 180
+			- Not always going to work perfectly – get as close as possible and adjust from there.
+	- Rolling out of the Turn
+		- After three complete rotations, roll out within 10° of the entry heading
+		- Maintain orientation - Techniques: Bug the entry heading & count the turns out loud
+		- There should be no change in airspeed transitioning to the straight glide
+		- Be smooth, controlled, and coordinated
+
+### Common Errors
+- Not clearing the area. a
+- Inadequate pitch control on entry or rollout
+- Not correcting the bank angle to compensate for wind
+- Poor flight control coordination
+- Ineffective use of trim
+- Inadequate airspeed control
+- Becoming disoriented
+- Performing by reference to the flight instruments rather than visual references
+- Not scanning for other traffic during the maneuver
+- Not completing the turn on the designated heading or reference
+
+### Hazards
+- Dividing Attention between Aircraft Control & Orientation
+	- Crosscheck focus is primarily on outside references with glances inside for airspeed, altitude, etc.
+	- Fixation on one thing results in the others being neglected and a poorly performed maneuver.
+	- Orientation isn’t just aircraft attitude, but also where you are and what/who is around you.
+- Distractions, Situational Awareness & Disorientation, Task Prioritization
+	- Distractions: Remove from view or ask passengers to stop; focus on aircraft performance and clearing for traffic (Aviate, Navigate, Communicate)
+	- Situational Awareness & Disorientation: Divide attention between inside and outside references; stay ahead of the airplane; if disoriented, stop the maneuver and recover to a safe attitude, airspeed, and altitude
+	- Task Management: Divide attention between flying the aircraft, visual scanning, and communicating
+- Low Altitude Maneuvering & Low Altitude Stall/Spin
+	- Terminate the maneuver no lower than 1,500’ AGL; quick, panicked inputs near the ground can result in a stall/spin
+	- Prevention: Maintain coordination, avoid abrupt/excessive back pressure, and recover immediately at the first sign of a stall (PARE: Power idle, Ailerons neutral, Rudder full opposite, Elevator brisk forward pressure)
+- Collision Hazards
+	- Scanning: Short, regularly spaced eye movements (not exceeding 10°, at least 1 second per area)
+	- Clearing Procedures: Perform clearing turns above/below/in front/behind before the maneuver and scan continuously during the spiral
+	- Operation Lights On: Turn on landing lights below 10,000’ day or night
+	- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113), Terrain (MEFs), Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119), and Obstacles/Wire Strikes (antenna towers, guy wires, and unlit overhead wires)

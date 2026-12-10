@@ -1,0 +1,1 @@
+Uncontrolled airspace is airspace that is not designated as any of the controlled airspaces and only includes [[Class G]] airspace.

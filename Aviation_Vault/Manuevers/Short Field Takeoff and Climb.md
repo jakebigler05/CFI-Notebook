@@ -1,0 +1,206 @@
+Why?
+- Short-field takeoffs develop the pilot’s ability to operate the airplane at its maximum takeoff performance capabilities. This develops a better feel for the airplane, resulting in improved takeoffs and airplane control and providing the pilot the ability to use airports that they otherwise could not.
+
+What?
+- A takeoff and climb from fields where the takeoff area is short, or the available takeoff area is restricted by obstructions requiring the pilot to operate the airplane at the limit of its takeoff performance capabilities.
+
+How?
+- Best Rate versus Best Angle of Climb
+	- Best Rate of Climb (VY)
+		- Performed at the airspeed producing the most altitude gain in the least time (max feet per minute)
+		- Airspeed where the most excess power is available over that required for level flight
+		- Used in normal takeoff and climb procedures
+	- Best Angle of Climb (VX)
+		- Performed at an airspeed that will produce the most altitude gain in a given distance
+		- Airspeed where the most excess thrust is available over that required for level flight
+		- VX will result in a steeper climb path, but will take longer to reach altitude than a climb at VY.
+		- Therefore, VX is used in clearing obstacles after takeoff
+		- Precise airspeed control is very important
+		- Small deviations, 5 knots in some airplanes, will result in significant performance reduction
+- Runway Selection
+	- Limitations
+		- Chapter 2 of the POH – Review applicable limitations
+		- Can include Max weights, CG limitations, Crosswind/Tailwind restrictions, Runway length/width limitations, and more
+	- Wind
+	- Aircraft Performance
+		- Atmospheric Pressure
+			- How it affects Performance – As the air becomes less dense, it reduces:
+				- Power, since the engine takes in less air
+				- Thrust, since the propeller is less efficient in thin air (less air is being moved for every rotation)
+				- Lift, because the thin air exerts less force on the airfoils
+		- Runway Characteristics
+			- Surface: More friction associated with softer surfaces – increases takeoff roll
+			- Gradient: Upsloping runway increases takeoff roll – reference the Chart Supplement for gradient
+			- Condition: Dry, wet, snow, ice, etc. affect braking effectiveness
+			- Available Distance: Runway length available for takeoff
+		- Performance Charts
+			- Take into account all of the above information, and more (weight, configuration, etc.)
+			- Reference takeoff & climb performance charts (generally, takeoff distance & takeoff climb)
+			- Verify required distance and climb abilities are compatible with the runway/environment.
+		- Pilot Capability
+		- Runway Selection
+			- Combination of all the above factors
+			- Generally, boils down to Limitations + Performance + Personal Minimums
+
+### Short-Field Takeoff & Climb
+- Configuration
+	- Configure according to the POH
+- Takeoff Roll
+	- Start at the very beginning of the takeoff area. The field is short; don’t waste runway.
+	- Align the airplane with the runway centerline and come to a complete stop
+	- Apply crosswind correction
+		- Aileron into the wind, rudder for centerline – reduce aileron as speed increases
+	- Smoothly and continuously advance the throttle to maximum power
+		- Follow the manufacturer’s procedures (i.e., hold brakes and apply max power)
+	- Check the instruments; announce "airspeed alive," "engine gauges green"
+		- Do not hesitate to abort the takeoff if there is a problem
+	- Maintain directional control with the rudders
+	- The plane should be allowed to roll with full weight on the main wheels and accelerate to liftoff speed.d
+	- Keep the elevator neutral to minimize drag/maximize acceleration
+- Lift-Off
+	- Smoothly and firmly rotate at VR to the pitch attitude that will result in a VX climb.
+		- Use outside references/attitude indicator to maintain the correct attitude
+	- In the case the airplane lifts off before VR, allow the plane to accelerate in ground effect to VX
+		- Preferable to forcing the airplane to remain on the ground with forward pressure
+		- Could result in "wheelbarrowing," reducing acceleration and performance
+	- Do not intentionally raise the nose before VR – results in increased drag and prolonged roll
+	- Once airborne, a wings-level climb should be maintained at VX until obstacles have been cleared
+	- Since the airplane accelerates after liftoff, additional back pressure is required to maintain VX
+	- Remove crosswind corrections and crab into the wind
+- Maximum Performance Climb
+	- Climb at VX until clear of obstacles
+	- Maintain visual references; glance at the attitude/airspeed indicators to check pitch and VX.
+	- Configuration is not changed until clear of obstacles (unless recommended by the manufacturer)
+	- Once clear of obstacles, pitch for VY
+		- Visually – Normal takeoff climb picture
+	- Once stabilized at VY, configure the airplane per the POH; complete the climb checklist as normal.
+
+### Common Errors
+- Failure to review AFM/POH and performance charts before takeoff
+- Failure to adequately clear the area
+- Failure to utilize all available runway/takeoff area
+- Failure to have the airplane properly trimmed before takeoff
+- Premature lift-off resulting in high drag
+- Holding the airplane on the ground unnecessarily with excessive forward-elevator pressure
+- Inadequate rotation resulting in excessive speed after lift-off
+- Inability to attain/maintain VX and/or fixation on the airspeed indicator during initial climb
+- Premature retraction of landing gear and/or wing flaps
+
+### Hazards and Emergencies
+- Rejected Takeoff
+	- Circumstances such as engine malfunctions, inadequate acceleration, runway incursion, ATC conflict, or another emergency can result in a takeoff having to be rejected on the runway.
+		- Ensure sufficient runway to accelerate to VR and stop on the runway
+	- Before takeoff, identify a point at which the plane should be airborne
+		- If not airborne, take immediate action
+	- Rejected Takeoff Procedures
+		- Follow procedures specified in the POH
+		- Generally, power idle, and apply maximum braking while maintaining directional control
+	- If required to shut down the engine due to a fire or any other reason
+		- Mixture to idle cutoff and magnetos off
+	- Especially important to take immediate action on a short-field takeoff
+		- Delaying may result in running out of runway or inability to clear an obstacle
+- Engine Failure
+	- Procedures
+		- Step on, maintain aircraft control
+		- During the takeoff roll
+			- Reject the takeoff and stop straight ahead
+		- Immediately following takeoff
+			- If there is sufficient runway available straight ahead, land on the remaining runway
+			- Ensure you know how much runway you need (descent + landing distance)
+		- During the takeoff climb
+			- Aircraft will have full power, a high pitch attitude, and right rudder
+			- When the engine fails, lower the nose (best glide) and release right rudder
+			- Once in control, establish a glide toward a landing area & start emergency procedures
+			- Time and altitude permitting, notify ATC, accomplish applicable checklists, attempt a restart
+- Wind Shear
+	- What is it?
+		- A sudden, drastic change in wind speed and/or direction over a very small area
+		- While wind shear can occur at any altitude, low-level wind shear is especially hazardous.
+	- Why is it dangerous?
+		- Violent updrafts and downdrafts (up to 6,000 fpm) / abrupt changes to horizontal movement
+		- Rapid changes in performance (tailwind shears to headwind, or headwind to tailwind)
+		- Microbursts
+			- Most severe type of wind shear
+		- Aviation Weather Handbook (FAA-H-8083-28) Ch. 22 pgs. 7-18 for more details
+- Wake Turbulence [(AC 90-23)](https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/1023467)
+	- What is it?
+		- The difference between the high and low pressure below/above the wing causes the air to move outward, upward, and around the wingtips, leading to counter-rotating vortices.
+		- All aircraft generate wake turbulence during flight
+		- The larger the aircraft, the stronger the vortices
+		- Vortices are strongest when the pressure differential is greatest (heavy, clean, slow)
+	- Why is it Dangerous?
+		- Rolling moments can exceed control authority and/or damage the aircraft
+		- Wake turbulence can be encountered in any phase of flight (usually strongest at departure)
+	- Avoidance Procedures – Departing after a large aircraft:
+		- On the same Runway
+			- Rotate before their rotation point and climb above their climb path until turning clear.
+		- Executing a Low Approach, Missed Approach, or Touch-and-Go
+			- Wait at least 2 minutes before takeoff
+			- Vortex hazard may exist along the runway/in the flight path, particularly in a quartering tailwind.
+		- Intersection Takeoffs on the same Runway
+			- Note the larger aircraft’s rotation point and rotate before it
+			- Be alert to adjacent large aircraft operations, particularly upwind of the runway
+			- Avoid headings that cross below the larger aircraft’s path
+- Distractions, Task Prioritization, SA
+	- Distractions
+		- They’re dangerous – Remove them from view or, if a person, explain the situation & ask them to stop.
+		- Sterile flight deck during taxi, takeoff, and climb as well as descent and landing.g
+		- Fly first! Aviate, Navigate, Communicate
+	- Situational Awareness (SA) & Disorientation
+		- Extremely important, especially in the traffic pattern
+		- Maintain SA
+			- Know where you are, what’s coming next, and stay ahead of the airplane
+			- Be aware of other traffic. Build a 3D picture based on what you see and what you hear on the radio
+			- If SA or orientation is lost, admit it, and fix it
+		- Disorientation: Get the aircraft to a safe attitude, airspeed, and altitude
+	- Task Prioritization
+		- Divide attention between the aircraft, scanning, and communicating (ATC or CTAF)
+		- No one responsibility should take your full attention for more than a short period.
+		- Understand what tasks need to be accomplished and when (use SOPs & checklists)
+		- Recognize when you are getting behind and find a way to catch up
+		- If tasks are piling up, "Attack the closest alligator" – Deal with the most pressing problem
+		- Safety is the number one priority – Aviate, Navigate, Communicate
+- Low Altitude Maneuvering
+	- A small problem at high altitude can quickly become a big problem at a low altitude.
+		- Quick, panicked maneuvers, especially when slow, can result in a stall or loss of control close to the ground.d
+	- Low Altitude Stall/Spin
+		- A low-altitude stall or spin can leave little to no recovery time
+		- ALWAYS maintain coordination and airspeed at low altitudes
+		- If you get any indication of a stall at low level, recover, and climb to a safe altitude
+		- Spin
+			- Recovery (PARE)
+				- Power – Idle
+				- Ailerons – Neutral
+				- Rudder – Full rudder opposite the spin direction
+				- Elevator – Brisk, positive forward pressure (nose down)
+				- Once the spin has stopped, neutralize the rudder and raise the nose – be careful not to stall
+			- Different aircraft respond differently to spins and spin recoveries; follow the POH procedures
+	- CFIT (Controlled Flight into Terrain) – AC 61-134: General Aviation CFIT Awareness
+- Collision Hazards
+	- Collision Avoidance
+		- Scanning
+		- Clearing Procedures
+		- Operation Lights On (voluntary FAA safety program)
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+	- Terrain
+		- Be aware of terrain that could cause a hazard during the climb or descent into the airfield.
+		- Study charts and use maximum elevation figures (MEFs) and other data
+		- Be extra vigilant at night, when terrain may be impossible to see until it is too late
+		- Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119)
+	- Obstacles and Wire Strikes
+		- Many structures can significantly affect safety below 500’ AGL and particularly below 200’ AGL
+		- Obstacles can be found in the NOTAMs and the Terminal Procedures (IFR Airport Surface.
+		- Be alert for vehicles, persons, wildlife, or anything that could cause a hazard.
+		- Reject or delay takeoff, as required. Go around if landing
+		- Scan vigilantly during taxi for aircraft and obstacles – If unsure of clearance, stop until you’re sure
+- Runway Incursion
+	- Be aware of the airplane’s position and be aware of other aircraft and vehicle operations at the airport.
+	- Read back all runway crossing and/or hold short instructions
+	- Review airport layouts
+	- Know airport signage
+	- Review NOTAMs
+	- Study & use proper phraseology
+	- Write down taxi instructions
+	- Request progressive taxi instructions when necessary
+	- Check for traffic before crossing any runway hold line or entering any taxiway
+	- Turn on lights and rotating beacon or strobes when taxiing

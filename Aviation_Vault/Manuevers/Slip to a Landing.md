@@ -1,0 +1,219 @@
+Why?
+- Intentional slips are used to dissipate altitude without increasing airspeed and/or adjust ground track when landing in a crosswind. Intentional slips are especially useful in forced landings and in situations where obstacles must be cleared during an approach. A slip can also be used as an emergency means of rapidly reducing airspeed in situations where wing flaps are inoperative or not installed.
+
+What?
+- A slip occurs when the bank angle is too steep for the rate of turn. The airplane is in essence flying sideways, which increases drag as well as the rate of descent, without increasing the airspeed. Two different types of slips are used to either dissipate altitude or make crosswind landings.
+
+How?
+- What is a Slip?
+	- Overview
+		- A slip is a combination of forward and sideward movement
+		- The plane is flying sideways, resulting in a change in the direction the relative wind strikes the plane
+		- Characterized by an increase in drag, along with a decrease in climb, cruise & glide performance
+	- Positive Static Stability
+		- Most planes have positive static directional stability (innate tendency to compensate for slips)
+		- Requires deliberate cross-controlled ailerons and rudder throughout the maneuver
+	- Two Types of Slips
+		- Forward Slip: Used to steepen the descent angle without excessively increasing airspeed.
+			- Especially useful in forced landings and when obstacles must be cleared during the approach
+			- One wing is lowered, while yawing in the opposite direction (angled to original path)
+			- The amount of slip (& sink rate) is determined by the amount of bank
+		- Sideslip: Used in crosswind landings to keep aligned with the centerline & prevent drift
+			- Longitudinal axis remains parallel to the original flight path
+			- Lower one wing into the wind & use opposite rudder to keep the longitudinal axis aligned with the centerline
+			- Aileron corrects for wind; rudder keeps the airplane aligned with the centerline
+			- Touchdown occurs on the upwind wheel, then the downwind wheel, then the nose wheel
+	- Practical Slip Limit
+		- Amount of slip is limited by the amount of rudder available
+		- There’s a point where full rudder is needed to maintain heading even though ailerons can steepen bank
+		- Practical Slip Limit: Any additional bank results in a turn even though full opposite rudder is applied
+		- If there is a need to descend more rapidly, lowering the nose will increase the descent and airspeed
+		- Increased airspeed increases rudder effectiveness, permitting a steeper slip
+		- Conversely, when the nose is raised, rudder effectiveness decreases, and bank must be reduced
+	- Airspeed Indicator Errors
+		- Airspeed indicators may have considerable error when in a slip
+		- A change in either the static or ram pressure will result in a change in the airspeed
+		- Static Error Example – Static port on the left side, and pilot enters a slip to the left
+			- Static port now receives some amount of ram air pressure
+			- Static pressure increases, and for argument's sake, the pitot pressure remains the same
+			- Results in a lower indicated airspeed than what is being flown
+		- Pitot Error Example
+			- Pitot tube is no longer directly into the relative wind, reducing ram air/airspeed accuracy
+			- Reference the POH; be aware of any airspeed indicator errors/limitations
+		- The pilot must be aware of the potential for errors and recognize a properly performed slip by the:
+			- Airplane attitude, sound of the airflow, and feel of the flight controls
+	- Stalls in a Slip
+		- If improperly flown, a cross-controlled stall can be entered in a slip
+		- Can be extremely hazardous close to the ground – some aircraft tend to roll over
+		- Displays little of the yawing tendency that causes a skidding stall to develop into a spin
+		- Stall characteristics may be improved; the plane may even tend to roll to a wings-level attitude
+		- In a slip, the raised wing has a higher angle of attack than the low wing and will stall first
+		- Often the stall of the high wing first will reduce the bank angle, preventing a further stall
+	- Tail Stalls with Flaps
+		- Not recommended to slip some aircraft with flaps extended, because it can result in a tail stall
+		- Generally, having the flaps extended at high AOAs can block the relative wind over the horizontal stabilizer and result in a tail stall (may not be possible to recover)
+		- Follow the manufacturer’s recommendations, and remove the slip at any indication of stall.
+	- Fuel Flow
+		- In uncoordinated flight, forces may pull fuel away from the fuel lines
+		- Potential to cause fuel starvation and engine stoppage
+		- Risk is greatest when fuel levels are low
+		- Remove the slip at any indication of engine coughing or roughness
+- Performing the Forward Slip
+	- Setup & Configuration
+		- Checklists should be used as normal
+		- The airplane will have to be established higher on final
+		- Reduce power to idle (there is no logic in slipping to lose altitude with power)
+		- Extend the flaps as necessary
+	- Entry
+		- The wing on the side toward which the slip is to be made should be lowered with the ailerons.
+		- Slip into the wind if a crosswind exists.s
+		- Simultaneously yaw the nose in the opposite direction so the plane is at an angle to the original flight path.
+		- The amount of yaw is such that the ground track is maintained
+		- Raise the nose to prevent the airspeed from increasing
+	- Rate of Descent
+		- The amount of slip, and therefore sink rate, is determined by bank (more bank = more sink)
+		- For maximum descent, use full rudder and adjust the aileron to maintain ground track.
+		- Pitch Attitude – Smoothly adjust pitch to maintain the desired approach speed
+	- Precise Ground Track
+		- Yaw the nose to the extent required to maintain ground track
+		- If rudder is constant, the pilot can also adjust bank to maintain desired ground track
+		- Increased Crosscheck – Crosscheck needs to accelerate during a slip
+		- Stable is safe - Excessive swings in descent rates, airspeed, or ground track are unsafe
+		- Remove the slip and go around if unstable
+	- Discontinuing a Forward Slip
+		- Level the wings and simultaneously release rudder pressure while readjusting the pitch attitude.e
+		- Recovery should be smooth and controlled – no abrupt movements
+	- Never land in a forward slip. Can impose severe side loads on the gear
+- Performing the Sideslip
+	- Entering
+		- Checklists - Use as normal
+		- Configuration – Normal landing configuration, unless specified otherwise
+		- Maintain power setting
+		- Not intended to increase sink as in a forward slip; therefore, power is maintained.
+		- Always keep one hand on the throttle (within reason)
+		- Extend flaps as necessary
+	- Entry
+		- Lower the upwind wing into the wind and apply just enough opposite rudder to prevent a turn.
+		- Aileron is used to keep the aircraft centered on the runway centerline
+		- Rudder is used to keep the nose of the aircraft aligned with the runway
+		- The amount of slip is determined by the strength of the crosswind
+		- The stronger the crosswind, the steeper the bank angle required to stay centered
+		- As bank increases, additional opposite rudder is required to stay aligned with the centerline
+		- The nose of the airplane should be raised slightly to prevent airspeed from increasing
+	- Forward Slip to a Sideslip
+		- The pilot will have to transition from a forward slip to a sideslip
+		- Situation where a high rate of descent is required and a landing with a crosswind
+		- The forward slip should be performed into the wind
+		- On a normal glidepath, remove the forward slip, maintain airspeed/path, and establish a sideslip
+	- Landing in a Sideslip
+		- Maintain the slip during landing - Removing the sideslip over the runway will result in drifting.
+		- Drift can result in severe side loads, or even being pushed off the runway entirely.y
+		- The plane will touch down on the upwind main first, then the downwind main, then the nosewheel.
+		- Maintain directional control after touchdown.
+		- Directional control must be maintained to counter the crosswind after landing
+		- Keep the aileron into the wind. As speed decreases, increase aileron deflection
+- Runway Selection
+	- Limitations
+		- Chapter 2 of the POH – Review applicable limitations
+		- Can include: Max weights, CG limitations, Crosswind/Tailwind restrictions, Runway length/width limitations, flap & gear extension speeds, stall speeds, and more
+	- Wind
+		- Preferred to land with a headwind – reduces landing distance
+		- Tailwinds increase ground speed/ground roll (verify limitations)
+		- Ensure any crosswind is within limits (personal & POH)
+	- Aircraft Performance
+		- Atmospheric Pressure
+			- How it affects Performance
+				- As the air becomes less dense, it reduces:
+					- Power, since the engine takes in less air
+					- Thrust, since the propeller is less efficient in thin air (less air is being moved for every rotation)
+					- Lift, because the thin air exerts less force on the airfoils
+		- Runway Characteristics
+			- Surface: More friction associated with softer surfaces decreases landing roll
+			- Gradient: Down-sloping runway increases landing roll
+			- Condition: Dry, wet, snow, ice, etc. affect braking effectiveness
+			- Available Distance: Compare to the required landing distance
+
+### Common Errors
+- Incorrect pitch adjustments that result in poor airspeed control
+- Reacting to erroneous airspeed indications
+- Using excess power while trying to lose altitude
+- A slip in the same direction as any crosswind
+- Poor glidepath control
+- Late transition to a sideslip during landing with crosswinds
+- Landing without the longitudinal axis parallel to the runway and/or off centerline
+
+### Hazards and Emergencies
+- Rejected Landing & Go-Around
+	- When to Go-Around
+		- When it’s hazardous to continue or if you’re ever in doubt about the safety of the approach
+	- Cardinal Principles: Power, Attitude, Configuration
+	- Not inherently dangerous, but becomes dangerous when delayed or flown improperly
+		- Delaying often stems from two sources:
+			- Landing expectancy: Belief that conditions are not as threatening as they are, and the approach will end safely
+			- Pride: Mistaken belief that a go-around is an admission of failure
+- Wind Shear
+	- What is it?
+		- A sudden, drastic change in wind speed and/or direction over a very small area
+		- While wind shear can occur at any altitude, low-level wind shear is especially hazardous.
+	- Why is it dangerous?
+		- Violent updrafts and downdrafts (up to 6,000 fpm) / abrupt changes to horizontal movement
+		- Rapid changes in performance (tailwind shears to headwind, or headwind to tailwind)
+	- Handling Wind Shear
+		- If possible, avoid it
+		- Aviation Weather Handbook (FAA-H-8083-28) Ch. 22 pgs. 7-18 for more details
+- Wake Turbulence
+	- What is it?
+		- The difference between the high and low pressure below/above the wing causes the air to move outward, upward, and around the wingtips, leading to counter-rotating vortices.
+	- Why is it Dangerous?
+		- Rolling moments can exceed control authority and/or damage the aircraft
+		- Wake turbulence can be encountered in any phase of flight (usually strongest at departure)
+- Distractions, Task Prioritization, SA
+	- Distractions
+		- They’re dangerous – Remove them from view or, if a person, explain the situation and ask them to stop.
+		- Sterile cockpit during taxi, takeoff, and climb as well as descent and landing.g
+		- Fly first! Aviate, Navigate, Communicate
+	- Situational awareness (SA) & Disorientation
+		- Extremely important, especially in the pattern
+		- Maintain SA
+			- Know where you are, what’s coming next, and stay ahead of the airplane
+			- Be aware of other traffic. Build a 3d picture based on what you see and hear on the radio
+			- If SA or orientation is lost, admit it, and fix it
+		- Disorientation: Get the aircraft to a safe attitude, airspeed, and altitude
+	- Task Prioritization
+		- Divide attention between the aircraft, scanning, and communicating (ATC or CTAF)
+		- No one responsibility should take your full attention for more than a short period.
+		- Understand what tasks need to be accomplished and when (use SOPs & checklists)
+		- Recognize when you are getting behind and find a way to catch up
+		- If tasks are piling up, "Attack the largest alligator" – Deal with the most pressing problem
+		- Safety is the number one priority – Aviate, Navigate, Communicate
+- Low Altitude Maneuvering
+	- A small problem at high altitude can quickly become a big problem at a low altitude.
+		- Quick, panicked maneuvers, especially if slow, can result in a stall/loss of control near the ground.
+	- Low Altitude Stall/Spin
+		- Spin
+			- Recovery (PARE)
+				- Power – Idle
+				- Ailerons – Neutral
+				- Rudder – Full rudder opposite the spin direction
+				- Elevator – Brisk, positive forward pressure (nose down)
+				- Once the spin stops, neutralize the rudder & raise the nose, being careful not to stall again
+			- Different aircraft respond differently to spins and spin recoveries; follow the POH procedures
+	- CFIT (Controlled Flight into Terrain) – AC 61-134: General Aviation CFIT Awareness
+- Collision Hazards
+	- Collision Avoidance
+		- Scanning
+		- Clearing Procedures
+		- Operation Lights On (voluntary FAA safety program)
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+	- Terrain
+		- Be aware of terrain that could cause a hazard during the climb or descent into the airfield.
+		- Study charts and use maximum elevation figures (MEFs) and other data
+		- Be extra vigilant at night, when terrain may be impossible to see until it is too late
+		- Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119)
+	- Obstacles & Wire Strikes
+		- Many structures can significantly affect safety below 500’ AGL and particularly below 200’ AGL
+		- Obstacles can be found in the NOTAMs and the Terminal Procedures (IFR document)
+		- Airport Surface
+			- Be alert for vehicles, persons, wildlife, or anything that could cause a hazard.d
+			- Reject or delay takeoff, as required. Go around if landing
+			- Scan vigilantly during taxi for aircraft and obstacles – If unsure of clearance, stop until you’re sure

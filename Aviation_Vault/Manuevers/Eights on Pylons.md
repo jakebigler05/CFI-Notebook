@@ -1,0 +1,129 @@
+Why?
+- The objective of this maneuver is to develop the ability to maneuver the airplane accurately while dividing one’s attention between the flight path and the selected points on the ground. Eights on Pylons are extremely helpful in teaching, developing, and testing subconscious control of the airplane.
+
+What?
+- Eights on Pylons involve flying the plane in a figure-eight path around two selected points on the ground. The goal is to have an imaginary line extending from the pilot’s eyes to the pylon, parallel to the lateral axis, around which the airplane appears to pivot as it turns. No attempt is made to maintain a uniform distance from the pylon.
+
+How?
+- What is Pivotal Altitude (PA)
+	- Altitude which keeps a pylon in the same position relative to the aircraft as the plane turns around it
+	- Varies with groundspeed
+	- The reference line is parallel with the lateral axis (off wingtip or position on the window)
+	- When turning at PA, the reference line appears to be fixed to a point on the landscape.
+	- Above the pivotal altitude, the wingtip appears to move backward
+	- Below the pivotal altitude, the wingtip appears to move forward
+- The Basics
+	- Pivotal Altitude is Based on Groundspeed
+		- As groundspeed increases, pivotal altitude increases, and vice versa
+		- Does not change with bank angle
+		- Distance from pylon affects bank angle
+		- Circling the reference point, groundspeed, & therefore pivotal altitude, will change with wind.
+		- To adjust, the pilot climbs or descends to maintain the visual reference with the pylon.
+		- The change in altitude will depend on how much the wind affects groundspeed.
+	- Maintaining the Pivotal Altitude References
+		- Pitch
+			- As Groundspeed Decreases, Pivotal Altitude Decreases
+				- The wing moves backward over the ground & the point moves forward in relation to the wing
+				- Descend to maintain the reference line to the pylon (descending lowers pivotal altitude; increasing airspeed moves pivotal altitude up)
+				- Rule: If the point moves FORWARD, apply FORWARD pressure
+			- As Groundspeed Increases, Pivotal Altitude Increases
+				- Wing moves forward over the ground/point moves backward in relation to the wing
+				- Climb to maintain the reference line to the pylon (climbing raises pivotal altitude; decreasing airspeed moves pivotal altitude down)
+				- Rule: If the point moves BACKWARD, apply BACK pressure
+		- Corrections & Wind Speed
+			- Corrections are like tracking a VOR: once the correction is made (intercept angle is established), remove the correction when the pylon is back on the line-of-sight reference (intercepting the radial)
+			- Changes in pitch & altitude are based on wind speed
+			- The stronger the wind, the greater the variation in max/min pivotal altitudes
+			- Too strong winds become unsafe: PA gets closer to the ground and can require very high bank angles
+	- Coordination
+		- Always maintain coordinated flight
+		- Use altitude changes, not rudder pressure, to hold the reference point on the pylon.
+	- Bank
+		- Performed at bank angles ranging from shallow to steep (no more than 40° per the ACS)
+		- Distance from the pylon affects bank.
+		- As wind pushes you to or from the pylons, bank is used to maintain the reference line.
+		- If the pylon moves above the reference point (above the wingtip), decrease bank.
+		- If the pylon moves below the reference point (below the wingtip), increase bank.k
+	- Energy Management & Power
+		- Pivotal altitude is based on groundspeed
+		- Set power before entering the maneuver to keep the desired indicated airspeed consistent
+		- Changes in power lead to changes in airspeed, which change pivotal altitude
+		- The more consistent the power setting, the more consistent the airspeed
+- Calculating Pivotal Altitude
+	- Equation to estimate pivotal altitude
+		- For Knots: (Groundspeed² ÷ 11.3) + MSL
+		- For MPH: (Groundspeed² ÷ 15) + MSL
+	- Calculate the highest and lowest pivotal altitudes
+		- Highest = TAS + tailwind; Lowest = TAS - headwind
+		- If altitudes are unsafe, do not perform the maneuver
+- Performing Eights on Pylons
+	- Selecting the Pylons
+		- Two ground points along a line perpendicular to the wind
+		- Sufficiently prominent & easy to see in an open area away from hills/obstructions
+		- Smaller pylons make it easier to notice changes in movement
+		- About ½ mile apart (3–5-second flight between pylons; allows time for planning without unnecessary drone between pylons)
+		- At the same elevation
+		- Ensure a suitable emergency landing area within gliding distance
+	- Pre-Maneuver
+		- Pre-maneuver checklist; Clear the area of traffic
+		- Trimmed for straight and level flight, at or below VA
+	- Entry
+		- Fly to the midpoint of the pylons at a 45° angle to the downwind (note the entry heading)
+		- Technique: Make the first turn to the left around the left pylon (out your window)
+		- Downwind entry starts at the highest groundspeed & therefore the highest pivotal altitude.
+		- Lower the upwind wing to roll into a 30–40° bank when the pylon is just ahead of the reference.
+		- Place wingtip (or other reference) at the base of the pylon
+	- First Turn
+		- Entry is at the Highest Groundspeed & Highest Pivotal Altitude
+		- As the groundspeed decreases through the turn, pivotal altitude decreases
+		- With no corrections, the pylon will move forward
+		- Forward movement = forward pressure – Descend to maintain reference point
+		- Decrease bank to maintain reference as wind pushes the airplane away from the point
+	- Continuing the Turn
+		- Continuing around, groundspeed and therefore pivotal altitude will begin to increase again.
+		- Climb to maintain pivotal altitude & the visual reference – Backward movement = back pressure.
+		- Relative wind will push the airplane toward the pylon
+		- Increase bank angle to maintain the visual reference
+	- Transitioning between Pylons
+		- Start the rollout to proceed diagonally to a point on the downwind side of the 2nd pylon.n
+		- Maintain straight and level flight for 3 to 5 seconds
+		- Crab into the wind to correct for wind drift
+		- Initiate a turn in the opposite direction as the pylon aligns with the reference point.
+		- Roll into 30–40° bank and place the same reference on the other side of the plane on the pylon.
+	- Second Turn
+		- Same procedures as the first turn, but in the opposite direction
+		- Entry is at the highest groundspeed – As groundspeed decreases, descend to maintain PA
+		- Continuing through the turn, groundspeed increases again – climb to maintain PA
+	- Exit
+		- Roll wings level after completing one rotation around each pylon and exit on the entry heading
+
+### Common Errors
+- Failure to adequately clear the surrounding area for safety hazards, initially and throughout the maneuver
+- Skidding or slipping in turns (whether trying to hold the pylon with rudder or not)
+- Excessive gain or loss of altitude
+- Poor choice of pylons
+- Not entering the pylon turns into the wind
+- Failure to compensate for drift when flying between pylons
+- Failure to time the bank so that the turn entry is completed with the pylon in position
+- Abrupt control usage
+- Inability to select pivotal altitude
+
+### Hazards
+- Division of Attention
+	- Crosscheck focuses primarily on outside references with glances inside for airspeed, altitude, etc.
+	- Overconcentration inside or outside will result in the other being neglected and a poor maneuver.
+	- Allows the pilot to divide attention between aircraft control and orientation (attitude, airspace, terrain, traffic)
+	- In the case of an unsafe situation or orientation, stop the maneuver and fix the problem. Safety first
+	- Don’t fixate; divide attention between the turn, wind, flying the aircraft, and your surroundings; be proactive in correcting.s
+- Distractions, Situational Awareness & Disorientation, Task Prioritization
+	- Distractions: Remove from view or ask passengers to stop; focus on aircraft performance and clearing for traffic (Aviate, Navigate, Communicate)
+	- Situational Awareness & Disorientation: Divide attention between inside and outside references; stay ahead of the airplane; if disoriented, stop the maneuver and recover to a safe attitude, airspeed, and altitude
+	- Task Management: Divide attention between flying the aircraft, visual scanning, and communicating
+- Low Altitude Maneuvering & Low Altitude Stall/Spin
+	- Maintain safe pivotal altitude and airspeed; quick, panicked inputs or skidding turns near the ground can result in a stall/spin with little recovery time
+	- Prevention: Maintain coordination, avoid abrupt/excessive back pressure, and recover immediately at the first sign of a stall (PARE: Power idle, Ailerons neutral, Rudder full opposite, Elevator brisk forward pressure)
+- Collision Hazards
+	- Scanning: Short, regularly spaced eye movements (not exceeding 10°, at least 1 second per area)
+	- Clearing Procedures: Perform clearing turns above/below/in front/behind before the maneuver and scan continuously during eights on pylons
+	- Operation Lights On: Turn on landing lights below 10,000’ day or night
+	- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113), Terrain (MEFs), Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119), and Obstacles/Wire Strikes (antenna towers, guy wires, and unlit overhead wires)

@@ -1,0 +1,124 @@
+Why?
+- This maneuver simulates the conditions encountered in a traffic pattern and therefore prepares the learner for traffic pattern work.
+
+What?
+- A training maneuver in which the ground track of the airplane is equidistant from all sides of a selected rectangular area on the ground.
+
+How?
+- Purpose
+	- Maintain a relationship between the plane & ground
+	- Divide attention between the flightpath, ground references, flight controls, scanning, & instruments
+	- Adjust bank angle during turns to correct for changes in groundspeed & maintain constant-radius turns
+	- Roll out from a turn with the required wind correction angle to compensate for wind drift
+	- Establish and correct the wind correction angle to maintain the desired track over the ground
+	- Prepare for the traffic pattern and landing practice
+- The Basics
+	- The rectangular course maneuver replicates a traffic pattern
+	- After selecting a rectangular reference, the maneuver is flown parallel to, and at a uniform distance (½ to ¾ mile) from the boundaries
+	- All turns should be started and completed at the field boundaries
+	- The closer the aircraft is to the boundaries, the steeper the bank required at the turning points
+	- Airplane Flying Handbook: Limit bank to 45° for all ground reference maneuvers
+		- It is more sensible to practice at the traffic pattern limit of 30° of bank to establish good habits
+	- Turn Rate & Radius Recap
+		- Turn Rate: Degrees per second the aircraft is turning
+			- Affected by both the bank angle and airspeed
+			- As bank angle increases, so does the rate of turn
+			- As airspeed increases, the rate of turn decreases
+		- Turn Radius: Size of circle an aircraft would fly during a turn
+			- Also affected by both the bank angle and airspeed (but opposite to Rate of Turn)
+			- As bank angle increases, the radius of turn decreases
+			- As airspeed increases, the radius of turn increases
+	- Wind Correction
+		- Crab: With any crosswind, the airplane will have to be crabbed into the wind
+			- Use coordinated flight controls to point the aircraft into the wind; adjust crab for wind strength.
+		- Roll Rate: Adjust roll rate to prevent drifting closer to or farther from the desired course
+			- If wind pushes the plane toward the course, the roll rate should be slow
+			- If wind pushes the airplane away from the course, the roll rate should be high
+		- Bank Angle: Amount of bank varies with groundspeed
+			- Higher Groundspeeds (tailwind): Require a steeper bank to maintain the track
+			- Slower Groundspeeds (headwind): Require a shallower bank to maintain the track
+			- As groundspeed changes during a turn, bank will have to change with it
+				- If groundspeed decreases through the turn, bank should decrease through the turn
+				- If groundspeed increases through the turn, bank should increase through the turn
+	- Coordination (Uncoordinated Flight)
+		- The airplane must always remain in coordinated flight
+		- Don’t use the rudder to correct for wind drift; turn the plane with coordinated controls
+		- Don’t use the rudder to encourage a turn; this could result in a crossed-control situation
+	- Airspeed (± 10 knots)
+		- Keep airspeed in your crosscheck. Increase or decrease power as necessary
+	- Division of Attention
+		- Attention must be divided between leg distance, turns, altitude, airspeed, coordination, and scanning
+		- Crosscheck focuses primarily on outside references with glances inside for airspeed, altitude, etc.
+		- Overconcentration inside or outside will result in the other being neglected and a poor maneuver
+		- Allows the pilot to divide attention between aircraft control and orientation
+		- Orientation is not just the bank/pitch attitude, but also where you are & what/who is around you
+		- In the case of an unsafe situation or orientation, stop the maneuver and fix the problem. Safety first
+		- Poor planning, orientation, or division of attention leads to poorly executed turns and wind correction
+- Performing the Rectangular Course
+	- Selecting a Suitable Altitude
+		- Entry altitude: 600’ - 1,000’ AGL (per the ACS)
+		- ± 100’ restrictions (800’ AGL is a good balance with room above/below the altitude requirement)
+	- Selecting a Suitable Reference Point
+		- A square or rectangular field, or an area with suitable ground references on all four sides
+		- Similar to a traffic pattern, sides should be 5,000 – 10,000’ in length (one to two miles)
+		- Wind direction must be estimated (METAR, smoke, water, trees, fields, a 360° turn noting ground track)
+		- Per the ACS, the maneuver should be entered on a 45° angle to the downwind leg.
+		- Allows for an emergency landing & clear of populated areas, obstructions, hazards
+	- Before Entry
+		- Pre-Maneuver Checklist; Clearing turns
+		- Airspeed – Recommended speed, trimmed for hands-off, level flight
+		- Orientation - Orient yourself in relation to the wind; plan to enter on a 45° entry to the downwind
+	- Entry: 45° to the downwind
+		- Upon reaching ½ to ¾ miles from the field, turn to a downwind heading, parallel to the field.
+	- Downwind Leg: With a tailwind, no crab should be needed (crab as necessary for crosswinds)
+	- Turn to Base: High roll rate, Steepest bank transitions to Medium, > 90° turn.
+		- Roll Rate: High roll rate prevents the tailwind from pushing the aircraft outside the track
+		- Bank: Groundspeed decreases through the turn, so bank decreases through the turn
+			- Strongest tailwind / highest groundspeed at the start requires the steepest bank.
+			- Bank decreases to medium as tailwind changes to crosswind/groundspeed decreases.
+		- Roll Out/Amount of Turn
+			- Crosswind on base leg will push the aircraft away from the field / outside the track.
+			- To compensate, the turn to base will have to be > 90° – crab into the wind
+	- Base Leg: Crab into the wind; divide attention between outside/instruments
+	- Turn to Upwind: High roll rate, Medium bank transitions to Shallow, < 90° turn
+		- Roll Rate: Wind will push the aircraft outside of the track, so the roll rate should be high
+		- Bank: Groundspeed decreases through the turn, so bank decreases with it
+			- Average groundspeed (no head or tailwind) at the start requires medium bank
+			- Bank decreases to shallow as crosswind changes to headwind (lowest groundspeed)
+		- Roll Out/Amount of Turn
+			- Roll out to parallel the upwind leg reference; Direct headwind will not affect drift
+			- < 90° of turn is required since the aircraft was already crabbed toward the field
+			- If the wind is not a perfect headwind, crab as necessary to maintain course
+	- Upwind Leg: Maintain track, divide attention between outside/instruments
+	- Turn to Crosswind: Low roll rate, Shallow bank transitions to Medium, < 90° turn
+		- Roll Rate: A low roll rate prevents the wind from pushing the aircraft off course
+		- Bank: Groundspeed increases through the turn, so bank increases through the turn
+			- Strongest headwind / slowest groundspeed at the start requires the shallowest bank
+			- Bank increases to medium as headwind changes to crosswind/groundspeed increases
+		- Roll Out/Amount of Turn
+			- Roll out crabbed into the wind (pointed outside / away from the track); < 90° of turn.
+	- Crosswind Leg: Adjust crab to maintain distance; divided attention – 90% outside, 10% inside
+	- Turn to Downwind: Low roll rate, Medium bank transitions to Steepest bank, > 90° turn.
+		- Roll Rate: Low roll rate prevents the wind from pushing the aircraft off course
+		- Bank: Groundspeed increases through the turn, so bank increases through the turn
+			- Average groundspeed (no head or tailwind) at the start requires medium bank.
+			- As the tailwind increases (highest groundspeed), increased bank is needed to maintain track
+		- Roll Out/Amount of Turn
+			- Roll out to parallel the downwind leg reference; Direct tailwind will not affect drift
+			- 90° turn is required since the aircraft was crabbed away from the field
+			- If the wind is not a perfect tailwind, crab as necessary to maintain course
+	- Exit: On the downwind leg
+	- Anomalies
+		- In a perfect scenario, drift is not encountered on the upwind/downwind legs.
+		- Difficult to find a situation where the wind is blowing exactly parallel to the boundaries
+
+### Common Errors
+- Failure to adequately clear the surrounding area for safety hazards, initially & throughout the maneuver
+- Failure to establish a constant, level altitude before entering the maneuver
+- Failure to maintain altitude during the maneuver
+- Failure to properly assess wind direction
+- Failure to establish the appropriate wind correction angle
+- Failure to apply coordinated aileron and rudder pressure, resulting in slips and skids
+- Failure to manipulate the flight controls in a smooth and continuous manner
+- Failure to properly divide attention between airplane control and orientation with ground references
+- Failure to execute turns with accurate timing

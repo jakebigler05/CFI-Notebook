@@ -1,0 +1,203 @@
+Why?
+- The ability to understand and fly a level turn is essential to building every pilot’s skill set. Level turns are the building blocks to many more difficult maneuvers and will improve airplane control.
+
+What?
+- A turn at a specified angle of bank in which altitude and airspeed are maintained.
+
+How?
+- Flight Controls
+	- All four primary controls are used in coordination when making turns
+	- Ailerons: Bank the wings and determine the rate of turn at a given airspeed
+	- Elevator: Moves the nose up or down in relation to the pilot, and perpendicular to the wings
+		- It sets the pitch attitude in the turn and "pulls" the nose around the turn
+	- Rudder: Offsets yaw effects developed by the other controls (is not used to turn the airplane)
+	- Throttle: Provides thrust which may be used to maintain airspeed during a turn
+- How the Turn Works
+	- Changing the direction of the wing’s lift to either side causes the plane to be pulled in that direction.
+	- This is done by applying coordinated aileron and rudder to bank the airplane.
+	- Lift
+		- In straight and level flight, the total lift is acting perpendicular to the wings and the Earth
+		- As the plane is banked, lift becomes the resultant of two components:
+			- Vertical Component of Lift (VCL): Acts perpendicular to the Earth and opposes gravity or weight
+			- Horizontal Component (HCL): Acts parallel to the Earth and opposes inertia or Centrifugal Force
+			- The vertical & horizontal components act at right angles to each other
+			- Total lift acts perpendicular to the banked wings
+		- The HCL is what turns the plane
+		- AOA must be increased to maintain altitude since some vertical lift is shifted to horizontal lift
+	- Adverse Yaw
+		- When ailerons are deflected, lift and drag are increased on the rising wing and decreased on the lowering wing.
+		- The change in drag between the wings results in yaw in the opposite direction of the turn (adverse yaw)
+		- To counter adverse yaw, rudder pressure is applied with aileron in the direction of the turn.
+	- Overbanking Tendency
+		- As the turn radius gets smaller, a significant difference develops between the speed of the inside wing and the outside wing.
+		- The outside wing travels a longer path, but in the same amount of time as the inside wing.
+		- Outside wing generates more lift
+		- Difference in lift increases bank
+			- Shallow Bank: Lift differential is overcome by lateral stability
+			- Medium bank: Lift differential matches lateral stability
+			- High bank: Lift differential outweighs lateral stability
+				- Aircraft continues to bank even with neutral controls
+				- Aileron pressure is required opposite the turn to maintain bank
+	- Rate of Turn
+		- Dependent on Airspeed & the Horizontal Component of Lift
+		- HCL (directly related to bank angle)
+			- As bank increases, HCL increases
+			- Thus, steeper bank = higher rate of turn
+		- Airspeed
+			- As airspeed increases, the rate of turn decreases due to inertia
+			- The greater the inertia, the more the aircraft desires to continue straight ahead and therefore the slower the rate of turn
+			- At a given bank, higher airspeeds = reduced rate of turn, and a larger turn radius
+	- Coordination
+		- Coordinated rudder and aileron should be used in all turns (counter adverse yaw)
+		- Step on the ball to center it and maintain coordinated flight
+		- Uncoordinated flight results in decreased performance (excess drag)
+- Control Pressures & Trim
+	- Control Pressures
+		- It is important to maintain a light grip on the flight controls (only grip with the fingertips)
+		- Control pressures should be light and just enough to produce the desired result.
+		- No jerky movements
+	- Overcoming Tension / Over-controlling
+		- Signs of over-controlling
+			- Jolty, large flight control movements
+			- White knuckles (look for the death grip)
+			- Overall nervousness
+		- Prevention
+			- Point out over-controlling, help the learner stay calm, and demonstrate the pressures desired.
+			- Technique: put a pencil on top of the middle & ring fingers, and under the index & pointer fingers
+				- Results in fewer fingers on the controls
+				- If overcontrolling, the pressure on the middle and ring fingers reminds them to relax.
+	- Trim Technique
+		- Most planes are designed to streamline the flight controls with the rest of the plane in straight-and-level flight at cruise speed, and standard weight and loading.
+		- Outside of this condition, one or more control surfaces must be held out of their streamlined position.n
+		- Trim tabs offset the constant flight control pressure inputs needed from the pilot.t
+	- Trimming the Airplane
+		- Establish, Trim, Crosscheck, Adjust, and repeat
+		- Set pitch and power, and let the airspeed stabilize
+		- Trim to relieve control pressures (rudder, elevator, then aileron)
+		- Changes in pitch and power require the plane to be trimmed again
+		- On longer flights, retrim as CG changes with decreasing fuel
+		- Don’t fly the plane with trim
+- Integrated Flight Instruction
+	- Using outside references + flight instruments to establish and maintain flight attitudes and performance
+	- The Basic Elements
+		- 90% outside, 10% inside
+		- Use outside references to fly; validate the airplane’s attitude on the flight instruments.
+		- If the instruments indicate a correction is necessary, apply it in reference to the natural horizon.
+		- Verify the new attitude and performance on the flight instruments
+- Level Turns
+	- Before turning, clear the area in the direction of the turn and complete the pre-maneuver checklist.
+	- Turn Entry
+		- Basics
+			- Aileron and rudder pressure should be input together
+			- Use small, smooth flight control inputs
+			- The faster and firmer the aileron is applied, the faster the roll
+			- The longer the aileron pressure, the greater the bank
+		- Coordination
+			- The nose should rotate on the horizon without leading or lagging the bank
+			- If the nose starts to move before the bank starts, rudder is being applied too soon
+			- If bank starts before the nose, or the nose moves in the opposite direction, the rudder is late
+		- Elevator Pressure
+			- As bank is established, gently increase back pressure to maintain altitude
+			- The smaller the bank, the less back pressure required, and vice versa
+		- Power
+			- As lift is increased to maintain altitude, drag is also increased, reducing airspeed.
+			- Increase power to maintain airspeed (generally necessary above 30° of bank)
+		- Crosscheck – 90% outside, 10% inside
+			- Establish the turn with outside references
+				- Bank: Angle of the engine cowling/glareshield and/or wings relative to the horizon
+				- Pitch: Height of the engine cowling or another point on the aircraft relative to the horizon
+			- Crosscheck with the instruments
+	- Establishing the Bank Angle
+		- Outside References
+			- Use the top of the engine cowling or glareshield to set bank and pitch attitude.
+			- Crosscheck the turn with the instruments
+		- Parallax Error
+			- The airplane rolls on the longitudinal axis
+			- With side-by-side seating, each pilot sits on one side of the longitudinal axis.
+			- Left seat: Nose appears to rise in a left turn (pilot lowers) and appears to descend in a right turn (pilot raises). Vice versa for the pilot in the right seat
+		- Leaning
+			- The pilot may lean away from the turn to remain upright in relation to the horizon.
+			- Should be avoided and corrected immediately to properly use visual references
+	- In the Turn
+		- Reference the natural horizon, scan for traffic, and occasionally crosscheck the instruments.
+		- Outside References
+			- Maintain the relationship between the cowling and/or wings and the horizon, while scanning for traffic.
+		- Control Inputs
+			- Aileron & Rudder (Maintaining Bank)
+				- Rudder and aileron pressure should be relaxed or adjusted, depending on the bank angle.
+			- Elevator Pressure (Maintaining Altitude)
+				- Back pressure on the elevator should not be relaxed to maintain altitude
+				- Adjust trim as desired to maintain hands-free level flight
+			- Power (Maintaining Airspeed)
+				- Once set, power should remain the same through the turn
+				- If the airspeed changes ± 5 knots, adjust to return to the desired speed
+		- Crosscheck & Adjust – 90% outside, 10% inside
+			- Back up the outside references with the instruments
+			- Adjustments
+				- If bank angle is too high or low, reestablish the desired bank using the ailerons and rudder.
+				- If climbing/descending, adjust pitch in relation to the horizon, and cross-check instruments.
+				- Once adjusted, re-trim the airplane
+			- Attitude & Bank Control
+				- Understand the relationship between bank and pitch
+				- Increased bank necessitates increased pitch to maintain altitude, and vice versa
+	- Roll Out
+		- Like the roll-in except control pressures are used in the opposite direction
+		- Since the plane continues to turn with any bank, rollout is started before the desired heading.g
+		- General Rule: Lead the rollout by approximately ½ the bank angle (this is a slow rollout)
+		- As bank decreases, elevator pressure should be gently relaxed to maintain altitude.e
+			- HCL is decreasing, and VCL is increasing
+		- Power should be reduced to maintain the desired airspeed in straight flight.
+		- Establish straight-and-level with visual references and verify with the instruments.
+		- Trim for level flight
+
+### Common Errors
+- Failure to adequately clear in the direction of turn for aircraft traffic
+- Gaining or losing altitude during the turn
+- Not holding the desired bank angle constant
+- Attempting to execute the turn solely by instrument reference
+- Leaning away from the direction of the turn while seated
+- Insufficient feel as evidenced by the inability to detect slips or skids without flight instruments
+- Attempting to maintain a constant bank angle by referencing only the airplane’s nose
+- Making skidding turns to avoid banking the airplane
+- Holding excessive rudder in the direction of turn
+- Gaining proficiency in turns in only one direction
+- Failure to coordinate the controls
+
+### Hazards
+- Distractions, Task Prioritization, SA
+	- Distractions
+		- They’re dangerous - Remove them from view or, if a person, explain the situation & ask them to stop.
+		- Maintain a sterile flight deck during taxi, takeoff, and climb as well as descent and landing.g
+		- Fly first! Aviate, Navigate, Communicate
+	- Situational awareness (SA) & Disorientation
+		- Extremely important; lost SA has led to unsafe situations, mishaps, and incursions.s
+		- Maintain SA
+			- Starts with preflight planning
+			- Know what’s coming next and stay ahead of the airplane
+			- Divide attention between inside and outside references
+			- If SA is lost, admit it and fix the problem
+		- Disorientation can be caused by, or lead to, an upset
+			- Push: Apply forward pressure to unload the plane
+			- Roll: Roll aggressively to the nearest horizon
+			- Thrust: Adjust as required
+			- Stabilize: Return to a safe flight condition
+		- Lack of Visual References
+			- Can be very disorienting: Trust the instruments, use automation, ask for help, return to VM.C.
+			- For more details, see II.B. Visual Scanning & Collision Avoidance & II.M. Night Operations.
+	- Task Management
+		- Divide attention between the aircraft, scanning, and communicating (ATC or CTAF)
+		- Understand what tasks need to be accomplished and when
+		- Recognize when you are getting behind and find a way to catch up
+		- Proper task management can help prevent distractions, loss of SA, and disorientation
+		- Safety is the number one priority – Aviate, Navigate, Communicate
+- Collision Hazards
+	- Collision Avoidance
+		- Scanning
+		- Clearing Procedures
+		- Operation Lights On – Voluntary FAA safety program
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+	- Terrain
+		- Study terminal charts and IFR/VFR chart altitudes; use Max Elevation Figures (MEFs)
+		- Be extra vigilant at night, when terrain may be impossible to see until it is too late.
+	- Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119)
+	- Obstacles & Wire Strike

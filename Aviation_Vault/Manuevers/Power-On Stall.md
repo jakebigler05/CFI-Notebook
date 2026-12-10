@@ -1,0 +1,112 @@
+Why?
+- In general, stalls are practiced to become familiar with an aircraft’s particular stall characteristics and to avoid putting the aircraft into a potentially dangerous situation. Power-on stalls allow the pilot to become familiar with the stall characteristics in the takeoff and climb-out configuration.
+
+What?
+- A stall occurs when the critical angle of attack is exceeded. When this happens, the smooth airflow over the wing is disrupted, resulting in a loss of lift and increased drag. Power-on stalls (also known as departure stalls) are practiced to simulate stalls in the takeoff and climb-out conditions and configuration.
+
+How?
+- Stall Aerodynamics
+	- A stall occurs when the smooth airflow over the wing is disrupted, and lift decreases rapidly when the wing exceeds its critical angle of attack (AOA) (usually around 15–20° in GA aircraft)
+	- The Critical Angle of Attack / CLMAX
+		- The point at which airflow separates and lift rapidly reduces is the stalling/critical AOA, or CLMAX (Maximum Coefficient of Lift)
+		- CL (Coefficient of Lift): Measurement of lift as it relates to AOA (based on airfoil design/AOA)
+		- Any AOA beyond CLMAX results in a stall, and lift drops off rapidly
+	- Stall Characteristics
+		- Most general aviation aircraft are designed to stall at the wing root and progress out to the wingtips so aileron effectiveness is maintained at the wingtips.
+		- Accomplished by twisting the wing (washout) for a lower AOA at the wingtip, or adding stall strips to the first 20–25% of the leading edge
+	- There’s More than One Way to Exceed the Critical AOA
+		- Low Speed: As airspeed decreases, AOA must be increased to maintain altitude until critical AOA is exceeded
+		- High Speed: Pulling back sharply on the elevator in a high-speed dive raises the nose while the flight path remains downward, exceeding critical AOA at a speed much higher than published stall speed
+		- Turns: Stall speed is higher in a level turn than in straight-and-level flight because AOA must be increased to maintain altitude
+- Various Factors and their Effect on Stall Speed
+	- A stall can occur at any airspeed, attitude, or power setting, depending on the total factors affecting the aircraft.
+	- Airspeed & Power Settings
+		- Low Speed and/or Low Power Setting: Slower speed requires higher AOA to maintain lift
+		- High Speed and/or High-Power Setting: In low-wing planes, high power settings may reduce stall speed and increase lift as propeller airflow over the wing roots provides some lift even if the wing is stalled
+	- Yaw Effects
+		- Increased power at slow airspeeds and high angles of attack results in increased left turning tendencies – anticipate considerable right rudder to maintain coordination.
+		- Torque Reaction (Newton’s 3rd Law): Propeller rotates right, attempting to rotate the airplane left (left rolling tendency in flight; left turning tendency on the ground)
+		- Corkscrew/Slipstream Effect: Corkscrewing propeller air strikes the left side of the vertical stabilizer, pushing the nose left (strongest at high prop speeds and low forward speeds)
+		- Asymmetric Loading (P-Factor): At high AOAs, the down-moving blade takes a greater bite than the up-moving blade, shifting the center of thrust right and yawing left
+		- Gyroscopic Action: Precession takes effect 90° ahead of and in the direction of rotation (minor factor in most tricycle-gear trainers)
+	- Configuration (Gear & Flaps)
+		- Flaps: Reduce stall speed by increasing wing camber and changing the chord line to produce more lift (white arc vs. green arc)
+		- Gear: Increases drag and can alter pitching moment; if not properly compensated for, could lead to a stall
+	- Weight
+		- As weight increases, stall speed increases because more lift and a higher AOA are required (closer to critical AOA); a lighter aircraft stalls at a slower airspeed
+	- Center of Gravity
+		- Forward CG: "Heavier" and slower; requires more nose-up elevator, creating greater tail-down load and wing loading, resulting in a higher stall speed, but is more controllable in a stall/spin due to the longer arm from elevator to CG and greater nose-down pitching tendency
+		- Aft CG: "Lighter" and faster; requires less nose-up pressure and tail-down load, resulting in lower wing loading and a lower stall speed, but is less controllable in a stall/spin due to the shorter arm from CG to the elevator and less tendency for the nose to pitch down on its own
+	- Load Factor
+		- Any increase in load factor increases stall speed in proportion to the square root of the load factor (e.g., pulling out of a steep descent, steep turns, aggressive control inputs)
+		- Bank Angle & Load Factor: Increased load factors are a characteristic of all banked turns, with tremendous loads imposed above 45° of bank
+	- Snow, Ice, & Frost
+		- Increases stall speed by disrupting smooth airflow over the wing, causing boundary layer separation below critical AOA, while adding weight (as little as 0.8 mm of ice on the upper wing increases drag and reduces lift by 25%)
+	- Power-On Stall Situations
+		- High-power, high-pitch situations associated with takeoff, climb, and go-arounds: short-field takeoff (high pitch, VX climb closer to stall speed), go-around (changing configuration, pitch, power, significant nose-up trim, and distractions), and improper airspeed control in high-power/high-pitch regimes
+	- Stall Warning Range & Limitations
+		- Buffet: Tends to occur before the stall horn, though it may not always occur (e.g., cross-controlled stalls can occur with little to no warning)
+		- Stall Horn (FAR 23.207): Must provide a clear and distinct warning with flaps and gear in any normal position, beginning at least 5 knots above stall speed and continuing until the stall occurs
+		- Operational Ranges & Limitations: Vary between aircraft (reference POH; uncoordinated flight may inhibit airflow at the indicator)
+- Power-On Stalls
+	- Differences: Considerably louder and steeper pitch attitude than a power-off stall
+	- Entry
+		- Pre-Maneuver Checklist; Clear the area
+		- Select an altitude – Must recover before 1,500’ AGL
+		- Takeoff configuration (can be practiced clean as well); Note/bug the heading
+		- Straight-Ahead Stall: Reduce power to slow to normal lift-off speed (VR) while maintaining altitude; pick a high visual reference (e.g., cloud) as the nose pitches above the horizon; at VR, increase to takeoff power and maintain specified climb attitude; counter left turning tendencies with right rudder; smoothly increase back pressure and right rudder as speed decreases and controls lose effectiveness
+		- Turning Stall: Same procedure as straight stall, except establish and maintain a specific bank angle (15–20° per AFH) after applying power and pitching for climb; continually adjust aileron pressure to counter overbanking tendency and maintain strict coordination due to increased spin risk.
+	- Recognizing the Stall
+		- Announce stages of the stall: Stall Warning Horn, Reduced Control Effectiveness, Buffet, Stal.l
+		- Sight: Very high nose attitude
+		- Sound: Stall warning horn, reduced RPM due to propeller load, slowing airspeed/airflow
+		- Feel: Mushy/less effective controls, buffeting/vibrations, and kinesthesia ("seat of the pants" sinking feeling)
+	- Recovery (Disconnect, Pitch, Roll, Thrust, Stabilize, Configure)
+		- Disconnect: Disconnect autopilot/win, leveler
+		- Pitch: Pitch nose-down immediately to reduce AOA
+		- Roll: Roll wings level to regain/maintain directional control with coordinated aileron and rudder (do not use ailerons to raise a low wing before reducing AOA, as this can aggravate the stall)
+		- Thrust: Verify maximum allowable power is set
+		- Stabilize: Establish a smooth climb at VY (or VX) without aggressively pulling the nose up once the stall is broken.
+		- Configure: Retract flaps and landing gear in stages as in a go-around once climbing
+		- Rudder & Recovery: Maintaining directional control and coordinated flight with rudder is vital to prevent a spin
+
+### Common Errors
+- Failure to adequately clear the area
+- Over-reliance on the airspeed indicator and slip-skid indicator while excluding other cues after recovery
+- Inability to recognize an impending stall condition
+- Failure to prevent a full stall during the conduct of impending stalls, or recovering too early on a full stall
+- Failure to maintain a constant bank angle during turning stalls
+- Failure to maintain proper coordination with the rudder throughout the stall and recovery
+- Not disconnecting the wing leveler or autopilot, if equipped, before reducing AOA
+- Recovery is attempted without recognizing the importance of pitch control and AOA
+- Excessive forward pressure or not holding nose-down controls until the stall warning is eliminated
+- Pilot attempts to level the wings and/or recover with power before reducing AOA
+- Failure to roll wings level after AOA reduction and stall warning is eliminated
+- Inadvertent accelerated stall by pulling too fast on entry, & inadvertent secondary stall during recovery
+- Excessive airspeed buildup during recovery
+- Losing situational awareness and failing to return to the desired flightpath or follow ATC instructions
+
+### Hazards
+- Stall Warning during Normal Operation
+	- Recover immediately without hesitating to analyze why it happened; evaluate causes only after returning to safe flight.
+- Secondary Stalls
+	- Occurs after recovery from a preceding stall when AOA is not sufficiently reduced, or recovery is attempted using only pitch or power; execute full recovery procedure (Push, Roll, Thrust, Stabilize)
+- Accelerated Stalls
+	- Higher G loads increase stall speed (steep turns, aggressive pull-up); recover at first indication by releasing back pressure and executing Push, Roll, Thrust, Stabilize.
+- Elevator Trim Stalls
+	- Result of adding full power for a go-around with nose-up trim without maintaining positive control; recover by pushing forward to regain pitch control, rough-trimming out excessive nose-up pitch, executing Roll, Thrust, Stabilize, and continuing the go-around once under control; prevent by applying power smoothly and anticipating nose-up trim forces
+- Cross-Controlled Stalls
+	- Opposite aileron and rudder (most common in the traffic pattern) can cause a stall with little to no warning; release crossed controls and execute Push, Roll, Thrust, Stabilize; mitigate by maintaining coordination.n
+- Environmental Elements
+	- Turbulence: Can increase stall speed; sudden changes in relative wind or aggressive control inputs can exceed critical AOA; below L/DMAX, the aircraft exhibits speed instability (decreasing speed increases drag, leading to further speed loss); use higher-than-normal approach speed in moderate/severe turbulence or strong crosswinds
+	- Microbursts: Can induce wind speeds > 100 knots and downdrafts up to 6,000 fpm; pitching excessively to counter descent can quickly lead to a stall; increase pitch to minimize sink while avoiding a stall, follow POH procedures, and avoid thunderstorms/heavy rain showers
+	- High Density Altitude: High temperature, high altitude, low barometric pressure, and high humidity reduce air density, decreasing engine power, propeller thrust, and airfoil lift
+- Collision Hazards
+	- Clearing Procedures: Use gentle banks during climbs/descents to scan blind spots; clear in the direction of any turn; perform clearing turns above/below/in front/behind before maneuvers and communicate intentions in practice areas
+	- Scanning: Short, regularly spaced eye movements (not exceeding 10°, at least 1 second per area)
+	- Operation Lights On: Turn on landing lights during takeoff and below 10,000’ day or night
+	- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113), Terrain (MEFs), Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119), and Obstacles/Wire Strikes (antenna towers > 1,000–2,000’ AGL with guy wires extending 1,500’ horizontally, and unlit overhead wires)
+- Distractions, Situational Awareness & Disorientation, & Task Management
+	- Distractions: Remove from view or ask passengers to stop; follow sterile cockpit procedures; prioritize Aviate, Navigate, Communicate
+	- Situational Awareness & Disorientation: Maintain SA through preflight planning and staying ahead of the airplane; if disoriented or in an upset, recover using Push (unload), Roll (to nearest horizon), Thrust (adjust), Stabilize
+	- Task Prioritization: Divide attention between flying the aircraft, visual scanning, and communicating; use SOPs/checklists and address the most pressing problem first

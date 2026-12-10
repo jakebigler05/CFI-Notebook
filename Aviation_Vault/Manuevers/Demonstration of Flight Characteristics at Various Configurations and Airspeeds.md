@@ -1,0 +1,98 @@
+Why?
+- This demonstration provides the learner with a baseline for the changing pitch attitudes, power settings, trim requirements, etc., as airspeed and configuration are varied between the clean and landing configurations. This knowledge can be applied to numerous maneuvers and situations going forward.
+
+What?
+- A demonstration of the control inputs, power, trim, and aircraft performance in various phases of flight and configurations.
+
+How?
+- Stall Aerodynamics
+	- A stall occurs when the smooth airflow over the wing is disrupted, and lift decreases rapidly when the wing exceeds its critical angle of attack (AOA) (usually around 15–20° in GA aircraft)
+	- The Critical Angle of Attack & CLMAX
+		- The point at which airflow separates and lift rapidly reduces is the stalling/critical AOA, or CLMAX (Maximum Coefficient of Lift)
+		- CL = Coefficient of Lift – Measurement of lift as it relates to AOA (based on airfoil design/AOA)
+		- Any AOA beyond CLMAX results in a stall, and lift drops off rapidly
+	- Stall Characteristics
+		- Most general aviation aircraft are designed to stall at the wing root and progress out to the wingtips so aileron effectiveness is maintained at the wingtips.
+		- Accomplished by twisting the wing (washout) for a lower AOA at the wingtip, or adding stall strips to the first 20–25% of the leading edge
+	- There’s More than One Way to Exceed the Critical AOA
+		- Low Speed: As airspeed decreases, AOA must be increased to maintain altitude until critical AOA is exceeded
+		- High Speed: Pulling back sharply on the elevator in a high-speed dive raises the nose while the flight path remains downward, exceeding critical AOA at a speed much higher than published stall speed
+		- Turns: Stall speed is higher in a level turn than in straight-and-level flight because AOA must be increased to maintain altitude
+- Various Factors & Stalls
+	- Airspeed & Power
+		- Airspeed: Slower airspeeds require a higher AOA (closer to critical AOA) to maintain lift
+		- Region of Normal Command: As airspeed decreases, total drag decreases down to L/DMAX (higher speeds require higher power settings, and vice versa)
+		- Region of Reversed Command: Airspeeds below L/DMAX, where total drag increases as speed decreases (slower speeds require higher power settings, and vice versa)
+	- Minimum Power Required Airspeed
+		- The lowest point on the power required curve is the speed at which the lowest brake horsepower sustains level flight (best endurance / minimum power required speed), delineating the regions of normal and reversed command.
+	- Yaw Effects
+		- Increased power at slow airspeeds and high AOAs increases left turning tendencies, requiring considerable right rudder to maintain coordination.
+		- Torque Reaction (Newton’s 3rd Law): Propeller rotates right, attempting to roll the aircraft left in flight (left turning tendency on the ground)
+		- Corkscrew/Slipstream Effect: Corkscrewing propeller air strikes the left side of the vertical stabilizer, pushing the nose left
+		- Asymmetric Loading (P-Factor): At high AOAs, the down-moving blade takes a greater bite than the up-moving blade, shifting the center of thrust right and yawing left
+		- Gyroscopic Action: Precession takes effect 90° ahead of and in the direction of rotation (minor factor in most tricycle-gear trainers)
+		- Big Picture: A right turn requires even more right rudder; a left turn requires less right rudder (still requires right rudder)
+	- Load Factors
+		- Ratio of total load acting on the plane to gross weight (expressed in G’s); increased load factor increases stall speed
+		- Turns: Load factor increases in all banked turns and rises rapidly after 45°–50° of bank; use gentle, coordinated, low-bank turns in slow flight to prevent a stall.l
+	- Weight
+		- Heavier aircraft require more lift and a higher AOA to maintain altitude (closer to critical AOA), though increased weight and stability can aid controllability.
+	- Center of Gravity & Controllability
+		- Forward-Loaded Aircraft: "Heavier" and slower; requires more nose-up elevator, creating greater tail-down load and wing loading, resulting in a higher stall speed, but is more controllable in a stall/spin due to the longer arm from elevator to CG
+		- Aft-loaded aircraft: "Lighter" and faster; requires less nose-up pressure and tail-down load, resulting in lower wing loading and a lower stall speed, but is less controllable in a stall/spin due to the shorter arm from CG to the elevator
+	- Configuration (Gear & Flaps)
+		- Flaps: Reduce stall speed by increasing wing camber and changing the chord line to produce more lift (white arc vs. green arc)
+		- Gear: Increases drag and can alter pitching moment; if not properly compensated for, can lead to a stall
+- Airspeeds (POH Range, Limitations & Characteristics)
+	- White Arc: Flap Operating Range (VS0 = power-off stall speed in landing configuration at max landing weight; VFE = maximum speed with flaps extended; VFO = highest speed permissible for extending/retracting flaps)
+	- Green Arc: Normal Operating Range (VS1 = power-off stall speed in clean configuration at max takeoff weight; VNO = maximum structural cruising speed)
+	- Yellow Arc: Caution range (fly only in smooth air and with caution)
+	- Red Line (VNE): Never exceed speed (operating above this speed is prohibited and may cause structural damage or failure)
+	- Other Airspeeds: VX (best angle of climb), VY (best rate of climb), VA (design maneuvering speed – max speed for full control deflection without structural damage), Best Glide Speed, VREF (reference landing speed, generally 1.3 VS0), VLO (landing gear operating speed), VLE (landing gear extended speed)
+	- Exceeding Limitations: Operating outside published speeds/limitations is dangerous and negates performance data
+- Control Inputs, Configuration, & Airspeed
+	- Level Flight: As airspeed slows, increase back pressure and trim; reduce power initially, then increase power entering the region of reversed command along with right rudder
+	- Turns: Increase back pressure and power to maintain altitude and airspeed; add more right rudder with increased power; counter adverse yaw and overbanking tendency (opposite aileron)
+	- Climbs: In region of normal command, pitch for altitude and power for airspeed; in region of reversed command, pitch for airspeed and power for altitude, using right rudder for left turning tendencies
+	- Descents: In region of reversed command, reduce power to establish descent and adjust pitch for airspeed; lower power reduces left turning tendencies.
+	- Maneuvering at Critically Slow Airspeeds & Region of Reversed Command: Precise control is required to prevent loss of control; high power and pitch attitudes, less effective controls requiring larger inputs, significant right rudder, and prevalent overbanking tendency
+	- Stall Indications & Unacknowledged Stall Indications: Decreased wind noise, sluggish controls, aerodynamic buffet (typically before stall horn), and stall warning horn; recognize and respond immediately (push, roll, thrust, stabilize) to prevent inadvertent exceedance of the critical AOA.
+	- Configuration Changes
+		- Flaps: Extending flaps increases lift and drag (increased camber and steeper chord line); reduce pitch to maintain altitude and increase power to maintain airspeed
+		- Gear: Extending gear introduces considerable drag and affects pitching moment; add power to maintain speed and adjust pitch to maintain level flight (reduces excess power available to climb, especially in slow flight)
+- Demonstrating Flight Characteristics
+	- Pre-Maneuver: Pre-maneuver checklist, select an altitude (no lower than 1,500’ AGL), and clear the area
+	- Clean Configuration Demo
+		- Establish and maintain level flight at maneuvering speed (VA); describe pitch, power, and trim inputs.
+		- Slow to and maintain best glide airspeed; note power setting and changes in pitch, trim, control feel, and coordination.
+		- Slow to minimum controllable airspeed just above stall (VS1); describe pitch, trim, control feel, right rudder, and power required; verbally acknowledge stall indication.s
+		- Without changing power, lower pitch and accelerate until reestablishing level flight; note new airspeed and altitude lost, then return to normal cruise flight
+	- Landing Configuration Demo
+		- Maintain maneuvering speed at selected altitude; describe pitch, power, and trim inputs.
+		- While maintaining altitude, slow below limiting airspeeds (VLO/VFE) and fully extend gear and flaps.
+		- Slow to and maintain reference landing speed (VREF); note power required, trim, and control feel.l
+		- Slow to minimum controllable airspeed just above stall (VS0) in level flight; note airspeed, power, control inputs, and trim; verbally acknowledge stall indications
+		- Without changing power, lower pitch and accelerate until reestablishing level flight; note new airspeed and altitude lost, then return to normal cruise flight at specified heading and altitude
+
+### Common Errors
+- Failure to adequately clear the area
+- Inadequate back-elevator pressure as power is reduced, resulting in altitude loss
+- Excessive back pressure as power is reduced, resulting in a climb followed by rapid reduction in speed
+- Insufficient right rudder to compensate for left yaw
+- Fixation on the flight instruments
+- Failure to anticipate changes in AOA as flaps are extended or retracted
+- Inadequate power management
+- Inability to adequately divide attention between airplane control & orientation
+- Failure to properly trim the airplane
+- Failure to respond to a stall warning
+
+### Hazards
+- Environmental Elements
+	- Turbulence: Can increase stall speed; sudden changes in relative wind or aggressive control inputs can exceed critical AOA; below L/DMAX, the aircraft exhibits speed instability (decreasing speed increases drag, leading to further speed loss); use higher-than-normal approach speed in moderate/severe turbulence or strong crosswinds
+	- Microbursts: Can induce wind speeds > 100 knots and downdrafts up to 6,000 fpm; pitching excessively to counter descent can quickly lead to a stall; increase pitch to minimize sink while avoiding a stall, follow POH procedures, and avoid thunderstorms/heavy rain showers
+	- High Density Altitude: High temperature, high altitude, low barometric pressure, and high humidity reduce air density, decreasing engine power, propeller thrust, and airfoil lift
+- Collision Hazards
+	- Clearing Procedures: Use gentle banks during climbs/descents to scan blind spots; clear in the direction of any turn; perform clearing turns above/below/in front/behind before maneuvers and communicate intentions in practice areas
+	- Scanning: Short, regularly spaced eye movements (not exceeding 10°, at least 1 second per area)
+	- Operation Lights On: Turn on landing lights during takeoff and below 10,000’ day or night
+	- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113), Terrain (MEFs), Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119), and Obstacles/Wire Strikes (antenna towers > 1,000–2,000’ AGL with guy wires extending 1,500’ horizontally, and unlit overhead wires)

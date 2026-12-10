@@ -1,0 +1,95 @@
+Why?
+- The aircraft performs and is controlled differently at low airspeeds. Slow flight demonstrates the characteristics and controllability near the critical AOA. Because aircraft are flown at high AOAs and slow speeds in many phases of flight (takeoff, landing, go-around), understanding how the aircraft performs and is controlled is essential.
+
+What?
+- Slow flight is flight at a speed at which any further increase in angle of attack or load factor, or power reduction, will result in a stall warning.
+
+How?
+- What is Slow Flight
+	- Any speed less than cruise speed; however, in training it can be broken down into two elements:
+		- Establishment, maintenance of, and maneuvering at airspeeds and in configurations appropriate to takeoffs, climbs, descents, landing approaches and go-arounds (anything less than cruise speeds)
+		- Flight at a speed at which any further increase in AOA/load factor, or power reduction results in a stall warning (used for the slow flight maneuver)
+- Slow Flight Aerodynamics
+	- Airspeed
+		- An increase or decrease in airspeed increases or decreases lift, affecting AOA and attitude.
+		- In relation to slow flight, the slower the airspeed, the higher the AOA required (closer to critical AOA)
+	- Power & the Region of Reversed Command
+		- Region of Normal Command: As airspeed decreases, total drag decreases, until reaching L/DMAX (higher speeds require higher power settings, and vice versa)
+		- Region of Reversed Command: Airspeeds below L/DMAX, where total drag begins to increase (slower speeds require higher power settings, and vice versa)
+	- Yaw Effects
+		- Increased power at slow airspeeds and high angles of attack results in increased left turning tendencies; anticipate considerable right rudder to maintain coordination.
+		- Torque Reaction (Newton’s 3rd Law): Propeller rotates right, attempting to rotate the airplane left (left rolling tendency in flight; left turning tendency on the ground)
+		- Corkscrew/Slipstream Effect: Corkscrewing propeller air strikes the left side of the vertical stabilizer, pushing the nose left (strongest at high prop speeds and low forward speeds)
+		- Asymmetric Loading (P-Factor): At high AOAs, the down-moving blade takes a greater bite than the up-moving blade, shifting the center of thrust right and yawing left
+		- Gyroscopic Action: Precession takes effect 90° ahead of and in the direction of rotation (minor factor in most tricycle-gear trainers)
+		- Big Picture – In slow flight: A right turn requires even more right rudder; a left turn requires less right rudder (still requires right rudder)
+	- Maneuvering Loads & Turns
+		- Load Factor: Ratio of the total load acting on the plane to the gross weight of the plane (expressed in G’s); increased load factor increases stall speed
+		- Turns: Increased load factors are part of all banked turns and increase rapidly after 45°–50° of bank
+		- Controllability: The increased load factor associated with a level turn in slow flight can quickly result in a stall; use gentle, coordinated, low-bank turns during slow flight to prevent a potential stall
+	- Weight
+		- The heavier the aircraft, the more lift necessary to maintain altitude, requiring a higher AOA and bringing the aircraft closer to the critical AOA.
+		- A heavier aircraft is more stable (takes more force to move), which can help in controlling the aircraft.
+	- Center of Gravity
+		- Forward-Loaded Aircraft: "Heavier" and slower; requires more nose-up elevator, creating greater tail-down load and wing loading, resulting in a higher stall speed, but is more controllable in a stall/spin due to the longer arm from elevator to CG
+		- Aft-Loaded Aircraft: "Lighter" and faster; requires less nose-up pressure and tail-down load, resulting in lower wing loading and a lower stall speed, but is less controllable in a stall/spin due to the shorter arm from CG to the elevator
+	- Critical Flight Situations & Inadvertent Slow Flight
+		- Common during takeoffs, climbs, landings, and go-arounds (region of reversed command and close to the ground)
+		- If unexpectedly in a slow flight or stall airspeed situation (due to distractions, disorientation, microburst, high sink rate on short-field landing, or climbing out of ground effect too early on a soft-field takeoff), proper control and recovery are imperative to prevent loss of control
+	- Slow Flight & the Senses
+		- Sight: Nose high, more sky than normal, few if any ground references (clouds can be used)
+		- Hearing: Decrease in wind noise as airspeed slows, stall warning horn, engine noise as power is established
+		- Feel: Controls become progressively less responsive, increase in right rudder required, buffet.
+	- Stall Warning Range & Limitations
+		- Buffet: Tends to occur before the stall horn, though it may not always occur (e.g., cross-controlled stalls can occur with little to no warning)
+		- Stall Horn (FAR 23.207): Must provide a clear and distinct warning with flaps and gear in any normal position, beginning at least 5 knots above stall speed and continuing until the stall occurs
+		- Operational Ranges & Limitations: Vary between aircraft (reference POH; uncoordinated flight may inhibit airflow at the stall warning indicator)
+- Performing Slow Flight
+	- Purpose: Demonstrate flight characteristics and controllability at minimum flying speed, and provide tools to recognize and recover from inadvertent slow flight to prevent loss of control
+	- Basics: Pitch for Airspeed, Power for Altitude (backside of the power curve); apply right rudder; divide attention 90% outside, 10% inside
+	- Pre-Maneuver
+		- Pre-maneuver checklist; Clear the area
+		- Select an altitude (no lower than 1,500’ AGL)
+		- Configuration: Different configurations can be used to develop a feel for different situations (the "dirtier" with more flaps, the slower the airspeed)
+	- Establishing Slow Flight
+		- Gently reduce the throttle, maintaining altitude as airspeed is lost and trimming.
+		- Lower flaps as airspeed limits are reached
+		- Note the change in feel (controls less effective) and sound (wind noise decreasing)
+		- Approaching slow flight speed, gently introduce power to maintain altitude and adjust pitch for airspeed.
+		- Anticipate the need for right rudder and maintain coordination
+	- Maneuvering during Slow Flight
+		- Pitch for Airspeed: If fast, pitch up; if slow, pitch down (use very small changes of 1–2° at a time); a change in pitch generally requires a corresponding change in power to maintain altitude
+		- Power for Altitude: If low, increase power; if high, decrease power; a change in power generally requires a corresponding change in pitch to maintain airspeed, plus additional right rudder when increasing power (and vice versa); keep one hand near/on the throttle
+		- Crosscheck: Divide attention between outside references and glances inside at instruments; maintain coordination and heading in crosscheck
+		- Level Turns: Use smooth, controlled inputs to establish small bank angles; anticipate opposite aileron to counter overbanking tendencies; add power and adjust pitch to maintain altitude and airspeed; keep coordinated with rudder.r
+		- Climbing/Descending Turns: Set power for the climb or descent and simultaneously adjust pitch to maintain airspeed; adjust right rudder to maintain coordination; establish a gentle bank angle
+	- Returning to Cruise Flight
+		- Apply full power, lower the nose to maintain altitude (trim), and retract flaps incrementally as airspeed increases.
+		- Approaching cruise airspeed, reduce power, maintain coordination, and retrim the airplane
+
+### Common Errors
+- Failure to adequately clear the area
+- Inadequate back-elevator pressure as power is reduced, resulting in altitude loss
+- Excessive back pressure as power is reduced, resulting in a climb followed by rapid reduction in speed
+- Insufficient right rudder to compensate for left yaw
+- Fixation on the flight instruments
+- Failure to anticipate changes in AOA as flaps are extended or retracted
+- Inadequate power management
+- Inability to adequately divide attention between airplane control & orientation
+- Failure to properly trim the airplane
+- Failure to respond to a stall warning
+
+### Hazards
+- Environmental Elements
+	- Turbulence: Can increase stall speed; sudden changes in relative wind or aggressive control inputs can exceed critical AOA; below L/DMAX, the aircraft exhibits speed instability (decreasing speed increases drag, leading to further speed loss); use higher-than-normal approach speed in moderate/severe turbulence or strong crosswinds
+	- Microbursts: Can induce wind speeds > 100 knots and downdrafts up to 6,000 fpm; pitching excessively to counter descent can quickly lead to a stall; increase pitch to minimize sink while avoiding a stall, follow POH procedures, and avoid thunderstorms/heavy rain showers
+	- High Density Altitude: High temperature, high altitude, low barometric pressure, and high humidity reduce air density, decreasing engine power, propeller thrust, and airfoil lift
+- Collision Hazards
+	- Clearing Procedures: Use gentle banks during climbs/descents to scan blind spots; clear in the direction of any turn; perform clearing turns above/below/in front/behind before maneuvers and communicate intentions in practice areas
+	- Scanning: Short, regularly spaced eye movements (not exceeding 10°, at least 1 second per area)
+	- Operation Lights On: Turn on landing lights during takeoff and below 10,000’ day or night
+	- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113), Terrain (MEFs), Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119), and Obstacles/Wire Strikes (antenna towers > 1,000–2,000’ AGL with guy wires extending 1,500’ horizontally, and unlit overhead wires)
+- Distractions, Situational Awareness & Disorientation, & Task Management
+	- Distractions: Remove from view or ask passengers to stop; follow sterile cockpit procedures; prioritize Aviate, Navigate, Communicate
+	- Situational Awareness & Disorientation: Maintain SA through preflight planning and staying ahead of the airplane; if disoriented or in an upset, recover using Push (unload), Roll (to nearest horizon), Thrust (adjust), Stabilize
+	- Task Prioritization: Divide attention between flying the aircraft, visual scanning, and communicating; use SOPs/checklists and address the most pressing problem first

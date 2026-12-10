@@ -1,0 +1,240 @@
+Why?
+- A short field approach and landing is one of the most critical of the maximum performance operations. It requires that the pilot fly the plane at one of its crucial performance capabilities, while close to the ground, to land safely within confined areas. To land on a short field, the pilot must have precise, positive control of the rate of descent and airspeed.
+
+What?
+- An approach and landing to an airfield with a relatively short landing area or where an approach is made over obstacles limiting the available landing area. This low-speed, power-on approach is closely related to flight at minimum controllable airspeeds.
+
+How?
+- Short-Field Considerations
+	- Obstructions & Hazards
+		- The short-field approach allows the pilot to land over obstacles limiting the available landing area.
+		- What obstacles are there and how high? What descent angle/landing distance is required?
+		- What obstacles could be a concern in the case of a go-around
+	- Wind
+		- Tailwind? Crosswind? Varying winds due to the wind patterns over/around the obstruction?
+		- Often there is only one direction to take off and land
+	- Performance Capabilities: Approach, landing distance, climb out/go-around performance
+- Runway Selection
+	- Limitations
+		- Chapter 2 of the POH – Review applicable limitations
+		- Can include Max weights, CG limitations, Crosswind/Tailwind restrictions, Runway length/width limitations, flap & gear extension speeds, stall speeds, and more
+	- Wind
+		- Headwind decreases groundspeed and therefore landing distance
+		- Tailwind increases groundspeed and therefore landing distance
+		- Reference the POH for any max tailwind landing limitations
+		- Crosswind: Reference any crosswind limitations (POH)
+		- Ensure proficiency & within personal minimums
+	- Aircraft Performance
+		- Atmospheric Pressure
+			- How it affects Performance
+				- As the air becomes less dense, it reduces:
+					- Power, since the engine takes in less air
+					- Thrust, since the propeller is less efficient in thin air (less air is being moved for every rotation)
+					- Lift, because the thin air exerts less force on the airfoils
+			- Density Altitude & Landing
+				- Affects climb capability in the case of a go-around
+				- Higher density altitude = higher true airspeed, which increases the landing roll
+		- Runway Characteristics
+			- Surface: More friction associated with softer surfaces – decreases landing roll
+			- Gradient: Down-sloping runway increases landing roll – reference the Chart Supplement
+			- Condition: Dry, wet, snow, ice, etc. affect braking effectiveness
+			- Available Distance: Runway length available for landing
+		- Performance Charts
+			- Charts take into account all of the above information, and more (weight, configuration, etc.)
+			- Reference landing & climb performance charts (generally, landing distance/performance & climb performance or balked landing climb charts)
+			- Verify required distance and climb abilities are compatible with the runway/environment.
+		- Pilot Capability
+			- Set and strictly adhere to personal minimums (runway length/width, winds, weather, etc.)
+			- Ensure proficiency and safety
+		- Runway Selection
+			- Combination of all the above factors
+			- Generally, boils down to Limitations + Performance + Personal Minimums
+- Configuration, Coordination, & Trim
+	- Configure per the POH
+	- Final Approach is often slower than normal to establish a steeper glide path (follow POH speeds)
+
+### Short-Field Approach
+- Downwind Leg
+	- At the midpoint of the downwind leg, complete the landing checklist
+	- Select the Touchdown and Aim Point
+		- The aim point will be closer to the touchdown point than normal
+		- Adjust the aim point based on winds (ex., strong headwind = lower groundspeed and less float)
+	- Establish Go-Around Points and Criteria
+		- Hazards and obstructions may dictate go-around points
+		- Ex. In a valley surrounded by mountains, the pilot may have to decide to go around at 500’ AGL; any lower and the pilot is committed to landing since a go-around is no longer possible
+		- Set go-around criteria that apply to all approaches (short, normal, soft, etc.)
+		- Examples will vary by aircraft, but could include:
+			- 1,000’ – configured for landing, on speed, and trimmed
+			- 500’ – Airspeed ±5 knots, bank less than 15°, established on the desired approach path
+			- 250’ – Same as 500’ but with crosswind corrections established
+		- If at/below these altitudes the criteria are not met, go around
+	- Abeam the landing point, or slightly beyond, configure as required and establish descent
+- Base Leg
+	- Technique: Configure for the landing
+		- Allows more time to get stabilized (trim for pitch/airspeed)
+		- Another option is to configure on final
+	- Adjust the turn to final to roll out on the centerline (use a shallow, coordinated turn)
+- Final Approach
+	- Configure, as required
+	- Trim to maintain pitch/airspeed
+	- Usually started at least 500’ AGL (can vary based on obstacles / other requirements)
+	- Establish and maintain a 4° glide path
+	- If you haven’t already, extend the landing flaps and trim for approach speed
+	- VASIs/PAPIs will indicate a high glide path
+		- VASIs – Both bars White; PAPIs – 4 White lights (Indicates above a 3.5° glide slope)
+	- When practicing the approach/landing, an obstacle will be simulated at the approach end
+		- The airplane should be approximately 100’ AGL at the approach end to ensure clearance
+- Maintain a Stabilized Approach
+	- Energy Management
+		- Reference Appendix A. Energy Management as needed for more detailed energy management concepts
+	- The landing is an accuracy approach to a spot landing – a stabilized approach is essential.
+	- Pitch for Airspeed, Power for Altitude – Like a normal approach, but steeper and more precise
+	- Below L/DMAX – In the Region of Reverse Command
+	- Aim Point Adjustments
+		- A coordinated combination of both pitch and power is required
+		- If high, reduce power and lower the nose to regain the 4° glidepath
+		- If low, add power and raise the nose to regain the glidepath
+- Wind Correction
+	- Headwind
+		- Lower groundspeed and therefore take more time to fly the final approach
+		- More power and a lower rate of descent will be required
+		- Landing distance is decreased
+	- Tailwind
+		- Higher groundspeed and therefore less time on final approach
+		- Use less power and increase the rate of descent
+		- The landing distance will be increased
+	- Crosswind/Ground Track
+		- Crab into the wind until ready to establish a sideslip for landing
+- Roundout & Flare
+	- Must be judged accurately to avoid flying into the ground or stalling and sinking rapidly
+	- Minimum floating should occur. The airplane should settle quickly onto the aiming point.
+- Touchdown
+	- Touchdown should occur at the minimum controllable airspeed with the airplane in the approximate pitch attitude that will result in a power-off stall when the throttle is closed
+	- Maintain a sideslip for crosswind conditions
+	- Upon touchdown & closing the throttle:
+		- Apply max effective braking (braking to the point just before skidding the tires)
+		- In many aircraft, immediately retract flaps to decrease lift and transfer weight to the wheels
+		- Hold the pitch attitude as long as the elevators remain effective to provide aerodynamic braking.g
+- Directional Control
+	- Maintain required crosswind corrections on landing, rollout, and taxi
+	- Use rudder to maintain the centerline as well as directional control
+	- Brake evenly
+
+### Common Errors
+- A final approach that necessitates an overly steep approach and high sink rate
+- Unstable approach
+- Undue delay in initiating glide path corrections
+- Too low an airspeed on final resulting in inability to flare properly and landing hard.
+- Too high an airspeed resulting in floating on round-out
+- Prematurely reducing power to idle on round-out resulting in a hard landing
+- Touchdown with excessive airspeed
+- Excessive and/or unnecessary braking after touchdown
+- Failure to maintain directional control
+- Failure to recognize and abort a poor approach that cannot be completed safely
+
+### Hazards and Emergencies
+- Rejected Landing & Go-Around
+	- When to Go-Around
+		- When it’s hazardous to continue or if you’re ever in doubt about the safety of the approach
+	- Cardinal Principles: Power, Attitude, Configuration
+	- Not inherently dangerous, but becomes dangerous when delayed or flown improperly
+	- Decision making
+		- In an emergency, you may have to choose between going around and continuing to land.
+			- Go Around Considerations
+				- Some situations can be handled better airborne than on the ground
+				- Ex: landing gear. Go around and attempt to solve the problem airborne
+			- Continuing to Land Considerations
+				- Some situations can be better handled by landing instead of going around
+				- Ex: emergencies that can affect the airplane’s ability to fly, or fire
+- Wind Shear
+	- What is it?
+		- A sudden, drastic change in wind speed and/or direction over a very small area
+		- While wind shear can occur at any altitude, low-level wind shear is especially hazardous.
+	- Why is it dangerous?
+		- Violent updrafts and downdrafts (up to 6,000 fpm) / abrupt changes to horizontal movement
+		- Rapid changes in performance (tailwind shears to headwind, or headwind to tailwind)
+		- Microbursts
+			- Most severe type of wind shear
+			- Characteristics
+				- 1-2 miles across
+				- Lifespan of 5-15 mins.
+				- Strong downdrafts
+				- Strong turbulence
+				- Headwind gains/losses of 30-90 knots
+			- Indications
+				- Visual – Intense rain shaft at the surface, but virga at cloud base; ring of blowing dust
+				- Alerting Systems
+					- LLWAS-NE, TDWR, and ASR-9 WSP systems installed at major airports
+					- Many airports, especially smaller airports, have no wind shear systems
+	- Handling Wind Shear
+		- If possible, avoid it
+		- Aviation Weather Handbook (FAA-H-8083-28) Ch. 22 pgs. 7-18 for more details
+- Wake Turbulence
+	- What is it?
+		- The difference between the high and low pressure below/above the wing causes the air to move outward, upward, and around the wingtips, leading to counter-rotating vortices.
+		- All aircraft generate wake turbulence during flight
+		- The larger the aircraft, the stronger the vortices
+		- Vortices are strongest when the pressure differential is greatest (heavy, clean, slow)
+	- Why is it Dangerous?
+		- Rolling moments can exceed control authority and/or damage the aircraft
+		- Wake turbulence can be encountered in any phase of flight (usually strongest at departure)
+	- Avoidance Procedures – Landing after a large aircraft:
+		- On the same Runway
+			- Stay at/above their approach path & land beyond their touchdown point (Figure A)
+		- On a Parallel Runway (< 2,500’ away)
+			- Consider drift & stay at/above their flight path; note touchdown point (Figure B)
+		- On a Crossing Runway
+			- Cross above their flight path (Figure C)
+		- Departing on the same Runway
+			- Land before their rotation point
+		- Departing a Crossing Runway: Note their rotation point; if that point is past the intersection, land before the intersection
+			- If they rotate before the intersection, avoid flight below their flight path.
+			- Abandon the approach unless a landing is ensured well before reaching the intersection.
+		- Executing a Low Approach, Missed Approach, or Touch-and-Go
+			- Wait at least 2 minutes before landing
+- Distractions, Task Prioritization, SA
+	- Distractions
+		- They’re dangerous – Remove them from view or, if a person, explain the situation and ask them to stop.
+		- Sterile cockpit during taxi, takeoff, and climb as well as descent and landing
+		- Fly first! Aviate, Navigate, Communicate
+	- Situational awareness (SA) & Disorientation
+		- Extremely important, especially in the pattern
+		- Maintain SA
+		- Disorientation: Get the aircraft to a safe attitude, airspeed, and altitude
+	- Task Prioritization
+		- Divide attention between the aircraft, scanning, and communicating (ATC or CTAF)
+		- No one responsibility should take your full attention for more than a short period.
+		- Safety is the number one priority – Aviate, Navigate, Communicate
+- Low Altitude Maneuvering
+	- A small problem at high altitude can quickly become a big problem at a low altitude. Quick, panicked maneuvers, especially if slow, can result in a stall/loss of control near the ground.
+	- Low Altitude Stall/Spin
+		- A low-altitude stall or spin can leave little to no recovery time
+		- ALWAYS maintain coordination and airspeed at low altitudes
+		- If you get any indication of a stall at low level, recover, and climb to a safe altitude
+		- Spin
+			- Recovery (PARE)
+				- Power – Idle
+				- Ailerons – Neutral
+				- Rudder – Full rudder opposite the spin direction
+				- Elevator – Brisk, positive forward pressure (nose down)
+				- Once the spin stops, neutralize the rudder & raise the nose, being careful not to stall again
+			- Different aircraft respond differently to spins and spin recoveries; follow the POH procedures
+	- CFIT (Controlled Flight into Terrain) – AC 61-134: General Aviation CFIT Awareness
+- Collision Hazards
+	- Collision Avoidance
+		- Scanning
+		- Clearing Procedures
+		- Operation Lights On (voluntary FAA safety program)
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+	- Terrain
+		- Be aware of terrain that could cause a hazard during the climb or descent into the airfield.
+		- Study charts and use maximum elevation figures (MEFs) and other data
+		- Be extra vigilant at night, when terrain may be impossible to see until it is too late
+		- Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119)
+	- Obstacles & Wire Strikes
+		- Many structures can significantly affect safety below 500’ AGL and particularly below 200’ AGL
+		- Obstacles can be found in the NOTAMs and the Terminal Procedures (IFR document)
+		- Airport Surface
+			- Be alert for vehicles, persons, wildlife, or anything that could cause a hazard.
+			- Reject or delay takeoff, as required. Go around if landing
+			- Scan vigilantly during taxi for aircraft and obstacles – If unsure of clearance, stop until you’re sure

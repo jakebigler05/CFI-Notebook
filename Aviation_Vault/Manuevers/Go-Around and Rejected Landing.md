@@ -1,0 +1,165 @@
+Why?
+- The need to discontinue a landing may arise at any point in the landing process, and the ability to safely discontinue the landing is essential, especially due to the proximity of the ground.
+
+What?
+- The discontinuance of a landing approach to make another attempt under more favorable conditions. It is an alternative to any approach or landing and is warranted whenever landing conditions are not satisfactory and the landing should be abandoned or attempted again.
+
+How?
+- Go-Around Situations
+	- Unstable Approach (emphasize the importance of a stable approach)
+		- Too low, too high, not aligned with the runway, airspeed control, rate of descent
+		- A stable approach can be the most useful tool in avoiding a pilot-induced go-around
+	- Energy Management
+		- Set pitch and power, and make proactive adjustments to manage energy
+		- Maintain a stable sight picture to the aim point
+		- Reference Appendix A. Energy Management as needed for more detailed energy management concepts
+	- Wind correction on approach & landing
+		- Crab to maintain track & transition to a sideslip when ready
+	- Air traffic control requirements
+		- Low approach only request, or told to go around, etc.
+	- Unexpected hazards on the runway (another airplane, vehicles, animals, etc.)
+		- Runway incursion: Be prepared to go around in case another aircraft enters the runway
+	- Overtaking another airplane
+	- Wind Shear/Wake Turbulence
+	- Mechanical Failure (Ex: Gear issues)
+	- Whenever safety dictates
+- Making a Prompt Decision
+	- A go-around is not inherently dangerous, but becomes dangerous when unnecessarily delayed or executed improperly
+	- Delaying a go-around tends to stem from two sources:
+		- Landing Expectancy: Belief that conditions are not threatening, and the approach will end safely
+		- Pride: Mistaken belief that the act of going around is an admission of failure
+	- Delayed Recognition of the Need to Go Around (Delayed performance of a go-around at low altitude)
+	- Set and maintain standard operating procedures (SOPs) & altitude gates
+		- Outside of SOP at the altitude gate = go-around. Techniques will vary, but could include:
+			- 500’ – Configured, airspeed ±5 knots, bank < 15°, on the desired approach path
+			- 250’ – Same as 500’ but with crosswind corrections established
+		- Specific, measurable criteria allow for a logical, easy decision (no emotion or questions)
+	- It is very important to make a prompt decision
+		- The earlier a situation that warrants a go-around is recognized, the safer the maneuver will be
+		- If there’s a question as to whether to go around or not, it’s usually safer/smarter to execute the go-around
+		- Don’t allow a situation to magnify. Don’t hesitate. Stick to your decision. Safety first, always!
+- Go-Around
+	- Cardinal Principles – Power, Attitude, Configuration
+	- Power – the pilot’s first concern
+		- The instant the pilot decides to go around, apply max takeoff power smoothly / without hesitation
+		- Inertia – it takes considerable power, as well as time, to redirect an airplane’s inertia
+		- The downward inertia of the airplane must be slowed, stopped, then reversed
+		- Newton’s 1st Law - A body in motion wants to stay in motion
+		- Controlling Power – When takeoff power is applied:
+			- The nose may rise rapidly (especially if trimmed up for landing)
+			- Hold forward pressure to maintain a safe attitude
+			- Trim roughly to relieve some of the control pressures (fine-tune later)
+			- The nose will veer left
+			- Right rudder pressure is necessary to counteract the left turning tendencies
+	- Attitude
+		- Attitude is always critical when close to the ground
+		- An attitude must be established to allow the plane to gain sufficient speed before climbing/turning
+		- Establish power, stop the descent, and when able, pitch to climb at VY (VX, if obstacles)
+		- "Rough trim" the plane - Quick relieving of the control pressures. Trim more precisely once stable
+		- Controlling Pitch Attitude
+			- Raising the nose too early / aggressively could result in a stall
+			- If slow, it may be necessary to lower the nose briefly to gain airspeed
+		- Summary: Increase power to max, stop the descent, and when safe, pitch to climb at VY (or VX)
+	- Configuration – Cleaning up the Airplane
+		- 1st Concern: Landing Flaps
+			- Reduce drag to assist the airplane in climbing and accelerating
+			- Retracting the flaps in increments allows time for the airplane to accelerate
+			- A sudden/complete flap retraction could result in a significant loss of lift
+		- 2nd Concern: Gear (if retractable)
+			- After a controlled, positive rate of climb is established, the gear can be retracted
+		- 3rd Concern: Takeoff Flaps
+			- At this point, treat the situation like a normal takeoff
+			- Retract the flaps as you normally would (safe airspeed and altitude)
+		- Flaps Before Gear
+			- Reduces the most drag immediately – full flaps tend to produce more drag than landing gear.
+			- If the airplane inadvertently touches down, it is desirable to still have the gear down and locked.
+	- Climb Out
+		- The majority of go-around climb-outs will be identical to a normal takeoff climb-out
+		- Adjust for wind and maintain the runway centerline
+		- Maneuver to the side of the runway or landing area when necessary to clear and avoid conflicting traffic
+		- Ex: Go-around was due to another airplane taking off. Unable to see them if directly overhead
+		- Remain clear of obstacles/obstructions/other traffic
+	- Wind Correction
+		- Crab into the wind to maintain the extended centerline
+		- Select two or more visual reference points directly ahead of the plane and keep them aligned
+		- Occasionally glance back toward the runway to ensure the proper track and no drift
+		- Use a moving map to align your track with the extended runway centerline
+	- Communication
+		- Once the airplane is under control, then communicate with the tower or other facility/aircraft
+		- Let them know you’re "Going Around"
+		- Aviate, Navigate, then Communicate
+- Performance Factors
+	- Atmospheric Conditions
+		- Atmospheric Pressure
+			- How it affects Performance
+				- As the air becomes less dense, it reduces:
+					- Power, since the engine takes in less air
+					- Thrust, since the propeller is less efficient in thin air (less air is being moved for every rotation)
+					- Lift, because the thin air exerts less force on the airfoils
+	- Wind
+		- Headwinds increase climb performance (more airflow over the wings)
+		- Tailwinds decrease climb performance (reduced airflow over the wings)
+
+### Common Errors
+- Failure to recognize a situation where a go-around/rejected landing is necessary
+- Hazards of delaying a decision to perform a go-around/rejected landing
+- Improper power application
+- Failure to control pitch attitude
+- Failure to compensate for torque effect
+- Improper trim procedure
+- Failure to maintain recommended airspeeds
+- Improper wing flap or landing gear retraction procedure
+- Failure to maintain proper track during climb-out
+- Failure to remain well clear of obstructions and other traffic
+
+### Hazards
+- Distractions, Task Prioritization, SA
+	- Distractions
+		- They’re dangerous - Remove them from view or, if a person, explain the situation and ask them to stop.
+		- Sterile cockpit during taxi, takeoff, and climb as well as descent and landing.
+		- Fly first! Aviate, Navigate, Communicate
+	- Situational awareness (SA) & Disorientation
+		- Extremely important, especially in the pattern
+		- Maintain SA
+			- Know where you are, what’s coming next, and stay ahead of the airplane
+			- Be aware of other traffic. Build a 3d picture based on what you see and hear on the radio
+			- If SA or orientation is lost, admit it, and fix it
+		- Disorientation: Get the aircraft to a safe attitude, airspeed, and altitude
+	- Task Prioritization
+		- Divide attention between the aircraft, scanning, and communicating (ATC or CTAF)
+		- Safety is the number one priority - Aviate, Navigate, Communicate
+- Low Altitude Maneuvering
+	- A small problem at high altitude can quickly become a big problem at a low altitude.
+		- Quick, panicked maneuvers, especially if slow, can result in a stall/loss of control near the ground. Low Altitude Stall/Spin
+		- A llow-altitudestall or spin can leave little to no recovery time
+		- Spin
+			- Recovery (PARE)
+				- Power - Idle
+				- Ailerons - Neutral
+				- Rudder - Full rudder opposite the spin direction
+				- Elevator - Brisk, positive forward pressure (nose down)
+				- Once the spin stops, neutralize the rudder & raise the nose, being careful not to stall again
+			- Different aircraft respond differently to spins and spin recoveries; follow the POH procedures
+	- CFIT (Controlled Flight into Terrain) - AC 61-134: General Aviation CFIT Awareness
+- Collision Hazards
+	- Collision Avoidance
+		- Scanning
+		- Clearing Procedures
+		- Operation Lights On (voluntary FAA safety program)
+		- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113)
+	- Terrain
+		- Be aware of terrain that could cause a hazard during the climb or descent into the airfield.
+	- Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119)
+- Obstacles & Wire Strikes
+	- Many structures can significantly affect safety below 500’ AGL and particularly below 200’ AGL
+- Airport Surface
+	- Be alert for vehicles, persons, wildlife, or anything that could cause a hazard.
+	- Reject or delay takeoff, as required. Go around if landing
+	- Scan vigilantly during taxi for aircraft and obstacles - If unsure of clearance, stop until you’re sure
+- Runway Incursion
+	- Read back all hold short instructions
+	- Review airport layouts
+	- Review NOTAMs
+	- Study & use proper phraseology
+	- Maintain situational awareness – be aware of aircraft and their position in the pattern or on the field.d
+	- A runway incursion from another aircraft may require a go-around.

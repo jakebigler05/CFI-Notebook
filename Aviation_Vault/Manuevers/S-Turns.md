@@ -1,0 +1,97 @@
+Why?
+- To understand and learn to adjust for winds and their effect on the aircraft’s ground track throughout turns in opposite directions.
+
+What?
+- A maneuver in which the airplane’s ground track describes semicircles of equal radii on each side of a selected straight line on the ground.
+
+How?
+- Purpose
+	- Maintain a relationship between the plane and ground
+	- Divide attention between the flightpath, ground references, the flight controls, scanning for outside hazards, and instrument indications
+	- Adjust bank during turns to correct for groundspeed changes to maintain constant-radius turns
+	- Roll out from a turn with the required wind correction angle to compensate for any wind drift
+	- Establish and correct the wind correction angle to maintain track over the ground
+	- Compensate for drift in quickly changing orientations
+	- Arrive at specific points on required headings
+- The Basics
+	- The Maneuver
+		- Enter on the downwind, perpendicular to the ground reference line
+		- Cross perpendicular to the reference line, and begin a 180° constant-radius turn
+		- Adjust the turn to cross wings level, perpendicular to the reference point on an upwind leg
+		- Begin an identical constant-radius turn in the opposite direction
+	- Turn Rate & Radius Recap
+		- Rate of Turn (degrees per second the aircraft is turning)
+			- Affected by both the bank angle and airspeed
+			- As bank angle increases, so does the rate of turn
+			- As airspeed increases, the rate of turn decreases
+		- Radius of Turn (size of circle an aircraft would fly during a turn)
+			- Also affected by both the bank angle and airspeed (but opposite to Rate of Turn)
+			- As bank angle increases, the radius of turn decreases
+			- As airspeed increases, the radius of turn increases
+	- Maintaining a Constant Radius: Bank, roll, and crab are adjusted for wind and changing groundspeed
+		- Roll Rate: Adjusted to prevent drifting in or out of the constant radius course
+			- High Roll Rate: When wind will push you away from the reference / at a high groundspeed
+			- Low Roll Rate: When wind will push you toward the reference / at a low groundspeed
+		- Bank Angle: Higher groundspeeds require higher bank; lower groundspeeds require lower bank
+	- Wind Correction Angle
+		- The aircraft will have to be crabbed into any crosswind to maintain a constant radius
+		- Increases from start of the turn to 90° point (strongest crosswind), then decreases to the rollout
+		- First turn: crab into the turn; Second turn: crab out of the turn
+		- The stronger the crosswind, the greater the wind correction angle
+- Performing S-Turns
+	- Before Entry
+		- Selecting a Suitable Altitude
+			- Entry altitude should be 600’ - 1,000’ AGL per the ACS
+			- ± 100’ restrictions (800’ AGL is a good balance with room above/below the altitude requirement)
+		- Selecting a Suitable Reference Line
+			- Estimate wind direction (METAR, smoke, water, trees, fields, or a 360° turn noting ground track)
+			- Select a straight-line ground reference perpendicular to the wind (Roads, train tracks, fences, etc.)
+			- Clear of populated areas, obstructions, hazards, and allow for an emergency landing
+		- Pre-Maneuver Checklist: Clear the area
+		- Airspeed – Recommended airspeed, and trimmed for hands-off, level flight
+	- Entry
+		- The reference line should be approached on the downwind (perpendicular to the line), 800’ AGL.
+		- Minimize your workload – Enter on airspeed and altitude, and trimmed for level flight.
+		- Set yourself up for success – Give yourself the time and distance necessary.
+	- Downwind Side of the Turn (1st Half) - The first turn establishes the radius for the second turn
+		- Bank Angle & Roll Rate
+			- High Groundspeed: Roll into the turn must be rapid, and the angle of bank the steepest
+			- A normal rate of roll will result in being pushed away from the reference line.
+			- As the turn progresses and airspeed decreases, bank angle must be decreased.
+			- Otherwise, the turn would get progressively tighter as groundspeed decreased.
+		- Wind correction angle increases through the first 90° of the turn, decreases through the second.d
+			- Max crosswind correction angle should occur at the 90° crosswind point
+			- Correction angle varies with wind strength - crab into the turn
+		- Completing the Turn
+			- Reference the nose/wingtips, and ground reference to adjust the rollout to cross the reference line wings level, opposite the entry heading, on altitude and airspeed.d
+	- Upwind Side of the Turn (2nd Half) - Crossing the reference, start a turn in the opposite direction
+		- Bank Angle & Roll Rate
+			- Low Groundspeed: Roll into the turn must be slow, and the angle of bank the shallowest
+			- Normal rate will keep you too close to the reference line; won’t complete a 180° turn.
+			- As the turn progresses and airspeed increases, bank angle must increase
+		- Wind correction increases through the first 90° of the turn, and decreases through the second
+			- Max crosswind correction angle should occur at the 90° crosswind point
+			- Correction angle varies with wind strength – crab out of the turn
+		- Completing the Turn
+			- Time the rollout to reach straight-and-level flight over / perpendicular to the reference line
+			- Judge the closure rate and increase bank to cross wings level
+	- Maintaining a Constant Altitude (± 100’ per the ACS)
+		- Trim for level flight before starting the maneuver
+		- As bank increases, back elevator pressure will need to be increased to maintain altitude
+		- Divide attention; don’t fixate on any one thing
+	- Maintaining a Constant Airspeed
+		- A constant power setting and a stable altitude go a long way in maintaining a constant airspeed.d
+		- Power may have to be added with increased bank / back pressure and vice versa.
+	- Coordination (Uncoordinated Flight)
+		- As in all phases of flight, it is important to maintain proper coordination.
+		- Do not use uncoordinated rudder to fix the radius or rollout of the turn (cross-controlled situation)
+
+### Common Errors
+- Failure to adequately clear the surrounding area for safety hazards, initially and throughout the maneuver
+- Failure to establish a constant, level altitude before entering the maneuver
+- Failure to maintain altitude during the maneuver
+- Failure to properly assess wind direction
+- Failure to properly execute constant-radius turns
+- Failure to manipulate the flight controls smoothly and continuously when transitioning into turns.
+- Failure to establish the appropriate wind correction angle
+- Failure to apply coordinated aileron and rudder pressure, resulting in slips or skids

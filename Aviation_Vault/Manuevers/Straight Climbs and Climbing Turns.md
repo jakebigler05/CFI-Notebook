@@ -1,0 +1,126 @@
+Why?
+- Climbs and climbing turns are part of the foundation of all flying. By developing the skills necessary for basic climbs and climbing turns, the pilot will lay the groundwork for many future maneuvers.
+
+What?
+- In straight and climbing turns, the airplane is put into a climb attitude to gain altitude. The pitch and airspeed of the airplane are maintained together to accomplish the climb.
+
+How?
+- Forces in the Climb
+	- Forces of Flight
+		- In a climb, weight acts in a rearward direction, rather than perpendicular to the flight path.
+		- This causes an increase in total drag requiring an increase in thrust
+		- An airplane can only sustain a climb angle when there is sufficient thrust to offset increased drag
+		- Therefore, a climb is limited by available, or excess, thrust
+	- Propeller Effects
+		- Propeller speed is significantly lower, and the AOA is significantly greater than in cruise.
+		- Torque/asymmetrical loading (P-factor) of the propeller results in left roll and yaw
+		- Right rudder is necessary
+- Types of Climbs
+	- Normal Climb (Cruise Climb)
+		- Performed at an airspeed recommended by the airplane manufacturer
+		- Usually faster than the best rate of climb, but provides better cooling, control, and visibility
+	- Best Rate of Climb (VY)
+		- Airspeed that produces the most altitude gain in the least time (maximum feet per minute)
+		- The airspeed where the most excess power is available over that required for level flight
+		- Power is the energy the engine produces
+		- As altitude increases, the airspeed for the best rate of climb decreases
+	- Best Angle of Climb (VX)
+		- Performed at an airspeed that will produce the most altitude gain in a given distance
+		- Slower than VY
+		- The airspeed where the most excess thrust is available over that required for level flight
+		- Thrust is what propels the airplane (the displaced air as a result of the spinning propeller)
+		- As altitude increases, the airspeed for the best angle of climb increases
+	- VX will result in a steeper climb path, but will take longer to reach altitude than a climb at VY
+- Control Pressures & Trim
+		- Maintain a light grip on the flight controls (fingertips) with light, smooth pressures
+	- Trimming the Airplane
+		- Establish, Trim, Crosscheck, Adjust, and repeat
+		- Set pitch and power, and let the airspeed stabilize
+		- Trim to relieve control pressures (rudder, elevator, then aileron)
+		- Changes in pitch and power require the plane to be trimmed again
+		- Don’t fly the airplane with the trim
+- Integrated Flight Instruction
+		- 90% outside, 10% inside
+		- Use outside references to fly and validate the airplane’s attitude on the flight instruments.
+		- If the instruments indicate a correction is necessary, apply it in reference to the natural horizon.n
+		- Verify the new attitude and performance on the flight instruments
+- Straight Climb
+	- Entering the Straight Climb
+		- Simultaneously establish the pitch attitude (visual references)/power setting for the desired climb.b
+		- Verify performance with the instruments.
+		- In many airplanes, as power increases, an increase in slipstream over the horizontal stabilizer will cause the nose to rise (creating a greater tail-down force, lifting the nose)
+			- Anticipate it and maintain pitch in relation to the horizon
+		- Trim to maintain the climb pitch attitude
+	- Visual References (very similar to straight & level)
+		- Pitch: Visually establish the pitch attitude for the climb and maintain it in reference to the horizon
+		- Straight Flight: Keep wingtips level relative to the horizon and keep 2 points directly in front of the plane aligned
+	- Maintaining the Straight Climb
+		- Pitch: Airspeed is controlled with elevator pressure
+			- Make small adjustments relative to the known pitch attitude
+			- Crosscheck the instruments for the desired result
+			- If the aircraft is too fast, raise the nose, let speed stabilize, & trim (opposite if slow)
+		- Bank: Keep the wings level to maintain heading
+			- Continue to keep 2 points directly in front of the plane aligned
+			- Off Heading: Bank angle to correct back = Number of degrees off
+	- Returning to Straight-and-Level Flight
+		- Initiate the level-off at approximately 10% of the rate of climb (500 fpm = 50’ before desired altitude)
+		- Smoothly and slowly lower the nose to the level flight attitude to allow the airspeed to increase
+			- A loss of altitude will result if the pitch is changed too rapidly
+		- Crosscheck the pitch attitude with the instruments
+		- Once in level flight, maintain the climb power setting temporarily to accelerate to cruise speed
+		- Reduce rudder as power is reduced to maintain the desired speed
+		- Trim for level flight
+- Climbing Turn
+	- Factors to Consider in a Climbing Turn vs a Straight Climb
+		- More back pressure is necessary during a turning climb since turning reduces vertical lift
+		- Bank Angle
+			- Shallower bank angles provide for a more efficient rate of climb
+			- In medium/steep banked turns, climb performance is degraded, or possibly non-existent
+		- Adverse Yaw
+			- Keep turns coordinated
+			- Left turn: Less right rudder pressure is required than in a straight climb
+			- Right turn: More right rudder pressure is required than in a straight climb
+	- Entering the Climbing Turn
+		- Climbing turns may be established in one of two ways:
+			- Enter the climb first and then bank into the turn
+			- Enter the climb and turn simultaneously
+		- The procedure
+			- In both cases, establish pitch and bank in relation to the natural horizon while increasing power.
+			- Anticipate and add the required right rudder pressure to maintain coordination.n
+			- Crosscheck the attitude with the instruments and correct as required
+			- Trim to maintain the pitch attitude/climb airspeed
+	- Maintaining the Climbing Turn
+		- Maintain a constant bank angle and pitch attitude
+		- Combine the level turns & straight climb references
+			- Pitch is maintained in relation to the horizon as in a straight climb
+			- Bank is maintained in relation to the angle of the cowling/glareshield/wings and the horizon
+		- Crosscheck with the instruments and make the necessary adjustments
+			- A change in pitch or bank may require a change in the other
+		- Trim often to reduce workload
+	- Returning to Straight-and-Level Flight
+		- Initiate the level-off at approximately 10%of  the rate of climb (500 fpm = 50’ before desired altitude)
+		- Smoothly lower the nose and level the wings to return to the straight-and-level flight sight picture.
+			- Attempt to level the nose and wings simultaneously
+			- A loss of altitude will result if the pitch is changed too rapidly
+		- Maintain the climb power setting to accelerate to the cruise airspeed, then reduce the throttle
+		- Reduce rudder as power is reduced
+		- Once stable, trim for straight-and-level flight
+
+### Common Errors
+- Attempting to establish pitch by referencing the airspeed indicator and chasing the airspeed
+- Applying elevator pressure too aggressively, resulting in an excessive climb angle.
+- Inadequate or inappropriate rudder pressure during climbing turns
+- Allowing the airplane to yaw during climbs,s usually due to inadequate right rudder pressure
+- Fixation on the airplane’s nose during straight climbs, resulting in climbing with one wing low
+- Initiating an uncoordinated climbing turn, resulting in no turn and a climb with one wing low
+- Improper coordination (slip) that counteracts climb rate, resulting in little or no altitude gain
+- Inability to keep pitch and bank attitude constant during climbing turns
+- Attempting to exceed the airplane’s climb capability
+- Using excessive forward pressure during level-off resulting in a loss of altitude or excessive low Gs
+
+### Hazards
+- Distractions, Task Prioritization, SA
+	- Distractions: Remove from view or ask passengers to stop; maintain a sterile flight deck during climb
+	- Situational Awareness (SA) & Disorientation: Divide attention between inside and outside references; stay ahead of the airplane
+	- Task Management: Divide attention between flying the aircraft, visual scanning, and communicating (Aviate, Navigate, Communicate)
+- Collision Hazards

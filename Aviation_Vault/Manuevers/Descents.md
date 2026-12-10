@@ -1,0 +1,121 @@
+Why?
+- Descents are a fundamental part of flight; understanding and properly performing a descent results in everything else being considerably easier.
+
+What?
+- A descent is made when the aircraft is put in a configuration that will result in a loss of altitude.
+
+How?
+- Forces in a Descent
+	- In a descent, weight isn’t perpendicular to the flight path
+	- It acts in a forward direction
+	- This effectively adds to thrust, which means a decrease in thrust (or increase in drag) is required to maintain airspeed in the descent.
+	- Ignoring drag devices, airspeed will increase if thrust is not decreased in a descent.
+- Types of Descents
+	- Partial Power Descent (normal descent method)
+		- Airspeed & power setting recommended by the manufacturer should be used
+	- Descent at Minimum Safe Airspeed
+		- Nose-high, power-assisted descent (often used for clearing obstacles in a short field approach)
+		- Steeper than normal descent angle
+		- Excessive power is necessary to accelerate from the low airspeed should it become necessary.
+	- Emergency Descent
+		- Some airplanes have a specific procedure for rapidly losing altitude in the POH.
+		- In general, a high-drag, high-speed procedure requiring a specific configuration & speed, and often turns.
+	- Glide
+		- A basic maneuver in which the airplane loses altitude in a controlled descent with little or no power
+- Control Pressures & Trim
+	- Maintain a light grip on the flight controls (fingertips) with light, smooth pressures
+	- Trimming the Airplane
+		- Establish, Trim, Crosscheck, Adjust, and repeat
+		- Set pitch and power, and let the airspeed stabilize
+		- Trim to relieve control pressures (rudder, elevator, then aileron)
+		- Changes in pitch and power require the plane to be trimmed again
+		- On longer flights, retrim as CG changes with decreasing fuel
+- Integrated Flight Instruction
+	- 90% outside, 10% inside
+	- Use outside references to fly; validate the airplane’s attitude on the flight instruments.s
+	- If the instruments indicate a correction is necessary, apply it in reference to the natural horizon.
+	- Verify the new attitude and performance on the flight instruments
+- Straight Descents
+	- Entering the Straight Descent
+		- Gently decrease power to the desired setting and maintain altitude to slow to descent speed.
+		- As power is reduced, the nose tends to fall.
+			- The decrease in the slipstream over the horizontal stabilizer reduces the tail-down force.e
+			- As speed reduces, gently increase back pressure to hold altitude
+		- Establish the descent
+			- Just before descent speed, lower the nose to the descent pitch attitude on the horizon
+			- Crosscheck the instruments and adjust as necessary
+			- Once stable in the descent, trim to relieve the control pressures
+	- Maintaining the Descent
+		- Pitch: Airspeed is controlled with elevator pressure
+			- Make small adjustments relative to the known pitch attitude
+			- Crosscheck the change on the instruments
+			- Too Fast: Raise the nose, let airspeed stabilize, and trim
+			- Too Slow: Lower the nose, let airspeed stabilize, and trim
+		- Bank: Keep the wings level to maintain heading
+			- Continue to keep 2 points directly in front of the plane aligned
+			- Off Heading: Bank angle to correct back = Number of degrees off
+		- Maintain Coordination
+			- Little, if any, rudder is required with the low power setting
+			- Adverse yaw still exists
+	- Returning to Straight-and-Level Flight
+		- Lead the level off by approximately 10% of the descent rate
+		- Smoothly increase to the cruise power setting and raise the nose to the level-flight pitch attitude
+		- Crosscheck the instruments and maintain heading with wings level
+		- Upon reaching cruise airspeed, set cruise power
+		- Once stable, trim for straight-and-level flight
+- Turning Descents
+	- Entering the Turning Descent
+		- Descending turns can be established in one of two ways:
+			- Enter the descent first and then bank into the turn
+			- Enter the descent and turn simultaneously
+		- The procedure
+			- Reduce power and maintain altitude as airspeed slows
+			- Just before reaching the descent airspeed, establish pitch and bank in relation to the horizon
+			- Crosscheck the instruments and fine-tune airplane attitude
+			- Trim to relieve control pressures
+	- Maintaining the Turning Descent
+		- Pitch Adjustments: Made in the same way as in a straight descent
+		- Bank Adjustments
+			- Increase or decrease aileron pressure to maintain desired bank angle
+			- Visually, use the wings/glareshield in relation to the horizon
+			- Adjusting bank can affect airspeed and require a pitch change
+			- If airspeed increases, increase back pressure, and vice versa
+		- Maintain Coordination
+			- Without power, the left turning tendencies are greatly reduced
+			- Adverse yaw still exists
+		- Trim to relieve the control pressures
+		- Crosscheck for the desired results on the instruments
+	- Returning to Straight-and-Level Flight
+		- Lead the level off by 10% of the descent rate
+		- Smoothly increase to the cruise power setting, and begin to raise the nose/level the wings.
+		- Establish the straight-and-level sight picture
+		- Ensure attention is divided between pitch, bank, and coordination
+		- Attempt to level the nose and the wings simultaneously at the level-off altitude
+		- Upon reaching cruise airspeed, set cruise power
+		- Once stable, trim for straight-and-level flight
+
+### Common Errors
+- Failure to adequately clear for aircraft traffic in the turn direction or descent
+- Inadequate elevator back pressure during glide entry resulting in an overly steep glide
+- Failure to slow the airplane to approximate glide speed before lowering pitch attitude
+- Attempting to establish/maintain a normal glide solely by reference to flight instruments
+- Inability to sense changes in airspeed through sound and feel
+- Inability to stabilize the glide (chasing the airspeed indicator)
+- Attempting to "stretch" the glide by applying back-elevator pressure
+- Skidding/slipping during gliding turns & not recognizing the difference in rudder forces with/without power
+- Failure to lower pitch attitude during gliding turn entry resulting in a decrease in airspeed
+- Excessive rudder pressure during recovery from gliding turns
+- Inadequate pitch control during recovery from straight glide
+- Cross-controlling during gliding turns near the ground
+- Failure to maintain constant bank angle during gliding turns
+
+### Hazards
+- Distractions, Task Prioritization, SA
+	- Distractions: Remove from view or ask passengers to stop; maintain a sterile flight deck during descent and landing
+	- Situational Awareness (SA) & Disorientation: Divide attention between inside and outside references; stay ahead of the airplane
+	- Task Management: Divide attention between flying the aircraft, visual scanning, and communicating (Aviate, Navigate, Communicate)
+- Collision Hazards
+	- Scanning: Short, regularly spaced eye movements (not exceeding 10°, at least 1 second per area)
+	- Clearing Procedures: Use gentle banks during descents to scan above/below the wings and blind spots; clear in the direction of the turn before turning
+	- Operation Lights On: Turn on landing lights during descent and when operating below 10,000’ day or night
+	- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113), Terrain (MEFs), Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119), and Obstacles/Wire Strikes (antenna towers, guy wires, and unlit overhead wires)

@@ -1,0 +1,145 @@
+Why?
+- Steep turns develop smoothness, coordination, orientation to outside references, division of attention between control inputs and the constant need to scan for traffic, and control techniques necessary for the execution of maximum performance turns.
+- The pilot also understands the effects of the overbanking tendency and how to counter it.
+
+What?
+- The steep turn maneuver consists of a constant-altitude turn in either direction, using a bank angle between 45° and 60° (45° - Private, or 50° - Commercial). This will cause an overbanking tendency during which maximum turning performance is attained, and relatively high load factors are imposed.
+
+How?
+- Maximum Performance Turn
+	- A plane’s maximum turning performance is its fastest rate of turn and shortest radius of turn.
+	- This changes with both airspeed and angle of bank
+		- The higher the airspeed, the bigger the radius and the slower the rate
+		- The higher the bank angle, the smaller the radius and the higher the rate
+	- In addition to other factors, the maximum bank angle is determined by the limiting load factor which can be maintained without stalling or exceeding the airplane’s structural limitations
+	- In most small airplanes, the max bank is approximately 50° to 60°
+- The Science Behind It
+	- What makes an airplane turn?
+		- As an aircraft banks, lift is divided into a horizontal as well as a vertical component
+		- The horizontal component of lift pulls the aircraft through the turn
+		- The vertical component of lift must be increased to maintain altitude
+	- Bank Angle, Load Factor & Stall Speed
+		- Basics
+			- Load factor is the result of two forces: Centrifugal force & Weight
+			- Assuming level flight, as bank angle increases, the load factor and stall speed also increase
+			- The opposite also applies – decreasing bank angle decreases load factor and stall speed
+		- Load Factors
+			- As bank increases beyond 45°, the loads on the aircraft increase rapidly
+			- 60° bank = load factor of 2 Gs
+			- 70° bank = approximately 3 Gs
+		- Stall Speed
+			- Stall speed increases in proportion to the square root of the load factor
+			- Ex. In a 3G turn, a plane that normally stalls at 50 KIAS will stall at about 85 knots
+	- Adverse Yaw (Uncoordinated Flight)
+		- When banking, lift and drag are increased on the raised wing and decreased on the lowered wing
+		- The difference in drag between the wings results in yaw in the opposite direction of the turn.
+		- To counter adverse yaw, rudder is applied with aileron in the direction of the turn.
+	- Torque Effect (Uncoordinated Flight)
+		- Newton’s 3rd Law – every action has an equal and opposite reaction
+		- The internal engine parts and propeller are revolving in one direction (clockwise / right); an equal force is trying to rotate the airplane in the opposite direction (counterclockwise / left)
+		- Acts around the longitudinal axis, resulting in a roll to the left
+		- Torque Effect in Turns
+			- Torque is based on the speed at which the engine/propeller is rotating
+			- The higher the power setting, the greater the turning tendency
+			- Trim tabs combat torque effect in cruise on most small planes
+			- Thus, torque effect is generally negligible in a steep turn, though large power changes could require bank adjustments
+			- Left Turn: Torque, as a left rolling tendency, encourages a left turn; combined with other left turning tendencies, it can result in a skid (increase right rudder/reduce left rudder to counter)
+			- Right Turn: Torque, as a left rolling tendency, discourages a right turn; combined with other left turning tendencies, it can result in a slip (increase right rudder/reduce left rudder to counter)
+	- Turn Rate & Radius
+		- Turn Rate: Degrees per second the aircraft is turning
+			- Affected by both the bank angle and airspeed
+			- As bank angle increases, so does the rate of turn
+			- As airspeed increases, the rate of turn decreases
+		- Turn Radius: Size of circle an aircraft would fly during a turn
+			- Also affected by both the bank angle and airspeed – but opposite to turn rate
+			- As bank angle increases, the radius of turn decreases
+			- As airspeed increases, the radius of turn increases
+	- Overbanking Tendency
+		- As the turn radius gets smaller, a difference develops between the speeds of the inside & outside wings.
+		- Outside wing travels a longer path in the same amount of time as the inside wing, and thus generates more lift.
+		- Difference in lift can increase bank
+			- Shallow Bank: Lift differential is overcome by lateral stability
+			- Medium Bank: Lift differential matches lateral stability
+			- High Bank: Lift differential outweighs lateral stability
+				- Aircraft continues to bank even with neutral flight controls
+				- Aileron pressure is required in the direction opposite the turn to maintain bank angle
+	- Maneuvering Speed (VA)
+		- Maximum speed at which the aircraft will stall before exceeding airframe limitations
+		- Above VA, full control deflection can lead to stresses greater than the plane is designed to handle
+		- Weight Changes
+			- VA increases with weight - This means the aircraft can maneuver at higher speeds when heavy
+			- The higher the weight, the higher the AOA needed to maintain level flight
+			- Wing is closer to the critical AOA, meaning it takes less back pressure (or G load) before a stall
+			- Less ability to put excess Gs on the airframe
+		- Perform all maneuvers, steep turns included, at or below VA
+- Performing the Steep Turn
+	- Before Starting
+		- Select an altitude – No lower than 1,500’ AGL
+		- Pre-maneuver checklist
+		- Clearing turns (especially important due to rapid rate of turn)
+		- Establish the recommended entry airspeed, or a speed that does not exceed VA
+		- Ensure the aircraft is in straight-and-level flight and trimmed
+	- Entering the Turn
+		- Note the entry heading and a visual reference to roll out on
+		- Smoothly roll into the desired bank angle – 45° (Private); 50° (Commercial)
+		- Coordination: Simultaneously apply rudder to maintain coordination
+			- Uncoordinated entries & changing rudder pressure in the turn overcomplicate the maneuver
+		- Passing about 30° of bank, add back pressure to maintain altitude, and power for airspeed
+		- Establish pitch/bank with visual references; crosscheck on the instruments
+		- Establish opposite aileron as necessary
+		- Trim as necessary
+	- During the Turn
+		- Do not focus or stare at any one object (Division of attention)
+		- Awareness of the horizon relative to the nose/wings is necessary to maintain altitude & orientation
+		- 90% outside, 10% inside
+		- Loss of orientation
+			- Orientation is not just the bank/pitch attitude but where you are and what is around you.
+			- Note the entry heading and select a visual reference point; continue to scan for traffic.
+			- Glance at the heading indicator and check visual references to know where you are in the turn.
+		- Adjustments
+			- Increasing/Decreasing Altitude
+				- Relax or increase elevator pressure as appropriate (small changes; large changes lead to fast movement and a yo-yo effect)
+				- Power should be adjusted to maintain airspeed.
+				- Changes in bank may also be used to control altitude deviations (increasing bank decreases lift; decreasing bank increases lift; 1° to 3° of bank stays within bank tolerances)
+			- Bank Angle
+				- Adjust bank to maintain the required bank angle; pitch will likely need to be adjusted as well.
+				- If bank is shallow, increase bank and add back pressure to maintain altitude, and vice versa.
+	- Roll Out
+		- General rule: Begin the rollout approximately ½ the bank angle from your entry heading (~20°)
+		- Time the rollout so the wings reach level flight on the heading from which the maneuver was started
+		- Gradually reduce back pressure and power as bank is decreased
+		- If the elevator was trimmed up, remove the trim during the rollout to prevent a large increase in altitude
+		- Maintain orientation (know where you are in the turn)
+
+### Common Errors
+- Not clearing the area.
+- Inadequate pitch control on entry or rollout
+- Gaining or losing altitude
+- Failure to maintain constant bank angle
+- Poor flight control coordination
+- Ineffective use of trim
+- Ineffective use of power
+- Inadequate airspeed control
+- Becoming disoriented
+- Performing by reference to the flight instruments rather than visual references
+- Failure to scan for other traffic during the maneuver
+- Attempting to start recovery prematurely
+- Failure to stop the turn on the designated heading
+
+### Hazards
+- Dividing Attention
+	- 90% outside, 10% inside
+	- Crosscheck focus is primarily on outside references with glances inside for airspeed, altitude, etc.
+	- Orientation doesn’t just include aircraft attitude, but also where you are and what/who is around you (airspace, terrain, traffic, etc.)
+- Distractions, Situational Awareness & Disorientation, Task Prioritization
+	- Distractions: Remove from view or ask passengers to stop; high task saturation in steep turns can lead to altitude changes, loss of orientation & inability to clear (Aviate, Navigate, Communicate)
+	- Situational Awareness & Disorientation: High turn rate & G force make disorientation/loss of SA more likely; note entry heading and outside reference; if disoriented, stop the maneuver, admit the problem, and recover to a safe attitude, airspeed, and altitude
+	- Task Prioritization: Divide attention between flying the aircraft, scanning, and communicating; establish a crosscheck and stay ahead of the airplane
+- Low Altitude Maneuvering & Low Altitude Stall/Spin
+	- Maintain safe altitude (no lower than 1,500’ AGL); quick, panicked inputs at high load factors can cause an accelerated stall/spin near the ground
+	- Prevention: Maintain coordination, avoid abrupt/excessive back pressure, and recover immediately at the first sign of a stall (PARE: Power idle, Ailerons neutral, Rudder full opposite, Elevator brisk forward pressure)
+- Collision Hazards
+	- Scanning: Short, regularly spaced eye movements (not exceeding 10°, at least 1 second per area)
+	- Clearing Procedures: Perform clearing turns above/below/in front/behind before the maneuver and scan continuously during the turn
+	- Operation Lights On: Turn on landing lights below 10,000’ day or night
+	- Right-of-Way Rules [(FAR 91.113)](https://www.ecfr.gov/current/title-14/section-91.113), Terrain (MEFs), Minimum Safe Altitudes [(FAR 91.119)](https://www.ecfr.gov/current/title-14/section-91.119), and Obstacles/Wire Strikes (antenna towers, guy wires, and unlit overhead wires)
